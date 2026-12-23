@@ -6,7 +6,7 @@ Dua bulan lalu, Wulan jual sepeda, buat borong dua ribu sabut kelapa. Targetnya 
 
 Pak Gimin, penjual bibit cabai, ketawa, "Sepeda ditukar sampah? Nanti sekolah naik sabut aja, Lan!"
 
-Tapi Wulan punya cara biar sampah itu jadi duit. Sabutnya direndam, biar lunak. Terus dipukuli, seratnya lepas dari serbuk. Seratnya kuat, bisa dianyam jadi keset. Serbuknya ditumpuk di belakang rumah. Sampah pasar, disulap jadi barang toko! Ini namanya dekortikasi. Begitu seratnya terkumpul, dia jemur sampai kering.
+Tapi Wulan punya cara biar sampah itu jadi duit. Sabutnya direndam, biar lunak. Terus dipukuli, seratnya lepas dari serbuk. Seratnya kuat, bisa dianyam jadi keset. Serbuknya ditumpuk di belakang rumah. Sampah pasar, disulap jadi barang toko! Ini namanya dekortikasi.
 
 Tapi sabutnya dua ribu, dipukul pakai tangan lama banget. Wulan maksa terus sampai bahunya kaku. Akhirnya dia minta drum bekas di bengkel, terus ditancapi paku. Drumnya diputar pakai pedal, sabut ditempel, seratnya langsung rontok. Gaskeun!
 
