@@ -1,0 +1,559 @@
+{
+ "ringkas": {
+  "nama": "penalti_final",
+  "durasi": 129.3,
+  "kata": 356,
+  "kps": 2.75,
+  "nada_sd_semiton": 4.03,
+  "nada_rentang_p5_p95": 13.0,
+  "rentang_kalimat_rata": 7.3,
+  "tempo_kalimat_sd": 0.54,
+  "tempo_kalimat_min_max": [
+   1.9,
+   4.5
+  ],
+  "keras_kalimat_sd_dB": 4.0,
+  "jeda_n": 75,
+  "jeda_median": 0.26,
+  "jeda_p90": 0.4,
+  "jeda_gt_0_5": 3,
+  "akhir_turun_pct": 51.0,
+  "akhir_naik_pct": 17.0,
+  "kata_ditekan_pct": 0.0,
+  "contoh_tekan": []
+ },
+ "kalimat": [
+  {
+   "t": "Tiap nendang finalti, Leo malah jalan pelan kayak nenek-nenek.",
+   "dur": 3.32,
+   "kps": 2.71,
+   "rentang": 11.1,
+   "nada": 1.3,
+   "turunNaik": -13.3,
+   "dB": 72.5
+  },
+  {
+   "t": "Dulu, dia rela diketawain sekampung demi piala kades.",
+   "dur": 2.66,
+   "kps": 3.01,
+   "rentang": 7.9,
+   "nada": -0.8,
+   "turunNaik": -3.2,
+   "dB": 76.8
+  },
+  {
+   "t": "Bang Ronald, bos tim Al Nasi Padang, ngerekam.",
+   "dur": 2.6,
+   "kps": 3.08,
+   "rentang": 4.7,
+   "nada": -1.6,
+   "turunNaik": -1.6,
+   "dB": 71.9
+  },
+  {
+   "t": "Nendang apa nyebrang jalan, Leo!",
+   "dur": 1.38,
+   "kps": 3.62,
+   "rentang": 5.6,
+   "nada": 9.6,
+   "turunNaik": 6.3,
+   "dB": 82.2
+  },
+  {
+   "t": "Tapi Leo punya cara biar tendangannya nggak ketebak.",
+   "dur": 2.08,
+   "kps": 3.85,
+   "rentang": 9.9,
+   "nada": -0.6,
+   "turunNaik": -10.4,
+   "dB": 75.3
+  },
+  {
+   "t": "Keeper kampung hampir selalu loncat sebelum bola ditendang.",
+   "dur": 2.82,
+   "kps": 2.84,
+   "rentang": 11.9,
+   "nada": 1.3,
+   "turunNaik": -6.4,
+   "dB": 73.5
+  },
+  {
+   "t": "Jadi Leo jalan pelan sambil ngeliatin keeper, bukan bola.",
+   "dur": 2.62,
+   "kps": 3.44,
+   "rentang": 7.3,
+   "nada": -1.0,
+   "turunNaik": 7.2,
+   "dB": 76.6
+  },
+  {
+   "t": "Keeper loncat ke kanan, bolanya ke kiri.",
+   "dur": 1.86,
+   "kps": 3.76,
+   "rentang": 11.0,
+   "nada": -2.0,
+   "turunNaik": -1.8,
+   "dB": 74.2
+  },
+  {
+   "t": "Keeper yang nebak, Leo yang nunggu.",
+   "dur": 1.56,
+   "kps": 3.85,
+   "rentang": 16.2,
+   "nada": 0.5,
+   "turunNaik": -2.2,
+   "dB": 76.7
+  },
+  {
+   "t": "Ini namanya teknik nunggu keeper.",
+   "dur": 1.7,
+   "kps": 2.94,
+   "rentang": 6.9,
+   "nada": 1.0,
+   "turunNaik": -6.8,
+   "dB": 74.9
+  },
+  {
+   "t": "Asal nggak berhenti, wasi kembah kolina nggak bisa nyemprit.",
+   "dur": 2.58,
+   "kps": 3.49,
+   "rentang": 5.5,
+   "nada": -1.6,
+   "turunNaik": -1.9,
+   "dB": 76.3
+  },
+  {
+   "t": "Leo langsung jadi Al Gojo Intermi Ayam.",
+   "dur": 2.3,
+   "kps": 3.04,
+   "rentang": 10.8,
+   "nada": 0.5,
+   "turunNaik": -9.8,
+   "dB": 70.9
+  },
+  {
+   "t": "Pas latihan, Kurtovo, keeper timnya sendiri, nggak pernah loncat duluan.",
+   "dur": 3.6,
+   "kps": 2.78,
+   "rentang": 8.3,
+   "nada": -0.7,
+   "turunNaik": -2.5,
+   "dB": 73.9
+  },
+  {
+   "t": "Leo nunggu kelamaan, tendangannya lemah, gampang ditangkap.",
+   "dur": 3.1,
+   "kps": 2.26,
+   "rentang": 8.8,
+   "nada": -0.3,
+   "turunNaik": -4.4,
+   "dB": 72.8
+  },
+  {
+   "t": "Tiap sore, Leo nendang ke pojok atas, sampai jempolnya biru.",
+   "dur": 2.98,
+   "kps": 3.36,
+   "rentang": 7.9,
+   "nada": 0.7,
+   "turunNaik": -3.4,
+   "dB": 75.6
+  },
+  {
+   "t": "Tapi maeset terus.",
+   "dur": 0.9,
+   "kps": 3.33,
+   "rentang": 4.0,
+   "nada": 9.0,
+   "turunNaik": 0.2,
+   "dB": 76.2
+  },
+  {
+   "t": "Akhirnya dia gantung ban bekas di situ.",
+   "dur": 1.56,
+   "kps": 4.49,
+   "rentang": 6.5,
+   "nada": -0.8,
+   "turunNaik": -4.1,
+   "dB": 77.4
+  },
+  {
+   "t": "Sasaran yang nggak kejangkau keeper.",
+   "dur": 1.38,
+   "kps": 3.62,
+   "rentang": 4.3,
+   "nada": -1.1,
+   "turunNaik": -3.2,
+   "dB": 77.6
+  },
+  {
+   "t": "Mau keeper loncat atau diam, tetap gacor.",
+   "dur": 2.24,
+   "kps": 3.12,
+   "rentang": 9.0,
+   "nada": -0.4,
+   "turunNaik": 0.5,
+   "dB": 73.4
+  },
+  {
+   "t": "Temennya bokeh.",
+   "dur": 0.92,
+   "kps": 2.17,
+   "rentang": 3.9,
+   "nada": -0.6,
+   "turunNaik": 0.3,
+   "dB": 69.7
+  },
+  {
+   "t": "Jadi Leo jaga parkiran tiap pagi buat bayar daftar sejuta.",
+   "dur": 2.62,
+   "kps": 3.82,
+   "rentang": 5.9,
+   "nada": -2.0,
+   "turunNaik": -4.3,
+   "dB": 77.0
+  },
+  {
+   "t": "Tiga bulan kemudian, final lawan Al Nasi Padang.",
+   "dur": 2.36,
+   "kps": 3.39,
+   "rentang": 9.2,
+   "nada": 1.9,
+   "turunNaik": -2.8,
+   "dB": 76.8
+  },
+  {
+   "t": "Sepanjang turnamen, finalty Leo nggak pernah meleset.",
+   "dur": 3.12,
+   "kps": 2.24,
+   "rentang": 5.8,
+   "nada": 0.8,
+   "turunNaik": -2.5,
+   "dB": 72.4
+  },
+  {
+   "t": "Final imbang, adu finalty.",
+   "dur": 1.42,
+   "kps": 2.82,
+   "rentang": 9.8,
+   "nada": -0.2,
+   "turunNaik": -2.7,
+   "dB": 72.0
+  },
+  {
+   "t": "Leo gol.",
+   "dur": 0.66,
+   "kps": 3.03,
+   "rentang": 7.2,
+   "nada": 3.3,
+   "turunNaik": 1.2,
+   "dB": 78.0
+  },
+  {
+   "t": "Tendangan penentu, temennya gemeteran.",
+   "dur": 1.82,
+   "kps": 2.2,
+   "rentang": 9.5,
+   "nada": -0.5,
+   "turunNaik": -2.7,
+   "dB": 74.1
+  },
+  {
+   "t": "Ketangkep.",
+   "dur": 0.52,
+   "kps": 1.92,
+   "rentang": 0.0,
+   "nada": 0.0,
+   "turunNaik": 0.0,
+   "dB": 55.1
+  },
+  {
+   "t": "Kalah.",
+   "dur": 0.52,
+   "kps": 1.92,
+   "rentang": 1.0,
+   "nada": 4.3,
+   "turunNaik": 0.0,
+   "dB": 62.5
+  },
+  {
+   "t": "Juara dua cuma dapet piala plastik.",
+   "dur": 1.7,
+   "kps": 3.53,
+   "rentang": 4.2,
+   "nada": 0.7,
+   "turunNaik": -1.5,
+   "dB": 71.6
+  },
+  {
+   "t": "Padahal modalnya sejuta.",
+   "dur": 1.16,
+   "kps": 2.59,
+   "rentang": 7.1,
+   "nada": 6.7,
+   "turunNaik": 2.6,
+   "dB": 76.5
+  },
+  {
+   "t": "Big L, rugi sejuta.",
+   "dur": 1.66,
+   "kps": 2.41,
+   "rentang": 5.8,
+   "nada": 0.0,
+   "turunNaik": -2.4,
+   "dB": 70.4
+  },
+  {
+   "t": "Bang Ronald ngakak puas.",
+   "dur": 1.44,
+   "kps": 2.78,
+   "rentang": 3.6,
+   "nada": -0.2,
+   "turunNaik": -0.6,
+   "dB": 72.8
+  },
+  {
+   "t": "Abis final, video ejekan bang Ronald rame lagi di Facebook.",
+   "dur": 2.78,
+   "kps": 3.6,
+   "rentang": 6.6,
+   "nada": 0.5,
+   "turunNaik": -1.4,
+   "dB": 77.0
+  },
+  {
+   "t": "Plot twist, komentarnya penuh maemak minta anaknya diajarin jalan pelan.",
+   "dur": 3.5,
+   "kps": 2.86,
+   "rentang": 12.0,
+   "nada": 4.1,
+   "turunNaik": 12.1,
+   "dB": 77.4
+  },
+  {
+   "t": "Leo buka kelas finalty tiap minggu.",
+   "dur": 1.68,
+   "kps": 3.57,
+   "rentang": 5.1,
+   "nada": -1.0,
+   "turunNaik": -4.1,
+   "dB": 73.6
+  },
+  {
+   "t": "Eh, bocah sekampung langsung FOMO, pada antri.",
+   "dur": 2.54,
+   "kps": 2.76,
+   "rentang": 10.6,
+   "nada": 7.0,
+   "turunNaik": 2.5,
+   "dB": 73.6
+  },
+  {
+   "t": "Leo sampai bikin gawang besi.",
+   "dur": 1.44,
+   "kps": 3.47,
+   "rentang": 5.5,
+   "nada": 0.0,
+   "turunNaik": -1.5,
+   "dB": 74.3
+  },
+  {
+   "t": "Musim berikutnya, muridnya 40 bocah.",
+   "dur": 2.6,
+   "kps": 1.92,
+   "rentang": 6.7,
+   "nada": -0.8,
+   "turunNaik": -1.9,
+   "dB": 70.5
+  },
+  {
+   "t": "Temen setim yang gagal ikut gratis.",
+   "dur": 1.82,
+   "kps": 3.3,
+   "rentang": 6.2,
+   "nada": -1.3,
+   "turunNaik": -2.1,
+   "dB": 73.2
+  },
+  {
+   "t": "Final lawan Al Nasi Padang, adu finalty lagi.",
+   "dur": 2.16,
+   "kps": 3.7,
+   "rentang": 6.8,
+   "nada": -0.3,
+   "turunNaik": -3.8,
+   "dB": 74.2
+  },
+  {
+   "t": "Bang Ronald nyuruh kipernya diem.",
+   "dur": 1.36,
+   "kps": 3.68,
+   "rentang": 5.6,
+   "nada": -0.1,
+   "turunNaik": -1.8,
+   "dB": 75.2
+  },
+  {
+   "t": "Tapi timnya Leo udah latihan pojok atas.",
+   "dur": 1.88,
+   "kps": 3.72,
+   "rentang": 8.9,
+   "nada": 3.9,
+   "turunNaik": -1.2,
+   "dB": 75.9
+  },
+  {
+   "t": "Lima kali gol.",
+   "dur": 0.76,
+   "kps": 3.95,
+   "rentang": 14.4,
+   "nada": 8.0,
+   "turunNaik": -12.5,
+   "dB": 79.5
+  },
+  {
+   "t": "Skill issue.",
+   "dur": 0.6,
+   "kps": 3.33,
+   "rentang": 8.5,
+   "nada": -2.7,
+   "turunNaik": -2.3,
+   "dB": 76.1
+  },
+  {
+   "t": "Intermi ayam juara piala kades.",
+   "dur": 1.78,
+   "kps": 2.81,
+   "rentang": 11.7,
+   "nada": 1.2,
+   "turunNaik": -4.7,
+   "dB": 77.8
+  },
+  {
+   "t": "Bang Ronald mingkem.",
+   "dur": 1.04,
+   "kps": 2.88,
+   "rentang": 4.3,
+   "nada": -0.6,
+   "turunNaik": 0.9,
+   "dB": 78.7
+  },
+  {
+   "t": "Pas musim selesai, Leo buka buku catatannya.",
+   "dur": 2.26,
+   "kps": 3.1,
+   "rentang": 5.2,
+   "nada": -1.5,
+   "turunNaik": -2.5,
+   "dB": 74.2
+  },
+  {
+   "t": "Hadiah juara lima setengah juta dibagi 11 pemain.",
+   "dur": 2.56,
+   "kps": 3.12,
+   "rentang": 5.8,
+   "nada": -0.8,
+   "turunNaik": -2.9,
+   "dB": 78.3
+  },
+  {
+   "t": "Cuma dapet 500 ribu.",
+   "dur": 1.28,
+   "kps": 3.12,
+   "rentang": 3.0,
+   "nada": 4.0,
+   "turunNaik": 2.2,
+   "dB": 75.3
+  },
+  {
+   "t": "Terus jalan pelan yang dulu diketawain.",
+   "dur": 1.56,
+   "kps": 3.85,
+   "rentang": 9.2,
+   "nada": 1.8,
+   "turunNaik": -11.4,
+   "dB": 80.1
+  },
+  {
+   "t": "Jadi kelas finalty, 40 bocah, 50 ribu sebulan.",
+   "dur": 3.4,
+   "kps": 2.35,
+   "rentang": 8.6,
+   "nada": -1.0,
+   "turunNaik": -1.1,
+   "dB": 73.0
+  },
+  {
+   "t": "Tiga bulan, nambah 6 juta.",
+   "dur": 1.94,
+   "kps": 2.58,
+   "rentang": 11.7,
+   "nada": 4.9,
+   "turunNaik": 12.0,
+   "dB": 73.2
+  },
+  {
+   "t": "Dikurangi daftar tim sejuta sama gawang besi 500 ribu.",
+   "dur": 2.8,
+   "kps": 3.21,
+   "rentang": 3.8,
+   "nada": -1.4,
+   "turunNaik": -4.4,
+   "dB": 75.0
+  },
+  {
+   "t": "Sesudah nutup rugi kemarin, Leo masih megang 4 juta.",
+   "dur": 2.68,
+   "kps": 3.36,
+   "rentang": 5.2,
+   "nada": -0.8,
+   "turunNaik": -2.1,
+   "dB": 74.7
+  },
+  {
+   "t": "Worth it parah.",
+   "dur": 0.96,
+   "kps": 3.12,
+   "rentang": 13.7,
+   "nada": 7.3,
+   "turunNaik": 2.1,
+   "dB": 68.9
+  },
+  {
+   "t": "Pas bocah muridnya jalan pelan di piala kades U12,",
+   "dur": 2.34,
+   "kps": 3.85,
+   "rentang": 3.2,
+   "nada": -0.8,
+   "turunNaik": 3.2,
+   "dB": 77.7
+  },
+  {
+   "t": "sekampung gak ada yang ketawa.",
+   "dur": 1.34,
+   "kps": 3.73,
+   "rentang": 5.0,
+   "nada": -1.3,
+   "turunNaik": -1.6,
+   "dB": 75.4
+  },
+  {
+   "t": "Bang Ronald ngerekam.",
+   "dur": 0.96,
+   "kps": 3.13,
+   "rentang": 2.3,
+   "nada": -2.0,
+   "turunNaik": -0.1,
+   "dB": 72.6
+  },
+  {
+   "t": "Kali ini serius.",
+   "dur": 0.7,
+   "kps": 4.29,
+   "rentang": 5.4,
+   "nada": -3.1,
+   "turunNaik": -0.8,
+   "dB": 78.6
+  }
+ ],
+ "teks": "Tiap nendang finalti, Leo malah jalan pelan kayak nenek-nenek. Dulu, dia rela diketawain sekampung demi piala kades. Bang Ronald, bos tim Al Nasi Padang, ngerekam. Nendang apa nyebrang jalan, Leo! Tapi Leo punya cara biar tendangannya nggak ketebak. Keeper kampung hampir selalu loncat sebelum bola ditendang. Jadi Leo jalan pelan sambil ngeliatin keeper, bukan bola. Keeper loncat ke kanan, bolanya ke kiri. Keeper yang nebak, Leo yang nunggu. Ini namanya teknik nunggu keeper. Asal nggak berhenti, wasi kembah kolina nggak bisa nyemprit. Leo langsung jadi Al Gojo Intermi Ayam. Pas latihan, Kurtovo, keeper timnya sendiri, nggak pernah loncat duluan. Leo nunggu kelamaan, tendangannya lemah, gampang ditangkap. Tiap sore, Leo nendang ke pojok atas, sampai jempolnya biru. Tapi maeset terus. Akhirnya dia gantung ban bekas di situ. Sasaran yang nggak kejangkau keeper. Mau keeper loncat atau diam, tetap gacor. Temennya bokeh. Jadi Leo jaga parkiran tiap pagi buat bayar daftar sejuta. Tiga bulan kemudian, final lawan Al Nasi Padang. Sepanjang turnamen, finalty Leo nggak pernah meleset. Final imbang, adu finalty. Leo gol. Tendangan penentu, temennya gemeteran. Ketangkep. Kalah. Juara dua cuma dapet piala plastik. Padahal modalnya sejuta. Big L, rugi sejuta. Bang Ronald ngakak puas. Abis final, video ejekan bang Ronald rame lagi di Facebook. Plot twist, komentarnya penuh maemak minta anaknya diajarin jalan pelan. Leo buka kelas finalty tiap minggu. Eh, bocah sekampung langsung FOMO, pada antri. Leo sampai bikin gawang besi. Musim berikutnya, muridnya 40 bocah. Temen setim yang gagal ikut gratis. Final lawan Al Nasi Padang, adu finalty lagi. Bang Ronald nyuruh kipernya diem. Tapi timnya Leo udah latihan pojok atas. Lima kali gol. Skill issue. Intermi ayam juara piala kades. Bang Ronald mingkem. Pas musim selesai, Leo buka buku catatannya. Hadiah juara lima setengah juta dibagi 11 pemain. Cuma dapet 500 ribu. Terus jalan pelan yang dulu diketawain. Jadi kelas finalty, 40 bocah, 50 ribu sebulan. Tiga bulan, nambah 6 juta. Dikurangi daftar tim sejuta sama gawang besi 500 ribu. Sesudah nutup rugi kemarin, Leo masih megang 4 juta. Worth it parah. Pas bocah muridnya jalan pelan di piala kades U12, sekampung gak ada yang ketawa. Bang Ronald ngerekam. Kali ini serius."
+}

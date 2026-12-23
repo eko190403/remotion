@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akal Si Joni — logo channel</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #222; }
+  /* kanvas logo persegi; YouTube memotongnya jadi lingkaran -> isi penting di tengah */
+  #logo { position: absolute; left: 50%; top: 50%; width: min(100vw, 100vh); height: min(100vw, 100vh); transform: translate(-50%, -50%); overflow: hidden;
+    background: repeating-conic-gradient(from 0deg at 50% 46%, rgba(255,255,255,.16) 0 7.5deg, rgba(255,255,255,0) 7.5deg 15deg), radial-gradient(circle at 50% 46%, #ffe45a 0%, #ffc21a 45%, #ff8a14 100%); }
+  #c { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #bingkai { position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 9999px rgba(0,0,0,.55); pointer-events: none; display: none; }
+  body.pratinjau #bingkai { display: block; }
+</style>
+</head><body>
+<div id="logo"><canvas id="c"></canvas><div id="bingkai"></div></div>
+<script src="../three.min.js"></script>
+<script src="../rig3d.js"></script>
+<script src="../joni3d.js"></script>
+<script src="../tokoh-seri3d.js"></script>
+<script src="../gerak3d.js"></script>
+<script src="../gerak-tambahan3d.js"></script>
+<script src="../properti3d.js"></script>
+<script src="logo.js"></script>
+</body></html>

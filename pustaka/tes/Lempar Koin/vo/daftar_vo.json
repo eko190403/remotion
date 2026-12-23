@@ -1,0 +1,234 @@
+[
+ {
+  "id": "D1",
+  "siapa": "Dimas",
+  "teks": "Gampang. Lempar koin. Gambar: lanjut. Angka: putus.",
+  "mulai": 0.049,
+  "akhir": 7.105,
+  "durasi": 7.06
+ },
+ {
+  "id": "D2",
+  "siapa": "Dimas",
+  "teks": "Lempar aja dulu.",
+  "mulai": 7.613,
+  "akhir": 8.712,
+  "durasi": 1.1
+ },
+ {
+  "id": "D3",
+  "siapa": "Dimas",
+  "teks": "Gambar.",
+  "mulai": 9.335,
+  "akhir": 10.226,
+  "durasi": 0.89
+ },
+ {
+  "id": "D4",
+  "siapa": "Dimas",
+  "teks": "Gambar lagi.",
+  "mulai": 10.71,
+  "akhir": 11.749,
+  "durasi": 1.04
+ },
+ {
+  "id": "D5",
+  "siapa": "Dimas",
+  "teks": "…Gambar.",
+  "mulai": 12.226,
+  "akhir": 13.274,
+  "durasi": 1.05
+ },
+ {
+  "id": "D6",
+  "siapa": "Dimas",
+  "teks": "Jon, ini udah skor tiga-nol.",
+  "mulai": 13.652,
+  "akhir": 15.893,
+  "durasi": 2.24
+ },
+ {
+  "id": "D7",
+  "siapa": "Dimas",
+  "teks": "Angka.",
+  "mulai": 16.436,
+  "akhir": 17.1,
+  "durasi": 0.66
+ },
+ {
+  "id": "D8",
+  "siapa": "Dimas",
+  "teks": "Skornya masih tiga-satu, lho.",
+  "mulai": 17.499,
+  "akhir": 19.162,
+  "durasi": 1.66
+ },
+ {
+  "id": "D9",
+  "siapa": "Dimas",
+  "teks": "Nah. Itu jawabanmu.",
+  "mulai": 19.649,
+  "akhir": 21.759,
+  "durasi": 2.11
+ },
+ {
+  "id": "J1",
+  "siapa": "Joni",
+  "teks": "YES!",
+  "mulai": 22.022,
+  "akhir": 22.894,
+  "durasi": 0.87
+ },
+ {
+  "id": "J2",
+  "siapa": "VO",
+  "teks": "Hubunganku kayak nasi putih: nggak salah, tapi nggak ada rasanya.",
+  "mulai": 23.495,
+  "akhir": 27.667,
+  "durasi": 4.17
+ },
+ {
+  "id": "J3",
+  "siapa": "VO",
+  "teks": "Mau lanjut, tapi hambar. Mau putus, belum siap.",
+  "mulai": 28.218,
+  "akhir": 33.036,
+  "durasi": 4.82
+ },
+ {
+  "id": "J4",
+  "siapa": "Joni",
+  "teks": "Masa hidup ditentuin koin?",
+  "mulai": 33.658,
+  "akhir": 35.361,
+  "durasi": 1.7
+ },
+ {
+  "id": "J5",
+  "siapa": "Joni",
+  "teks": "Best of three.",
+  "mulai": 35.75,
+  "akhir": 36.458,
+  "durasi": 0.71
+ },
+ {
+  "id": "J6",
+  "siapa": "Joni",
+  "teks": "Best of five.",
+  "mulai": 36.686,
+  "akhir": 37.43,
+  "durasi": 0.74
+ },
+ {
+  "id": "J7",
+  "siapa": "Joni",
+  "teks": "Best of seven.",
+  "mulai": 37.589,
+  "akhir": 38.491,
+  "durasi": 0.9
+ },
+ {
+  "id": "J8",
+  "siapa": "Joni",
+  "teks": "Itu babak penyisihan.",
+  "mulai": 38.768,
+  "akhir": 40.153,
+  "durasi": 1.39
+ },
+ {
+  "id": "J9",
+  "siapa": "VO",
+  "teks": "Yang bikin aku takut bukan hasil lemparannya. Tapi kenapa aku girang.",
+  "mulai": 40.778,
+  "akhir": 44.953,
+  "durasi": 4.18
+ },
+ {
+  "id": "J10",
+  "siapa": "Joni",
+  "teks": "Sin, aku mau ngomong…",
+  "mulai": 45.501,
+  "akhir": 47.39,
+  "durasi": 1.89
+ },
+ {
+  "id": "J11",
+  "siapa": "Joni",
+  "teks": "(ketawa)",
+  "mulai": 47.515,
+  "akhir": 48.395,
+  "durasi": 0.88
+ },
+ {
+  "id": "J12",
+  "siapa": "Joni",
+  "teks": "Iya.",
+  "mulai": 48.428,
+  "akhir": 49.127,
+  "durasi": 0.7
+ },
+ {
+  "id": "J13",
+  "siapa": "Joni",
+  "teks": "Makasih juga, Sin.",
+  "mulai": 49.232,
+  "akhir": 50.311,
+  "durasi": 1.08
+ },
+ {
+  "id": "J14",
+  "siapa": "VO",
+  "teks": "Malam itu kami putus. Dan itu obrolan paling seru kami selama setahun terakhir.",
+  "mulai": 50.72,
+  "akhir": 56.87,
+  "durasi": 6.15
+ },
+ {
+  "id": "J15",
+  "siapa": "Joni",
+  "teks": "…Kok malah asik pas udah putus?",
+  "mulai": 57.323,
+  "akhir": 59.39,
+  "durasi": 2.07
+ },
+ {
+  "id": "P1",
+  "siapa": "Penjual",
+  "teks": "Mas, Mbak, kami mau tutup, ya…",
+  "mulai": 59.39,
+  "akhir": 61.685,
+  "durasi": 2.3
+ },
+ {
+  "id": "S1",
+  "siapa": "Sinta",
+  "teks": "Jon, aku juga mau ngomong…",
+  "mulai": 62.244,
+  "akhir": 64.85,
+  "durasi": 2.61
+ },
+ {
+  "id": "S2",
+  "siapa": "Sinta",
+  "teks": "(ketawa)",
+  "mulai": 64.913,
+  "akhir": 65.352,
+  "durasi": 0.44
+ },
+ {
+  "id": "S3",
+  "siapa": "Sinta",
+  "teks": "Kamu juga ngerasa, ya?",
+  "mulai": 65.446,
+  "akhir": 66.752,
+  "durasi": 1.31
+ },
+ {
+  "id": "S4",
+  "siapa": "Sinta",
+  "teks": "Makasih ya, Jon.",
+  "mulai": 67.166,
+  "akhir": 68.225,
+  "durasi": 1.06
+ }
+]

@@ -1,0 +1,712 @@
+{
+ "ringkas": {
+  "nama": "PohonDikuliti",
+  "durasi": 128.2,
+  "kata": 365,
+  "kps": 2.85,
+  "nada_sd_semiton": 4.37,
+  "nada_rentang_p5_p95": 14.1,
+  "rentang_kalimat_rata": 8.8,
+  "tempo_kalimat_sd": 0.72,
+  "tempo_kalimat_min_max": [
+   1.4,
+   5.2
+  ],
+  "keras_kalimat_sd_dB": 2.54,
+  "jeda_n": 84,
+  "jeda_median": 0.2,
+  "jeda_p90": 0.27,
+  "jeda_gt_0_5": 1,
+  "akhir_turun_pct": 59.0,
+  "akhir_naik_pct": 28.0,
+  "kata_ditekan_pct": 0.0,
+  "contoh_tekan": []
+ },
+ "kalimat": [
+  {
+   "t": "Tahun kemarin, Galih diusir bapaknya, gara-gara nguliti 30 pohon kelengkeng warisan.",
+   "dur": 4.5,
+   "kps": 2.44,
+   "rentang": 7.0,
+   "nada": -2.3,
+   "turunNaik": -4.4,
+   "dB": 68.0
+  },
+  {
+   "t": "Bang Togar, juragan buah, ketawa.",
+   "dur": 1.82,
+   "kps": 2.75,
+   "rentang": 9.0,
+   "nada": -1.7,
+   "turunNaik": -0.9,
+   "dB": 70.2
+  },
+  {
+   "t": "Pohon kok dikulitin? Mau jual kelengkeng apa kayu bakar, li?",
+   "dur": 2.94,
+   "kps": 3.4,
+   "rentang": 12.4,
+   "nada": 5.8,
+   "turunNaik": 3.7,
+   "dB": 73.5
+  },
+  {
+   "t": "Masalahnya, kelengkeng sekampung berbuah barengan.",
+   "dur": 2.22,
+   "kps": 2.25,
+   "rentang": 7.8,
+   "nada": -0.9,
+   "turunNaik": -7.3,
+   "dB": 74.3
+  },
+  {
+   "t": "Pasarnya banjir. Bang Togar cuma nawar 8 ribu per kilo.",
+   "dur": 2.68,
+   "kps": 3.73,
+   "rentang": 6.7,
+   "nada": 0.4,
+   "turunNaik": -3.6,
+   "dB": 74.3
+  },
+  {
+   "t": "Tapi Galih punya cara biar panennya pas kelengkeng lagi langka.",
+   "dur": 2.86,
+   "kps": 3.5,
+   "rentang": 6.9,
+   "nada": -2.8,
+   "turunNaik": -2.4,
+   "dB": 73.2
+  },
+  {
+   "t": "Kulit batangnya diiris melingkar, terus dikupas.",
+   "dur": 2.34,
+   "kps": 2.56,
+   "rentang": 8.2,
+   "nada": -0.2,
+   "turunNaik": -5.8,
+   "dB": 71.3
+  },
+  {
+   "t": "Daun itu dapur pohon, masak gula.",
+   "dur": 2.12,
+   "kps": 2.83,
+   "rentang": 7.2,
+   "nada": -0.6,
+   "turunNaik": 2.8,
+   "dB": 70.6
+  },
+  {
+   "t": "Biasanya gulanya turun lewat kulit ke akar.",
+   "dur": 2.1,
+   "kps": 3.33,
+   "rentang": 8.2,
+   "nada": -0.6,
+   "turunNaik": -6.0,
+   "dB": 73.5
+  },
+  {
+   "t": "Kulitnya putus, gulanya ketahan di atas.",
+   "dur": 2.04,
+   "kps": 2.94,
+   "rentang": 9.1,
+   "nada": 0.3,
+   "turunNaik": 2.9,
+   "dB": 70.7
+  },
+  {
+   "t": "Pohonnya dipaksa berbunga, walau bukan musimnya.",
+   "dur": 2.46,
+   "kps": 2.44,
+   "rentang": 9.9,
+   "nada": 0.9,
+   "turunNaik": 2.3,
+   "dB": 74.5
+  },
+  {
+   "t": "Ini namanya pengeratan.",
+   "dur": 1.08,
+   "kps": 2.78,
+   "rentang": 4.6,
+   "nada": -2.7,
+   "turunNaik": -5.0,
+   "dB": 72.8
+  },
+  {
+   "t": "Tapi sebulan kemudian, pohon pertama malah layu.",
+   "dur": 2.54,
+   "kps": 2.76,
+   "rentang": 9.5,
+   "nada": -0.6,
+   "turunNaik": 5.5,
+   "dB": 73.6
+  },
+  {
+   "t": "Irisan pisaunya kelebaran.",
+   "dur": 1.26,
+   "kps": 2.38,
+   "rentang": 10.4,
+   "nada": 0.5,
+   "turunNaik": -8.0,
+   "dB": 74.0
+  },
+  {
+   "t": "Kulitnya nggak nyambung. Akarnya kelaparan.",
+   "dur": 2.1,
+   "kps": 2.38,
+   "rentang": 8.3,
+   "nada": 1.4,
+   "turunNaik": 7.1,
+   "dB": 70.7
+  },
+  {
+   "t": "Skill issue!",
+   "dur": 0.76,
+   "kps": 2.63,
+   "rentang": 11.9,
+   "nada": 8.3,
+   "turunNaik": -6.3,
+   "dB": 78.4
+  },
+  {
+   "t": "Galih nambah lukanya pakai lumpur tiap subuh.",
+   "dur": 1.98,
+   "kps": 3.54,
+   "rentang": 6.3,
+   "nada": -2.1,
+   "turunNaik": -7.0,
+   "dB": 73.7
+  },
+  {
+   "t": "Sampai kukunya item.",
+   "dur": 0.94,
+   "kps": 3.19,
+   "rentang": 10.8,
+   "nada": -1.7,
+   "turunNaik": -9.0,
+   "dB": 72.7
+  },
+  {
+   "t": "Empat pohon telanjur mati.",
+   "dur": 1.46,
+   "kps": 2.74,
+   "rentang": 5.7,
+   "nada": -2.4,
+   "turunNaik": -3.2,
+   "dB": 69.8
+  },
+  {
+   "t": "Bapaknya ngamuk. Galih diusir. Tinggal digubu kebun.",
+   "dur": 2.7,
+   "kps": 2.59,
+   "rentang": 9.0,
+   "nada": 0.2,
+   "turunNaik": -1.0,
+   "dB": 71.4
+  },
+  {
+   "t": "Di situ, dia bikin alat.",
+   "dur": 1.26,
+   "kps": 3.97,
+   "rentang": 11.3,
+   "nada": -1.2,
+   "turunNaik": -11.4,
+   "dB": 72.1
+  },
+  {
+   "t": "Dua mata gergaji diikat di satu gagang.",
+   "dur": 1.9,
+   "kps": 3.68,
+   "rentang": 8.4,
+   "nada": -2.4,
+   "turunNaik": -6.9,
+   "dB": 74.3
+  },
+  {
+   "t": "Jaraknya pas setengah senti.",
+   "dur": 1.28,
+   "kps": 3.12,
+   "rentang": 9.9,
+   "nada": -2.1,
+   "turunNaik": -4.0,
+   "dB": 70.4
+  },
+  {
+   "t": "Sisa pohonnya dikerat rapi semua.",
+   "dur": 1.52,
+   "kps": 3.29,
+   "rentang": 7.3,
+   "nada": -2.0,
+   "turunNaik": -1.7,
+   "dB": 73.1
+  },
+  {
+   "t": "Dua bulan kemudian, semuanya berbunga srempak.",
+   "dur": 2.4,
+   "kps": 2.5,
+   "rentang": 8.9,
+   "nada": 4.0,
+   "turunNaik": 8.5,
+   "dB": 75.2
+  },
+  {
+   "t": "Buat mupuk bunganya, tabungan 7 juta habis.",
+   "dur": 2.56,
+   "kps": 2.73,
+   "rentang": 7.2,
+   "nada": 1.5,
+   "turunNaik": 1.7,
+   "dB": 74.0
+  },
+  {
+   "t": "Tiap malem dia jaga parkir pasar.",
+   "dur": 1.46,
+   "kps": 4.11,
+   "rentang": 8.2,
+   "nada": 0.5,
+   "turunNaik": -6.1,
+   "dB": 76.5
+  },
+  {
+   "t": "Buat beli pupuk lagi.",
+   "dur": 0.8,
+   "kps": 5.0,
+   "rentang": 5.4,
+   "nada": -1.9,
+   "turunNaik": 2.4,
+   "dB": 74.1
+  },
+  {
+   "t": "Lima bulan kemudian, akhirnya panen.",
+   "dur": 1.9,
+   "kps": 2.63,
+   "rentang": 9.7,
+   "nada": -1.4,
+   "turunNaik": -11.3,
+   "dB": 72.3
+  },
+  {
+   "t": "Pas kelenkeng lagi kosong.",
+   "dur": 1.22,
+   "kps": 3.28,
+   "rentang": 7.6,
+   "nada": 3.0,
+   "turunNaik": 4.8,
+   "dB": 73.3
+  },
+  {
+   "t": "Ogah ditawar murah lagi.",
+   "dur": 1.32,
+   "kps": 3.03,
+   "rentang": 8.4,
+   "nada": -2.6,
+   "turunNaik": -7.3,
+   "dB": 71.4
+  },
+  {
+   "t": "Galih jualan sendiri di pasar.",
+   "dur": 1.14,
+   "kps": 4.39,
+   "rentang": 8.3,
+   "nada": -1.2,
+   "turunNaik": -5.7,
+   "dB": 77.2
+  },
+  {
+   "t": "Yang gede cepat laku.",
+   "dur": 0.9,
+   "kps": 4.44,
+   "rentang": 12.8,
+   "nada": -1.2,
+   "turunNaik": -6.0,
+   "dB": 73.8
+  },
+  {
+   "t": "Yang kecil, nggak ada yang mau.",
+   "dur": 1.16,
+   "kps": 5.17,
+   "rentang": 11.1,
+   "nada": -1.2,
+   "turunNaik": 4.5,
+   "dB": 75.2
+  },
+  {
+   "t": "Numpuk sampai keriput.",
+   "dur": 0.96,
+   "kps": 3.13,
+   "rentang": 11.9,
+   "nada": -1.9,
+   "turunNaik": -9.5,
+   "dB": 70.2
+  },
+  {
+   "t": "Dibuang ke belakang gubuk.",
+   "dur": 0.98,
+   "kps": 4.08,
+   "rentang": 7.0,
+   "nada": -3.4,
+   "turunNaik": -4.5,
+   "dB": 72.2
+  },
+  {
+   "t": "Begitu yang gede habis, dia catat di buku.",
+   "dur": 1.84,
+   "kps": 4.35,
+   "rentang": 10.5,
+   "nada": -1.1,
+   "turunNaik": -10.5,
+   "dB": 72.9
+  },
+  {
+   "t": "Laku 300 kilo.",
+   "dur": 0.98,
+   "kps": 3.06,
+   "rentang": 10.4,
+   "nada": -3.1,
+   "turunNaik": -4.4,
+   "dB": 72.0
+  },
+  {
+   "t": "30 ribu se kilo.",
+   "dur": 0.96,
+   "kps": 4.17,
+   "rentang": 9.1,
+   "nada": -0.5,
+   "turunNaik": 4.6,
+   "dB": 74.2
+  },
+  {
+   "t": "Dapat 9 juta.",
+   "dur": 1.02,
+   "kps": 2.94,
+   "rentang": 6.5,
+   "nada": 0.5,
+   "turunNaik": 4.3,
+   "dB": 73.4
+  },
+  {
+   "t": "Padahal, modalnya 11 juta.",
+   "dur": 1.5,
+   "kps": 2.67,
+   "rentang": 8.2,
+   "nada": -0.5,
+   "turunNaik": -2.0,
+   "dB": 75.1
+  },
+  {
+   "t": "Masih rugi 2 juta.",
+   "dur": 1.1,
+   "kps": 3.64,
+   "rentang": 6.2,
+   "nada": 3.7,
+   "turunNaik": 3.6,
+   "dB": 72.3
+  },
+  {
+   "t": "Malemnya, galih kelaparan.",
+   "dur": 1.3,
+   "kps": 2.31,
+   "rentang": 9.5,
+   "nada": -2.8,
+   "turunNaik": -10.3,
+   "dB": 73.0
+  },
+  {
+   "t": "Ngupas satu yang keriput.",
+   "dur": 1.02,
+   "kps": 3.92,
+   "rentang": 9.4,
+   "nada": -3.8,
+   "turunNaik": -7.0,
+   "dB": 68.5
+  },
+  {
+   "t": "Lah, dagingnya legit kayak kurma.",
+   "dur": 1.82,
+   "kps": 2.75,
+   "rentang": 12.7,
+   "nada": 7.5,
+   "turunNaik": 15.0,
+   "dB": 71.1
+  },
+  {
+   "t": "Underrated.",
+   "dur": 0.44,
+   "kps": 2.27,
+   "rentang": 3.3,
+   "nada": -4.3,
+   "turunNaik": -2.5,
+   "dB": 73.8
+  },
+  {
+   "t": "Sisanya dia jemur sampai kulitnya keras.",
+   "dur": 1.76,
+   "kps": 3.41,
+   "rentang": 7.5,
+   "nada": -2.0,
+   "turunNaik": -5.4,
+   "dB": 75.9
+  },
+  {
+   "t": "Jadi kelenkeng kering buat wedang.",
+   "dur": 1.34,
+   "kps": 3.73,
+   "rentang": 4.6,
+   "nada": -2.0,
+   "turunNaik": 0.5,
+   "dB": 74.1
+  },
+  {
+   "t": "Begitu kering, dia bawa ke pasar.",
+   "dur": 1.44,
+   "kps": 4.17,
+   "rentang": 7.3,
+   "nada": 1.0,
+   "turunNaik": -6.1,
+   "dB": 74.3
+  },
+  {
+   "t": "Eh, malah itu yang diantri.",
+   "dur": 1.48,
+   "kps": 3.38,
+   "rentang": 6.4,
+   "nada": 8.9,
+   "turunNaik": 0.4,
+   "dB": 72.9
+  },
+  {
+   "t": "Tahun ini, semua pohon dikerat lagi pakai alat itu.",
+   "dur": 2.32,
+   "kps": 3.88,
+   "rentang": 9.3,
+   "nada": 1.0,
+   "turunNaik": -8.1,
+   "dB": 75.5
+  },
+  {
+   "t": "Pupuknya cukup, hasilnya berlipat.",
+   "dur": 1.66,
+   "kps": 2.41,
+   "rentang": 11.9,
+   "nada": 1.2,
+   "turunNaik": 10.8,
+   "dB": 69.6
+  },
+  {
+   "t": "Yang kecil langsung dijemur.",
+   "dur": 1.12,
+   "kps": 3.57,
+   "rentang": 13.6,
+   "nada": 2.7,
+   "turunNaik": -7.6,
+   "dB": 75.9
+  },
+  {
+   "t": "Nggak ada yang kebuang.",
+   "dur": 0.76,
+   "kps": 5.26,
+   "rentang": 10.0,
+   "nada": -1.4,
+   "turunNaik": -4.0,
+   "dB": 73.7
+  },
+  {
+   "t": "Kelenkengnya kesohor.",
+   "dur": 1.02,
+   "kps": 1.96,
+   "rentang": 6.4,
+   "nada": 0.1,
+   "turunNaik": -0.3,
+   "dB": 75.2
+  },
+  {
+   "t": "Harganya naik.",
+   "dur": 0.64,
+   "kps": 3.12,
+   "rentang": 10.0,
+   "nada": 6.7,
+   "turunNaik": 9.5,
+   "dB": 74.0
+  },
+  {
+   "t": "Bang togar sampai ikut antri.",
+   "dur": 1.22,
+   "kps": 4.1,
+   "rentang": 6.8,
+   "nada": 3.7,
+   "turunNaik": 3.8,
+   "dB": 77.1
+  },
+  {
+   "t": "Takut kehabisan.",
+   "dur": 0.78,
+   "kps": 2.56,
+   "rentang": 5.7,
+   "nada": 6.5,
+   "turunNaik": 3.6,
+   "dB": 77.1
+  },
+  {
+   "t": "FOMO.",
+   "dur": 0.44,
+   "kps": 2.27,
+   "rentang": 16.3,
+   "nada": 4.5,
+   "turunNaik": -14.3,
+   "dB": 77.5
+  },
+  {
+   "t": "Pas panen tahun ini selesai,",
+   "dur": 1.22,
+   "kps": 4.1,
+   "rentang": 12.7,
+   "nada": 2.1,
+   "turunNaik": -5.2,
+   "dB": 75.2
+  },
+  {
+   "t": "galih buka buku catatannya lagi.",
+   "dur": 1.28,
+   "kps": 3.91,
+   "rentang": 8.9,
+   "nada": -2.3,
+   "turunNaik": -8.2,
+   "dB": 74.2
+  },
+  {
+   "t": "Kelenkeng segar laku 900 kilo.",
+   "dur": 1.76,
+   "kps": 2.84,
+   "rentang": 7.2,
+   "nada": -0.1,
+   "turunNaik": -4.0,
+   "dB": 75.1
+  },
+  {
+   "t": "40 ribu se kilo.",
+   "dur": 0.94,
+   "kps": 4.26,
+   "rentang": 9.7,
+   "nada": 1.8,
+   "turunNaik": -2.5,
+   "dB": 73.8
+  },
+  {
+   "t": "36 juta.",
+   "dur": 1.38,
+   "kps": 1.45,
+   "rentang": 7.0,
+   "nada": 7.5,
+   "turunNaik": 5.1,
+   "dB": 72.8
+  },
+  {
+   "t": "Terus yang kecil?",
+   "dur": 0.78,
+   "kps": 3.85,
+   "rentang": 10.7,
+   "nada": 10.2,
+   "turunNaik": 0.7,
+   "dB": 72.1
+  },
+  {
+   "t": "Yang dulu keriput?",
+   "dur": 0.66,
+   "kps": 4.55,
+   "rentang": 9.6,
+   "nada": 3.0,
+   "turunNaik": 1.4,
+   "dB": 70.6
+  },
+  {
+   "t": "Jadi 200 kilo kelenkeng kering.",
+   "dur": 1.38,
+   "kps": 3.62,
+   "rentang": 8.4,
+   "nada": -1.1,
+   "turunNaik": -10.1,
+   "dB": 75.1
+  },
+  {
+   "t": "70 ribu se kilo.",
+   "dur": 0.92,
+   "kps": 4.35,
+   "rentang": 13.7,
+   "nada": 4.3,
+   "turunNaik": -8.7,
+   "dB": 76.7
+  },
+  {
+   "t": "Nambah 14 juta.",
+   "dur": 1.22,
+   "kps": 2.46,
+   "rentang": 6.6,
+   "nada": 7.5,
+   "turunNaik": 4.6,
+   "dB": 78.0
+  },
+  {
+   "t": "Setelah nutup biaya sama rugi kemarin,",
+   "dur": 1.7,
+   "kps": 3.53,
+   "rentang": 9.7,
+   "nada": -0.3,
+   "turunNaik": -8.3,
+   "dB": 75.8
+  },
+  {
+   "t": "galih masih pegang 38 juta.",
+   "dur": 1.8,
+   "kps": 2.78,
+   "rentang": 7.9,
+   "nada": -0.6,
+   "turunNaik": -7.4,
+   "dB": 72.8
+  },
+  {
+   "t": "Bersih.",
+   "dur": 0.48,
+   "kps": 2.08,
+   "rentang": 12.4,
+   "nada": -1.3,
+   "turunNaik": -5.3,
+   "dB": 66.2
+  },
+  {
+   "t": "Denger kabar itu, bapaknya datang ke gubuk.",
+   "dur": 1.92,
+   "kps": 3.65,
+   "rentang": 7.8,
+   "nada": -0.4,
+   "turunNaik": -7.3,
+   "dB": 73.2
+  },
+  {
+   "t": "Minta pohon belakang rumah dikulitin juga.",
+   "dur": 1.58,
+   "kps": 3.8,
+   "rentang": 5.9,
+   "nada": -1.5,
+   "turunNaik": 4.3,
+   "dB": 77.3
+  },
+  {
+   "t": "Galih pulang.",
+   "dur": 0.74,
+   "kps": 2.7,
+   "rentang": 9.2,
+   "nada": -0.7,
+   "turunNaik": -6.6,
+   "dB": 65.2
+  },
+  {
+   "t": "Bawa gergajinya.",
+   "dur": 0.6,
+   "kps": 3.33,
+   "rentang": 6.5,
+   "nada": -3.5,
+   "turunNaik": -5.1,
+   "dB": 76.1
+  }
+ ],
+ "teks": "Tahun kemarin, Galih diusir bapaknya, gara-gara nguliti 30 pohon kelengkeng warisan. Bang Togar, juragan buah, ketawa. Pohon kok dikulitin? Mau jual kelengkeng apa kayu bakar, li? Masalahnya, kelengkeng sekampung berbuah barengan. Pasarnya banjir. Bang Togar cuma nawar 8 ribu per kilo. Tapi Galih punya cara biar panennya pas kelengkeng lagi langka. Kulit batangnya diiris melingkar, terus dikupas. Daun itu dapur pohon, masak gula. Biasanya gulanya turun lewat kulit ke akar. Kulitnya putus, gulanya ketahan di atas. Pohonnya dipaksa berbunga, walau bukan musimnya. Ini namanya pengeratan. Tapi sebulan kemudian, pohon pertama malah layu. Irisan pisaunya kelebaran. Kulitnya nggak nyambung. Akarnya kelaparan. Skill issue! Galih nambah lukanya pakai lumpur tiap subuh. Sampai kukunya item. Empat pohon telanjur mati. Bapaknya ngamuk. Galih diusir. Tinggal digubu kebun. Di situ, dia bikin alat. Dua mata gergaji diikat di satu gagang. Jaraknya pas setengah senti. Sisa pohonnya dikerat rapi semua. Dua bulan kemudian, semuanya berbunga srempak. Buat mupuk bunganya, tabungan 7 juta habis. Tiap malem dia jaga parkir pasar. Buat beli pupuk lagi. Lima bulan kemudian, akhirnya panen. Pas kelenkeng lagi kosong. Ogah ditawar murah lagi. Galih jualan sendiri di pasar. Yang gede cepat laku. Yang kecil, nggak ada yang mau. Numpuk sampai keriput. Dibuang ke belakang gubuk. Begitu yang gede habis, dia catat di buku. Laku 300 kilo. 30 ribu se kilo. Dapat 9 juta. Padahal, modalnya 11 juta. Masih rugi 2 juta. Malemnya, galih kelaparan. Ngupas satu yang keriput. Lah, dagingnya legit kayak kurma. Underrated. Sisanya dia jemur sampai kulitnya keras. Jadi kelenkeng kering buat wedang. Begitu kering, dia bawa ke pasar. Eh, malah itu yang diantri. Tahun ini, semua pohon dikerat lagi pakai alat itu. Pupuknya cukup, hasilnya berlipat. Yang kecil langsung dijemur. Nggak ada yang kebuang. Kelenkengnya kesohor. Harganya naik. Bang togar sampai ikut antri. Takut kehabisan. FOMO. Pas panen tahun ini selesai, galih buka buku catatannya lagi. Kelenkeng segar laku 900 kilo. 40 ribu se kilo. 36 juta. Terus yang kecil? Yang dulu keriput? Jadi 200 kilo kelenkeng kering. 70 ribu se kilo. Nambah 14 juta. Setelah nutup biaya sama rugi kemarin, galih masih pegang 38 juta. Bersih. Denger kabar itu, bapaknya datang ke gubuk. Minta pohon belakang rumah dikulitin juga. Galih pulang. Bawa gergajinya."
+}

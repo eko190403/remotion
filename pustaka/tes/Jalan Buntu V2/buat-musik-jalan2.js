@@ -1,0 +1,24 @@
+// MUSIK "JALAN BUNTU V2" (sintetis) -> _sfx/musik.wav. Ikut suasana: heran -> penasaran -> hangat -> tekun -> terang -> hujan -> lolos/BRAK -> galak -> tekun -> tegang -> hantam -> hening -> lega -> twist -> jenaka -> fajar haru -> hentak "Sengaja".
+const SYN = require("../synth-audio-ep3.js"), path = require("path"), P2 = 2 * Math.PI, KT = require("./vo/kata.json"), KL = {}; KT.forEach((q) => (KL[q[3]] = KL[q[3]] || []).push(q)); const w = (n, i) => KL[n][i || 0][1];
+SYN.buatMusik(path.join(__dirname, "_sfx"), "musik.wav", 107.2, ({ pad, petik, pizz, timpani, tambah, rnd }) => {
+  const dung = (t, v) => tambah(t, 0.4, (x) => Math.exp(-11 * x) * Math.sin(P2 * (95 * x + 5.5 * (1 - Math.exp(-28 * x)))), -0.1, v), tak = (t, v) => tambah(t, 0.12, (x) => Math.exp(-42 * x) * (0.7 * Math.sin(P2 * 420 * x) + 0.5 * (rnd() * 2 - 1)), 0.2, v);
+  const pola = (a, b, bpm, mel, bas, v) => { const B = 60 / bpm; for (let t = a, k = 0; t < b - 0.05; t += B, k++) { const m = mel[k % mel.length]; if (m) petik(m, t, v, k % 2 ? 0.25 : -0.25); if (bas && k % 2 === 0) pizz(bas[(k / 2) % bas.length], t, v * 1.7, -0.2); } };
+  const kendang = (a, b, bpm, v, R) => { const B = 60 / bpm / 2; for (let t = a, k = 0; t < b - 0.03; t += B, k++) { const c = R[k % R.length]; if (c === "D") dung(t, v); else if (c === "t") tak(t, v * 0.5); } };
+  const lagu = (a, j, Q, v) => Q.forEach((m, i) => m && petik(m, a + i * j, v, i % 2 ? 0.2 : -0.2)), bid = (a, d, ms, v) => ms.forEach((m, j) => pad(m, a, d, v, (j - 1) * 0.2)), akor = (t, ms, v) => { timpani(t, v * 9); ms.forEach((m, i) => petik(m, t + i * 0.03, v, i * 0.1 - 0.2)); };
+  const jahil = (a, b, v) => { pola(a, b, 118, [57, 0, 60, 61, 0, 64, 61, 0], [33, 40], v); kendang(a, b, 118, v * 1.9, "D..tD.t."); };
+  const A = w(1, 12), b2 = w(2), b3 = w(3), b4 = w(4), jadi = w(4, 22), b5 = w(5), b6 = w(6), lol = w(6, 18), brak = w(6, 21) + 0.1, b7 = w(7), b8 = w(8), amb = w(8, 22), b9 = w(9), c0 = w(10), bl = w(10, 10), c1 = w(11), c2 = w(12), hit = w(12, 2), sel = w(12, 12), c3 = w(13), au = w(13, 12), c4 = w(14), se = w(14, 16);
+  timpani(0.02, 0.4); pola(0.05, A - 0.15, 128, [69, 72, 76, 72, 74, 71, 76, 79], [45, 40], 0.042); kendang(0.05, A - 0.15, 128, 0.085, "D.ttD.tt"); akor(A + 0.45, [45, 57, 64, 69], 0.05);
+  bid(b2 - 0.1, b3 - b2, [45, 52], 0.012); pola(b2, b3 - 0.2, 108, [69, 0, 72, 0, 71, 0, 67, 0], [45, 43], 0.036); kendang(w(2, 10), b3 - 0.2, 108, 0.06, "D...t...");
+  bid(b3, w(3, 17) - b3, [45, 52, 60], 0.014); lagu(b3 + 0.1, 0.72, [72, 71, 67, 69, 65, 64, 62, 60], 0.034); pola(w(3, 17), b4 - 0.1, 100, [64, 0, 67, 69], [40, 45], 0.034);
+  bid(b4, 5.5, [48, 55], 0.011); pola(b4, w(4, 14), 104, [60, 64, 67, 64, 62, 65, 69, 65], [48, 43], 0.034); pola(w(4, 14), jadi - 0.3, 126, [67, 71, 74, 71, 69, 72, 76, 72], [43, 45], 0.037); kendang(w(4, 14), jadi - 0.3, 126, 0.07, "D.t.D.tt"); akor(jadi, [48, 60, 64, 67, 72, 76], 0.048);
+  bid(b5, b6 - b5, [48, 55, 64], 0.01); pola(b5 + 0.05, b6 - 0.4, 116, [72, 76, 79, 76, 74, 77, 81, 77, 71, 74, 79, 74, 72, 76, 79, 84], [48, 41, 43, 48], 0.035); kendang(w(5, 10), w(5, 20), 116, 0.06, "D...D.t."); akor(w(5, 21), [48, 60, 67, 72, 79], 0.044);
+  timpani(b6, 0.5); bid(b6, lol - b6, [33, 40, 46], 0.019); pola(b6 + 0.3, lol - 0.2, 90, [57, 0, 56, 0, 52, 0, 51, 0], [33, 32], 0.036); pola(w(6, 15), brak - 0.05, 138, [57, 58, 60, 61, 63, 64, 66, 67], [33, 34], 0.044); kendang(w(6, 15), brak - 0.05, 138, 0.085, "DtDtDDtt"); akor(brak, [33, 45, 51, 57], 0.06);
+  jahil(b7 - 0.05, b8 - 0.25, 0.046); timpani(b7 + 0.4, 0.5);
+  pola(b8, w(8, 16), 120, [57, 60, 64, 60, 59, 62, 65, 62], [45, 41, 43, 40], 0.037); kendang(b8, w(8, 16), 120, 0.075, "D.t.D.tt"); bid(w(8, 16), 2.2, [45, 52], 0.012); lagu(w(8, 16), 0.45, [72, 71, 69, 67], 0.032); timpani(amb, 0.45); lagu(amb + 0.35, 0.09, [72, 76, 79, 84], 0.046);
+  jahil(b9 - 0.05, c0 - 0.3, 0.043);
+  bid(c0 - 0.1, bl - c0, [33, 40], 0.018); pola(c0, bl - 0.1, 126, [45, 0, 45, 46, 45, 0, 48, 46], [33], 0.04); kendang(c0, bl, 126, 0.08, "D.D.D.tt"); timpani(bl, 0.6); bid(bl, c2 - bl, [33, 39, 45], 0.02); pola(bl, c1, 144, [57, 58, 57, 61, 57, 58, 63, 61], [33, 34], 0.045); kendang(bl, c1, 144, 0.1, "DtDtDDtt"); pola(c1, hit - 0.12, 156, [60, 61, 63, 64, 66, 67, 69, 70], [36, 37, 39, 40], 0.05); kendang(c1, hit - 0.12, 156, 0.115, "DtDDDtDD");
+  akor(hit, [33, 45, 52], 0.07); bid(hit + 0.5, 2.6, [33, 45], 0.012); akor(sel - 0.05, [48, 60, 64, 67, 72], 0.048); lagu(sel + 0.15, 0.1, [76, 79, 84, 88], 0.044);
+  akor(c3, [39, 51, 57, 63], 0.055); pola(w(13, 2), au - 0.15, 112, [60, 0, 64, 67, 0, 66, 67, 0], [36, 43], 0.04); kendang(w(13, 2), au - 0.15, 112, 0.075, "D..tD.t."); lagu(au, 0.34, [67, 66, 65, 64, 60], 0.046); timpani(w(13, 15), 0.5);
+  bid(c4 - 0.3, se - c4, [48, 55, 64], 0.014); lagu(c4, 0.62, [76, 74, 72, 67, 69, 72, 74, 76, 79, 77, 76, 74], 0.034);
+  akor(se + 0.02, [36, 48, 60, 64, 67, 72, 84], 0.062);
+}, 72.0);

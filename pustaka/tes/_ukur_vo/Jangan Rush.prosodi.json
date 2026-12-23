@@ -1,0 +1,418 @@
+{
+ "ringkas": {
+  "nama": "Jangan Rush",
+  "durasi": 113.3,
+  "kata": 314,
+  "kps": 2.77,
+  "nada_sd_semiton": 4.62,
+  "nada_rentang_p5_p95": 15.2,
+  "rentang_kalimat_rata": 8.5,
+  "tempo_kalimat_sd": 0.53,
+  "tempo_kalimat_min_max": [
+   2.0,
+   4.2
+  ],
+  "keras_kalimat_sd_dB": 2.3,
+  "jeda_n": 69,
+  "jeda_median": 0.18,
+  "jeda_p90": 0.26,
+  "jeda_gt_0_5": 0,
+  "akhir_turun_pct": 45.0,
+  "akhir_naik_pct": 31.0,
+  "kata_ditekan_pct": 0.6,
+  "contoh_tekan": [
+   "twist,",
+   "12"
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Dua bulan lalu, Raka jual HP gaming, buat beli seribu telur, terus diamplas satu-satu.",
+   "dur": 4.98,
+   "kps": 2.81,
+   "rentang": 9.3,
+   "nada": -0.6,
+   "turunNaik": -6.0,
+   "dB": 66.6
+  },
+  {
+   "t": "Pak Broto, juragan telur, ketawa.",
+   "dur": 2.08,
+   "kps": 2.4,
+   "rentang": 9.1,
+   "nada": -2.4,
+   "turunNaik": -3.7,
+   "dB": 72.8
+  },
+  {
+   "t": "Jual HP buat ngamplas telur, mending pusreng lagi, kak!",
+   "dur": 3.02,
+   "kps": 2.98,
+   "rentang": 12.2,
+   "nada": 4.0,
+   "turunNaik": -2.9,
+   "dB": 75.2
+  },
+  {
+   "t": "Tapi, Raka punya cara biar telur bebek itu lebih mahal, dijadiin telur asin.",
+   "dur": 4.24,
+   "kps": 3.07,
+   "rentang": 6.4,
+   "nada": -1.7,
+   "turunNaik": -8.3,
+   "dB": 72.5
+  },
+  {
+   "t": "Kenapa diamplas?",
+   "dur": 0.84,
+   "kps": 2.38,
+   "rentang": 12.5,
+   "nada": -2.0,
+   "turunNaik": 4.6,
+   "dB": 75.1
+  },
+  {
+   "t": "Biar pori-porinya kebuka, terus dibalut adonan bubuk bata merah sama garam.",
+   "dur": 4.16,
+   "kps": 2.64,
+   "rentang": 7.3,
+   "nada": -1.7,
+   "turunNaik": -1.6,
+   "dB": 73.0
+  },
+  {
+   "t": "Garamnya masuk lewat pori-pori, narik air dari kuning telur.",
+   "dur": 3.12,
+   "kps": 2.88,
+   "rentang": 7.8,
+   "nada": -0.9,
+   "turunNaik": 0.1,
+   "dB": 73.4
+  },
+  {
+   "t": "Kuningnya jadi masir, kayak pasir halus.",
+   "dur": 2.18,
+   "kps": 2.75,
+   "rentang": 11.1,
+   "nada": 3.2,
+   "turunNaik": 10.0,
+   "dB": 74.9
+  },
+  {
+   "t": "Ini namanya osmosis.",
+   "dur": 1.46,
+   "kps": 2.05,
+   "rentang": 7.3,
+   "nada": -0.8,
+   "turunNaik": 3.6,
+   "dB": 75.8
+  },
+  {
+   "t": "Begitu terbalut, disimpan di ember dua minggu.",
+   "dur": 2.36,
+   "kps": 2.97,
+   "rentang": 6.7,
+   "nada": -1.3,
+   "turunNaik": -4.3,
+   "dB": 73.3
+  },
+  {
+   "t": "Jangan rush, farming dulu.",
+   "dur": 1.7,
+   "kps": 2.35,
+   "rentang": 11.5,
+   "nada": 3.4,
+   "turunNaik": 6.0,
+   "dB": 75.5
+  },
+  {
+   "t": "Tapi hari ketiga, embernya bau busuk.",
+   "dur": 2.26,
+   "kps": 2.65,
+   "rentang": 7.0,
+   "nada": -0.7,
+   "turunNaik": 5.9,
+   "dB": 71.2
+  },
+  {
+   "t": "Ternyata ada telur yang retak, terus busuk.",
+   "dur": 2.16,
+   "kps": 3.24,
+   "rentang": 7.7,
+   "nada": -1.4,
+   "turunNaik": 5.0,
+   "dB": 69.3
+  },
+  {
+   "t": "Amplasnya kekencangan, skill issue.",
+   "dur": 2.0,
+   "kps": 2.0,
+   "rentang": 6.7,
+   "nada": 0.3,
+   "turunNaik": -0.5,
+   "dB": 73.0
+  },
+  {
+   "t": "Raka bongkar ember, adonannya dikerok satu-satu, sampai tangannya perih dan agaram.",
+   "dur": 4.28,
+   "kps": 2.57,
+   "rentang": 8.9,
+   "nada": -1.5,
+   "turunNaik": -9.3,
+   "dB": 72.4
+  },
+  {
+   "t": "Akhirnya, dia taruh senter di bawah gelas, telurnya di atasnya.",
+   "dur": 3.06,
+   "kps": 3.27,
+   "rentang": 7.7,
+   "nada": -1.5,
+   "turunNaik": -6.7,
+   "dB": 75.0
+  },
+  {
+   "t": "Yang retak kelihatan garis terang, langsung dibuang.",
+   "dur": 2.48,
+   "kps": 2.82,
+   "rentang": 11.6,
+   "nada": 2.8,
+   "turunNaik": -4.4,
+   "dB": 73.2
+  },
+  {
+   "t": "Yang mulus dibalut lagi.",
+   "dur": 1.24,
+   "kps": 3.23,
+   "rentang": 8.1,
+   "nada": -1.5,
+   "turunNaik": 3.0,
+   "dB": 76.5
+  },
+  {
+   "t": "Sambil nunggu, tiap malam dia jaga warung, soalnya uangnya habis buat telur.",
+   "dur": 3.96,
+   "kps": 3.03,
+   "rentang": 7.6,
+   "nada": -0.8,
+   "turunNaik": -1.0,
+   "dB": 74.0
+  },
+  {
+   "t": "Dua minggu kemudian, dia rebus satu, terus dibelah di depan warung.",
+   "dur": 3.34,
+   "kps": 3.29,
+   "rentang": 8.2,
+   "nada": -0.8,
+   "turunNaik": -6.7,
+   "dB": 74.0
+  },
+  {
+   "t": "Orang-orang langsung ngumpul, kuningnya oranye, minyaknya sampai netes.",
+   "dur": 3.98,
+   "kps": 2.01,
+   "rentang": 7.3,
+   "nada": 7.5,
+   "turunNaik": 6.5,
+   "dB": 73.0
+  },
+  {
+   "t": "Semua telurnya direbus, terus dijual di depan pasar.",
+   "dur": 2.4,
+   "kps": 3.33,
+   "rentang": 10.0,
+   "nada": -0.8,
+   "turunNaik": -11.3,
+   "dB": 74.1
+  },
+  {
+   "t": "Tapi yang cangkangnya pecah pas direbus numpuk, soalnya tipis kena amplas.",
+   "dur": 3.72,
+   "kps": 2.96,
+   "rentang": 8.1,
+   "nada": -1.5,
+   "turunNaik": -2.0,
+   "dB": 70.3
+  },
+  {
+   "t": "Laku 600 butir, sebutir 5000.",
+   "dur": 2.18,
+   "kps": 2.29,
+   "rentang": 7.6,
+   "nada": -0.6,
+   "turunNaik": -0.2,
+   "dB": 72.6
+  },
+  {
+   "t": "Dapat 3 juta, padahal modalnya 3,5 juta.",
+   "dur": 2.96,
+   "kps": 2.36,
+   "rentang": 9.0,
+   "nada": -0.4,
+   "turunNaik": 0.6,
+   "dB": 71.8
+  },
+  {
+   "t": "Masih rugi 500 ribu.",
+   "dur": 1.34,
+   "kps": 2.99,
+   "rentang": 12.5,
+   "nada": 3.1,
+   "turunNaik": -10.7,
+   "dB": 74.9
+  },
+  {
+   "t": "Dia belah telur yang pecah.",
+   "dur": 1.24,
+   "kps": 4.03,
+   "rentang": 7.7,
+   "nada": -1.6,
+   "turunNaik": -7.8,
+   "dB": 73.3
+  },
+  {
+   "t": "Plot twist, kuningnya tetap masir.",
+   "dur": 1.88,
+   "kps": 2.66,
+   "rentang": 5.9,
+   "nada": 10.6,
+   "turunNaik": -6.0,
+   "dB": 74.2
+  },
+  {
+   "t": "Jadi telurnya dihancurin, dimasak jadi saus buat ayam goreng telur asin.",
+   "dur": 3.88,
+   "kps": 2.84,
+   "rentang": 9.9,
+   "nada": -1.4,
+   "turunNaik": 6.5,
+   "dB": 75.7
+  },
+  {
+   "t": "Eh, malah itu yang auto diantri.",
+   "dur": 1.82,
+   "kps": 3.3,
+   "rentang": 11.8,
+   "nada": 3.0,
+   "turunNaik": -11.3,
+   "dB": 75.4
+  },
+  {
+   "t": "Bulan berikutnya, telurnya dia tambah pelan-pelan sampai 3000.",
+   "dur": 3.3,
+   "kps": 2.42,
+   "rentang": 7.4,
+   "nada": -0.9,
+   "turunNaik": -5.8,
+   "dB": 74.6
+  },
+  {
+   "t": "Nggak ada lagi yang kebuang.",
+   "dur": 1.18,
+   "kps": 4.24,
+   "rentang": 7.8,
+   "nada": 0.0,
+   "turunNaik": -3.9,
+   "dB": 77.2
+  },
+  {
+   "t": "Pak Broto sampai ikut antri beli ayamnya.",
+   "dur": 1.96,
+   "kps": 3.57,
+   "rentang": 9.9,
+   "nada": -1.1,
+   "turunNaik": -2.8,
+   "dB": 75.1
+  },
+  {
+   "t": "Akhir bulan, Raka buka buku catatannya.",
+   "dur": 1.98,
+   "kps": 3.03,
+   "rentang": 8.6,
+   "nada": -1.6,
+   "turunNaik": -9.3,
+   "dB": 74.2
+  },
+  {
+   "t": "Telur asin laku 2000 lebih.",
+   "dur": 1.58,
+   "kps": 3.16,
+   "rentang": 5.2,
+   "nada": 3.6,
+   "turunNaik": 4.0,
+   "dB": 78.7
+  },
+  {
+   "t": "Dapat 12 juta.",
+   "dur": 1.0,
+   "kps": 3.0,
+   "rentang": 6.9,
+   "nada": 8.6,
+   "turunNaik": 5.1,
+   "dB": 77.6
+  },
+  {
+   "t": "Terus, yang pecah, yang dulu nggak laku?",
+   "dur": 1.76,
+   "kps": 3.98,
+   "rentang": 10.8,
+   "nada": 4.0,
+   "turunNaik": -0.6,
+   "dB": 72.3
+  },
+  {
+   "t": "Jadi 600 porsi ayam, seporsi 15 ribu.",
+   "dur": 2.72,
+   "kps": 2.57,
+   "rentang": 8.4,
+   "nada": -0.4,
+   "turunNaik": 2.8,
+   "dB": 74.9
+  },
+  {
+   "t": "Nambah 9 juta, no debat.",
+   "dur": 1.74,
+   "kps": 2.87,
+   "rentang": 6.2,
+   "nada": 8.3,
+   "turunNaik": 4.4,
+   "dB": 76.2
+  },
+  {
+   "t": "Dipotong semua biaya sama rugi kemarin, sisa 7 juta.",
+   "dur": 2.9,
+   "kps": 3.1,
+   "rentang": 9.4,
+   "nada": -2.1,
+   "turunNaik": -6.5,
+   "dB": 73.6
+  },
+  {
+   "t": "Cuan bersih.",
+   "dur": 0.74,
+   "kps": 2.7,
+   "rentang": 6.4,
+   "nada": 10.1,
+   "turunNaik": -0.6,
+   "dB": 79.7
+  },
+  {
+   "t": "Besoknya, HP gaming itu dia beli lagi.",
+   "dur": 1.96,
+   "kps": 3.57,
+   "rentang": 6.5,
+   "nada": -1.7,
+   "turunNaik": -1.1,
+   "dB": 74.9
+  },
+  {
+   "t": "Bukan buat push rank, tapi buat buka toko telur asin online.",
+   "dur": 2.72,
+   "kps": 4.04,
+   "rentang": 7.0,
+   "nada": 0.2,
+   "turunNaik": -1.0,
+   "dB": 73.0
+  }
+ ],
+ "teks": "Dua bulan lalu, Raka jual HP gaming, buat beli seribu telur, terus diamplas satu-satu. Pak Broto, juragan telur, ketawa. Jual HP buat ngamplas telur, mending pusreng lagi, kak! Tapi, Raka punya cara biar telur bebek itu lebih mahal, dijadiin telur asin. Kenapa diamplas? Biar pori-porinya kebuka, terus dibalut adonan bubuk bata merah sama garam. Garamnya masuk lewat pori-pori, narik air dari kuning telur. Kuningnya jadi masir, kayak pasir halus. Ini namanya osmosis. Begitu terbalut, disimpan di ember dua minggu. Jangan rush, farming dulu. Tapi hari ketiga, embernya bau busuk. Ternyata ada telur yang retak, terus busuk. Amplasnya kekencangan, skill issue. Raka bongkar ember, adonannya dikerok satu-satu, sampai tangannya perih dan agaram. Akhirnya, dia taruh senter di bawah gelas, telurnya di atasnya. Yang retak kelihatan garis terang, langsung dibuang. Yang mulus dibalut lagi. Sambil nunggu, tiap malam dia jaga warung, soalnya uangnya habis buat telur. Dua minggu kemudian, dia rebus satu, terus dibelah di depan warung. Orang-orang langsung ngumpul, kuningnya oranye, minyaknya sampai netes. Semua telurnya direbus, terus dijual di depan pasar. Tapi yang cangkangnya pecah pas direbus numpuk, soalnya tipis kena amplas. Laku 600 butir, sebutir 5000. Dapat 3 juta, padahal modalnya 3,5 juta. Masih rugi 500 ribu. Dia belah telur yang pecah. Plot twist, kuningnya tetap masir. Jadi telurnya dihancurin, dimasak jadi saus buat ayam goreng telur asin. Eh, malah itu yang auto diantri. Bulan berikutnya, telurnya dia tambah pelan-pelan sampai 3000. Nggak ada lagi yang kebuang. Pak Broto sampai ikut antri beli ayamnya. Akhir bulan, Raka buka buku catatannya. Telur asin laku 2000 lebih. Dapat 12 juta. Terus, yang pecah, yang dulu nggak laku? Jadi 600 porsi ayam, seporsi 15 ribu. Nambah 9 juta, no debat. Dipotong semua biaya sama rugi kemarin, sisa 7 juta. Cuan bersih. Besoknya, HP gaming itu dia beli lagi. Bukan buat push rank, tapi buat buka toko telur asin online."
+}

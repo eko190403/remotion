@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Katalog visual Ruang Pikir untuk latar 3D, properti, explainer, efek, kamera, dan audio." />
+  <title>Katalog Visual Ruang Pikir</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --page: #0b1220;
+      --panel: #151f32;
+      --panel-raised: #1c2a40;
+      --line: #33445e;
+      --text: #f3f6fb;
+      --muted: #9aacbf;
+      --accent: #f472b6;
+      --accent-soft: #fb8dc2;
+      --cyan: #66d9e8;
+      --gold: #f3c969;
+      --green: #84d6a5;
+      --purple: #b7a0ff;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 12% -10%, rgba(244, 114, 182, .12), transparent 38rem),
+        radial-gradient(ellipse at 100% 15%, rgba(102, 217, 232, .08), transparent 35rem),
+        var(--page);
+      color: var(--text);
+      font: 15px/1.55 "Segoe UI", system-ui, sans-serif;
+      padding: 28px;
+    }
+
+    button, input { font: inherit; }
+    button { color: inherit; }
+    .shell { max-width: 1440px; margin: 0 auto; }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      padding: 26px 30px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: linear-gradient(125deg, rgba(28, 42, 64, .96), rgba(15, 23, 42, .94));
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .24);
+    }
+    .eyebrow {
+      color: var(--cyan);
+      font-size: 11px;
+      font-weight: 850;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 6px 0 4px; font-size: clamp(26px, 4vw, 40px); line-height: 1.12; }
+    .header p { max-width: 760px; margin: 8px 0 0; color: var(--muted); }
+    .header-note {
+      max-width: 250px;
+      padding: 13px 15px;
+      border: 1px solid rgba(243, 201, 105, .38);
+      border-radius: 12px;
+      background: rgba(243, 201, 105, .08);
+      color: #f7e4b5;
+      font-size: 12px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      margin: 20px 0;
+    }
+    .filter {
+      padding: 9px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--panel);
+      color: var(--muted);
+      cursor: pointer;
+      transition: border-color .16s ease, color .16s ease, background .16s ease;
+    }
+    .filter:hover, .filter[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: rgba(244, 114, 182, .12);
+      color: var(--text);
+    }
+    .search {
+      flex: 1 1 240px;
+      min-width: 210px;
+      margin-left: auto;
+      padding: 10px 14px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      outline: none;
+      background: #0e1728;
+      color: var(--text);
+    }
+    .search:focus { border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(102, 217, 232, .12); }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 370px;
+      gap: 22px;
+      align-items: start;
+    }
+    .collection { min-width: 0; }
+    .collection-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin: 0 0 12px;
+    }
+    .collection-head h2 { margin: 0; font-size: 19px; }
+    .result-count { color: var(--muted); font-size: 12px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: linear-gradient(160deg, rgba(28, 42, 64, .96), rgba(18, 28, 45, .96));
+      text-align: left;
+      cursor: pointer;
+      transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease;
+    }
+    .card:hover, .card[aria-pressed="true"] {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, .22);
+    }
+    .thumbnail {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      border-radius: 10px;
+      background:
+        radial-gradient(ellipse at 50% 88%, rgba(102, 217, 232, .2), transparent 50%),
+        linear-gradient(145deg, #253c51, #101a2b 62%, #09121f);
+    }
+    .thumbnail img, .thumbnail video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .thumbnail img { opacity: .94; }
+    .thumbnail-fallback {
+      color: var(--cyan);
+      font-size: 44px;
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .45));
+    }
+    .status {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      max-width: calc(100% - 16px);
+      padding: 4px 8px;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 999px;
+      background: rgba(7, 13, 23, .82);
+      color: var(--green);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .status.reference { color: var(--gold); }
+    .status.planned { color: var(--purple); }
+    .status.prototype { color: var(--cyan); }
+    .card-title { margin: 10px 2px 3px; font-size: 14px; font-weight: 800; }
+    .card-desc { margin: 0 2px 8px; color: var(--muted); font-size: 11px; }
+    .card-meta { display: flex; flex-wrap: wrap; gap: 5px; margin: auto 2px 2px; }
+    .tag {
+      padding: 3px 7px;
+      border: 1px solid rgba(154, 172, 191, .22);
+      border-radius: 999px;
+      color: #c5d0dc;
+      font-size: 9px;
+    }
+    .empty {
+      display: none;
+      padding: 28px;
+      border: 1px dashed var(--line);
+      border-radius: 14px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .inspector {
+      position: sticky;
+      top: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: rgba(21, 31, 50, .96);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, .22);
+    }
+    .inspector-preview {
+      position: relative;
+      display: grid;
+      place-items: center;
+      aspect-ratio: 9 / 8;
+      overflow: hidden;
+      background:
+        linear-gradient(145deg, rgba(255,255,255,.1), transparent 42%),
+        repeating-linear-gradient(0deg, transparent 0 30px, rgba(255,255,255,.04) 30px 31px),
+        linear-gradient(155deg, #203b4e, #0d1728 65%);
+    }
+    .inspector-preview img, .inspector-preview video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .inspector-preview .thumbnail-fallback { font-size: 78px; }
+    .inspector-body { padding: 18px; }
+    .inspector-body h2 { margin: 4px 0 8px; font-size: 21px; line-height: 1.2; }
+    .inspector-body p { margin: 0 0 14px; color: #c3ceda; font-size: 13px; }
+    .detail-row {
+      padding: 10px 0;
+      border-top: 1px solid rgba(154, 172, 191, .16);
+    }
+    .detail-row strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--cyan);
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .detail-row span { color: #d7e0e9; font-size: 12px; overflow-wrap: anywhere; }
+    .guide-note {
+      margin-top: 14px;
+      padding: 12px;
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      background: rgba(243, 201, 105, .08);
+      color: #e8d9b4;
+      font-size: 11px;
+    }
+    .footer {
+      margin: 24px 0 0;
+      padding: 15px 3px 0;
+      border-top: 1px solid rgba(154, 172, 191, .16);
+      color: var(--muted);
+      font-size: 11px;
+    }
+    .footer a { color: var(--cyan); }
+
+    @media (max-width: 1020px) {
+      .workspace { grid-template-columns: minmax(0, 1fr) 320px; }
+    }
+    @media (max-width: 800px) {
+      body { padding: 14px; }
+      .header { padding: 20px; }
+      .header-note { max-width: none; }
+      .workspace { grid-template-columns: 1fr; }
+      .inspector { position: static; grid-row: 1; }
+      .inspector-preview { aspect-ratio: 16 / 9; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div>
+        <div class="eyebrow">Pustaka produksi · Ruang Pikir</div>
+        <h1>Katalog Visual 3D</h1>
+        <p>Koleksi latar, objek, explainer, aksi, efek, shot, dan audio yang bisa dipilih sesuai isi narasi. Paket dasar mencakup cuaca, alam, rumah/jalan, kendaraan, dan properti; status tiap kartu membedakan aset yang ada dari yang masih perlu dibuat.</p>
+      </div>
+      <aside class="header-note">
+        <strong>3D sebagai standar produksi</strong><br />
+        Set dan aksi utama harus punya kedalaman, gerak, dan tujuan. Caption atau label membantu menjelaskan; bukan pengganti adegan.
+      </aside>
+    </header>
+
+    <nav class="toolbar" aria-label="Filter katalog visual">
+      <button class="filter" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+      <button class="filter" type="button" data-filter="latar" aria-pressed="false">Latar 3D</button>
+      <button class="filter" type="button" data-filter="objek" aria-pressed="false">Objek</button>
+      <button class="filter" type="button" data-filter="penjelasan" aria-pressed="false">Explainer</button>
+      <button class="filter" type="button" data-filter="aksi" aria-pressed="false">Karakter &amp; aksi</button>
+      <button class="filter" type="button" data-filter="efek" aria-pressed="false">Efek</button>
+      <button class="filter" type="button" data-filter="kamera" aria-pressed="false">Shot</button>
+      <button class="filter" type="button" data-filter="audio" aria-pressed="false">Audio</button>
+      <input class="search" id="search" type="search" placeholder="Cari visual, fungsi, atau sumber..." aria-label="Cari visual" />
+    </nav>
+
+    <div class="workspace">
+      <section class="collection" aria-labelledby="collection-title">
+        <div class="collection-head">
+          <h2 id="collection-title">Koleksi visual</h2>
+          <span class="result-count" id="result-count" aria-live="polite"></span>
+        </div>
+        <div class="grid" id="visual-grid"></div>
+        <p class="empty" id="empty-state">Tidak ada visual yang cocok. Coba kata kunci atau kategori lain.</p>
+      </section>
+
+      <aside class="inspector" aria-live="polite" aria-label="Detail visual terpilih">
+        <div class="inspector-preview" id="inspector-preview"></div>
+        <div class="inspector-body">
+          <div class="eyebrow" id="inspector-category"></div>
+          <h2 id="inspector-title"></h2>
+          <p id="inspector-description"></p>
+          <div class="detail-row"><strong>Status koleksi</strong><span id="inspector-status"></span></div>
+          <div class="detail-row"><strong>Tujuan visual</strong><span id="inspector-purpose"></span></div>
+          <div class="detail-row"><strong>Sumber / lokasi aset</strong><span id="inspector-source"></span></div>
+          <div class="detail-row"><strong>Catatan produksi</strong><span id="inspector-production"></span></div>
+          <div class="guide-note">          Still/clip contoh adalah acuan lokal; simbol pada kartu tanpa media hanya penanda kategori, bukan preview model. Komponen berstatus prototype tetap harus dirender dan ditinjau sebelum dipakai pada video final.</div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      Katalog ini mengikuti <a href="../PEDOMAN.md">PEDOMAN.md</a>. Pasangkan visual dengan beat narasi dan storyboard; satu shot harus memberi informasi, konteks, detail, aksi, atau emosi yang jelas.
+    </footer>
+  </main>
+
+  <script>
+    const plannedVisuals = [
+      { id: "awan-3d", title: "Awan 3D: cerah sampai badai", category: "efek", categoryLabel: "Cuaca · langit", icon: "☁", component: "Cloud3D", description: "Awan berlapis dengan beberapa siluet dan kepadatan untuk langit cerah, mendung, dan badai.", purpose: "Mengubah cuaca dan suasana tanpa mengganti langit menjadi bidang datar.", tags: ["awan", "langit", "cuaca"] },
+      { id: "petir", title: "Petir dan kilat", category: "efek", categoryLabel: "Cuaca · badai", icon: "ϟ", component: "Thunderstorm3D", description: "Kilat bercabang dan kilau singkat pada lingkungan; audio guruh dipasangkan terpisah.", purpose: "Menandai badai atau momen dramatis dengan cahaya yang memengaruhi scene.", tags: ["petir", "kilat", "guruh"] },
+      { id: "angin", title: "Angin yang terlihat", category: "efek", categoryLabel: "Cuaca · gerak", icon: "〰", component: "WindGust3D", description: "Pita aliran angin 3D; gerak rumput, daun, atau kain ditambahkan pada set yang memerlukannya.", purpose: "Memperlihatkan arah angin dan menghubungkannya dengan reaksi lingkungan.", tags: ["angin", "hembusan", "daun"] },
+      { id: "hujan", title: "Hujan dan permukaan basah", category: "efek", categoryLabel: "Cuaca · air", icon: "☂", component: "Rain3D", description: "Tetes hujan 3D berlapis dengan pantulan dan bidang basah pada permukaan jalan.", purpose: "Membuat hujan terbaca sebagai kondisi ruang, bukan hanya garis di layar.", tags: ["hujan", "genangan", "cipratan"] },
+      { id: "asap", title: "Asap dan uap", category: "efek", categoryLabel: "Atmosfer · partikel", icon: "♨", component: "SmokePlume3D", description: "Asap tipis/tebal dan uap yang naik dengan arah serta kecepatan yang bisa dikendalikan.", purpose: "Menandai sumber panas, mesin, kebakaran, atau proses kerja sesuai konteks.", tags: ["asap", "uap", "partikel"] },
+      { id: "kabut-debu", title: "Kabut, debu, dan pasir", category: "efek", categoryLabel: "Atmosfer · partikel", icon: "⁙", description: "Lapisan kabut untuk jarak jauh dan debu/pasir yang bereaksi pada langkah atau angin.", purpose: "Menambah kedalaman atmosfer tanpa menutupi aksi atau caption.", tags: ["kabut", "debu", "pasir"] },
+      { id: "matahari-siang-malam", title: "Matahari dan siklus siang-malam", category: "latar", categoryLabel: "Cahaya · waktu", icon: "☼", component: "Sun3D", description: "Matahari bercahaya dan sumber point light; langit, waktu, dan bayangan diatur oleh set.", purpose: "Menjelaskan waktu dan menjaga sumber cahaya masuk akal di tiap set.", tags: ["matahari", "siang", "malam"] },
+      { id: "api-bara", title: "Api, bara, dan cahaya panas", category: "efek", categoryLabel: "Efek · panas", icon: "♨", description: "Api kecil/besar, bara, asap, dan cahaya hangat yang memengaruhi objek sekitar.", purpose: "Memvisualisasikan sumber panas atau bahaya hanya bila sesuai cerita.", tags: ["api", "bara", "cahaya"] },
+      { id: "rumput-tanah", title: "Rumput dan permukaan tanah", category: "latar", categoryLabel: "Alam · permukaan", icon: "♧", component: "GrassPatch3D", description: "Patch rumput dengan tinggi/warna bervariasi di sisi jalan atau halaman, menyisakan aspal agar jalur tetap terbaca.", purpose: "Menghindari lantai kosong dan memberi pijakan serta skala pada adegan luar ruang.", tags: ["rumput", "tanah", "padang"] },
+      { id: "pohon-semak", title: "Pohon, semak, dan daun", category: "latar", categoryLabel: "Alam · vegetasi", icon: "♣", description: "Pohon dan semak modular dengan variasi siluet, kepadatan, serta gerak angin.", purpose: "Membangun lingkungan alam atau halaman dengan parallax dan kedalaman.", tags: ["pohon", "semak", "daun"] },
+      { id: "batu-medan", title: "Batu dan medan", category: "latar", categoryLabel: "Alam · permukaan", icon: "◈", description: "Batu, bukit, tanah tidak rata, dan tepian medan dengan skala yang mudah disesuaikan.", purpose: "Membentuk lokasi alam dan membuat gerak karakter/objek terasa berpijak.", tags: ["batu", "bukit", "medan"] },
+      { id: "air-ombak-universal", title: "Air, sungai, dan ombak", category: "latar", categoryLabel: "Alam · air", icon: "≈", description: "Permukaan air dengan riak, arus, cipratan, tepi sungai, dan ombak beberapa skala.", purpose: "Memperlihatkan arah aliran, cuaca, atau hubungan objek dengan air.", tags: ["air", "sungai", "ombak"] },
+      { id: "rumah-eksterior", title: "Rumah: fasad dan halaman", category: "latar", categoryLabel: "Bangunan · rumah", icon: "⌂", component: "House3D", description: "Blockout rumah 3D dengan atap, pintu, dan jendela; halaman serta variasi gaya disusun di set.", purpose: "Menjadi set luar ruang yang bisa dipakai untuk cerita keluarga, sejarah, atau keseharian.", tags: ["rumah", "fasad", "halaman"] },
+      { id: "interior-rumah", title: "Interior rumah", category: "latar", categoryLabel: "Bangunan · interior", icon: "▣", description: "Ruang tamu, dapur, kamar, dan koridor dengan furnitur serta sumber cahaya yang terlihat.", purpose: "Memberi lokasi indoor yang terasa dihuni dan dapat dipakai untuk aksi karakter.", tags: ["interior", "rumah", "ruangan"] },
+      { id: "gedung-kota", title: "Gedung dan blok kota", category: "latar", categoryLabel: "Bangunan · kota", icon: "▥", description: "Bangunan rendah/tinggi dengan fasad, jendela, pintu, dan variasi kedalaman kota.", purpose: "Menyusun establishing shot kota tanpa mengulang satu gedung yang sama.", tags: ["gedung", "kota", "bangunan"] },
+      { id: "hutan", title: "Lingkungan hutan", category: "latar", categoryLabel: "Alam · lokasi", icon: "♠", description: "Lapisan pepohonan, semak, tanah, batu, dan kabut ringan untuk jalur atau hutan terbuka.", purpose: "Menyiapkan lokasi alam dengan foreground, midground, dan background yang terbaca.", tags: ["hutan", "alam", "jalur"] },
+      { id: "pantai", title: "Pantai dan garis pesisir", category: "latar", categoryLabel: "Alam · lokasi", icon: "⌁", description: "Pasir, garis pantai, batu, air dangkal, ombak, dan horizon.", purpose: "Membuat transisi darat-air dan aktivitas di pesisir lebih informatif.", tags: ["pantai", "pesisir", "pasir"] },
+      { id: "jalan-raya", title: "Jalan dan marka", category: "latar", categoryLabel: "Kota · infrastruktur", icon: "▤", component: "RoadSegment3D", description: "Jalan aspal dengan marka tengah, garis tepi reflektif, genangan, dan bahu jalan.", purpose: "Menjelaskan perjalanan, arah, dan posisi kendaraan dengan komposisi yang jelas.", tags: ["jalan", "aspal", "marka"] },
+      { id: "trotoar", title: "Trotoar, bahu jalan, dan curb", category: "latar", categoryLabel: "Kota · infrastruktur", icon: "▰", description: "Trotoar dan tepi jalan dengan elevasi, tekstur, serta akses ke halaman atau bangunan.", purpose: "Memberi pijakan karakter dan pemisah yang terbaca antara jalan dan pedestrian.", tags: ["trotoar", "jalan", "kota"] },
+      { id: "pagar-gerbang", title: "Pagar dan gerbang", category: "objek", categoryLabel: "Properti · lingkungan", icon: "▥", component: "FenceSegment3D", description: "Pagar kayu, besi, dan gerbang dengan modul yang bisa disambung mengikuti halaman.", purpose: "Membatasi lokasi, memberi skala, atau menjadi elemen yang dibuka/dilewati karakter.", tags: ["pagar", "gerbang", "halaman"] },
+      { id: "lampu-rambu", title: "Lampu jalan dan rambu", category: "objek", categoryLabel: "Properti · kota", icon: "⚑", component: "StreetLamp3D", description: "Lampu jalan 3D menyala dengan cahaya hangat; rambu dan papan petunjuk tetap tanpa merek fiktif.", purpose: "Membantu orientasi lokasi dan memperkaya jalan dengan detail yang punya fungsi.", tags: ["lampu", "rambu", "jalan"] },
+      { id: "motor", title: "Sepeda motor", category: "objek", categoryLabel: "Kendaraan · jalan", icon: "♢", component: "Motorcycle3D", description: "Motor 3D dengan roda, rangka, jok, lampu, dan titik interaksi pengendara.", purpose: "Mendukung shot perjalanan, berhenti, berbelok, dan detail kendaraan.", tags: ["motor", "kendaraan", "roda"] },
+      { id: "mobil", title: "Mobil penumpang", category: "objek", categoryLabel: "Kendaraan · jalan", icon: "▱", component: "Car3D", description: "Blockout mobil 3D dengan kabin, kaca, roda, dan lampu; pintu/interaksi gerak perlu ditambahkan.", purpose: "Menyiapkan kendaraan umum tanpa perlu membangun ulang model dasar tiap video.", tags: ["mobil", "kendaraan", "perjalanan"] },
+      { id: "bus-truk", title: "Bus dan truk", category: "objek", categoryLabel: "Kendaraan · jalan", icon: "▰", description: "Kendaraan besar dengan varian penumpang/kargo, roda, lampu, dan ruang muat.", purpose: "Menjelaskan transportasi, distribusi, atau perbandingan ukuran.", tags: ["bus", "truk", "kendaraan"] },
+      { id: "sepeda", title: "Sepeda dan gerak roda", category: "objek", categoryLabel: "Kendaraan · jalan", icon: "⊙", description: "Sepeda dengan rangka, roda, pedal, dan titik interaksi untuk karakter.", purpose: "Memvisualisasikan gerak mekanis dan perjalanan jarak dekat.", tags: ["sepeda", "roda", "gerak"] },
+      { id: "kapal-generik", title: "Kapal generik modular", category: "objek", categoryLabel: "Kendaraan · air", icon: "⛵", description: "Kapal dasar untuk scene maritim yang berbeda dari kapal historis khusus Vasa.", purpose: "Memisahkan aset umum dari rekonstruksi kapal spesifik yang memerlukan riset.", tags: ["kapal", "perahu", "maritim"] },
+      { id: "pintu-jendela", title: "Pintu dan jendela interaktif", category: "objek", categoryLabel: "Properti · bangunan", icon: "▢", description: "Pintu, gagang, engsel, dan jendela yang dapat dibuka serta dipakai dalam aksi.", purpose: "Membuat interaksi karakter-lingkungan terasa nyata dan mendukung transisi shot.", tags: ["pintu", "jendela", "interaksi"] },
+      { id: "furnitur", title: "Furnitur umum", category: "objek", categoryLabel: "Properti · interior", icon: "▱", description: "Meja, kursi, rak, tempat tidur, lemari, dan lampu dengan skala yang konsisten.", purpose: "Mengisi interior sesuai fungsi tanpa dekorasi acak.", tags: ["meja", "kursi", "interior"] },
+      { id: "alat-umum", title: "Peralatan dan perkakas umum", category: "objek", categoryLabel: "Properti · aktivitas", icon: "⚒", description: "Perkakas rumah, bengkel, dan kerja tangan dengan titik genggam untuk karakter.", purpose: "Memperlihatkan aktivitas yang disebut narasi melalui tindakan nyata.", tags: ["alat", "perkakas", "tangan"] },
+      { id: "elektronik", title: "Ponsel dan komputer", category: "objek", categoryLabel: "Properti · teknologi", icon: "▣", description: "Perangkat 3D dengan layar yang dapat menampilkan grafik atau informasi yang relevan.", purpose: "Mendukung cerita teknologi tanpa mengandalkan teks kecil di layar.", tags: ["ponsel", "komputer", "teknologi"] },
+      { id: "dokumen-peta", title: "Dokumen, buku, dan peta properti", category: "objek", categoryLabel: "Properti · informasi", icon: "▤", description: "Buku, lembar catatan, peta lipat, dan dokumen yang bisa dipegang atau dibuka.", purpose: "Mengubah sumber, petunjuk, atau data menjadi benda yang hadir di dalam adegan.", tags: ["dokumen", "buku", "peta"] },
+      { id: "bengkel-pabrik", title: "Bengkel dan pabrik", category: "latar", categoryLabel: "Bangunan · tempat kerja", icon: "⚙", description: "Ruang kerja dengan meja, rak, mesin sederhana, material, serta jalur aktivitas.", purpose: "Membuat adegan proses produksi/kerja hidup dan memberi tempat untuk interaksi.", tags: ["bengkel", "pabrik", "mesin"] },
+      { id: "kelas-laboratorium", title: "Kelas dan laboratorium", category: "latar", categoryLabel: "Bangunan · edukasi", icon: "⌬", description: "Ruang belajar/lab dengan meja kerja, papan, alat demonstrasi, dan sumber cahaya jelas.", purpose: "Menyediakan set edukasi yang bisa menampung presenter serta demonstrasi konsep.", tags: ["kelas", "laboratorium", "edukasi"] },
+      { id: "grafik-3d", title: "Grafik dan angka 3D", category: "penjelasan", categoryLabel: "Explainer · data", icon: "▥", description: "Batang, garis, skala, dan angka yang terbentuk atau berubah sesuai narasi.", purpose: "Membuat perbandingan angka mudah dibaca tanpa mengarang skala atau data.", tags: ["grafik", "data", "angka"] },
+      { id: "gelombang-suara-3d", title: "Gelombang suara 3D", category: "penjelasan", categoryLabel: "Explainer · suara", icon: ")))", component: "SoundWaveTravel3D", description: "Pulsa gelombang bergerak pada lintasan bercahaya dari sumber menuju pendengar dalam ruang 3D.", purpose: "Memperlihatkan asal, arah, dan keterlambatan rambat suara tanpa menyamakan ukuran visual dengan skala fisik.", tags: ["gelombang", "suara", "guntur"] },
+      { id: "kolom-udara-panas-3d", title: "Udara panas yang mengembang", category: "penjelasan", categoryLabel: "Explainer · panas", icon: "♨", component: "HeatedAirColumn3D", description: "Kolom udara berpartikel yang berubah dari panas menjadi dingin, dengan cincin ekspansi untuk menunjukkan gelombang tekanan.", purpose: "Menerjemahkan rangkaian penyebab guntur menjadi aksi visual yang terbaca.", tags: ["udara", "panas", "mengembang"] },
+      { id: "skala-jarak-petir-3d", title: "Skala jarak petir (skematis)", category: "penjelasan", categoryLabel: "Explainer · pengukuran", icon: "≈", component: "LightningDistanceScale3D", description: "Sumber kilat, tiga penanda hitung, dan pengamat pada garis skematis.", purpose: "Menjelaskan perkiraan jeda; label harus memakai tanda ≈ dan tidak menyiratkan jarak presisi atau batas aman.", tags: ["petir", "jarak", "perkiraan"] },
+      { id: "interior-shelter-3d", title: "Interior tempat berlindung", category: "latar", categoryLabel: "Bangunan · interior", icon: "▣", component: "ShelterInterior3D", description: "Ruang tertutup dengan pintu berengsel, jendela, lantai, dan pencahayaan hangat.", purpose: "Memperlihatkan tindakan masuk ke bangunan kokoh dan berada di dalam ruang.", tags: ["interior", "tempat berlindung", "pintu"] },
+      { id: "peta-rute", title: "Rute perjalanan dan penanda", category: "penjelasan", categoryLabel: "Explainer · lokasi", icon: "⌖", description: "Jalur, penanda lokasi, arah gerak, dan kamera yang mengikuti perjalanan pada scene.", purpose: "Menjelaskan perpindahan tempat tanpa mengulang konsep peta relief.", tags: ["rute", "perjalanan", "lokasi"] },
+      { id: "sfx-cuaca", title: "SFX cuaca dan lingkungan", category: "audio", categoryLabel: "Audio · ambience", icon: "♫", description: "Paket ambience angin, hujan, guruh, air, lalu lintas, dan suasana alam.", purpose: "Memberi konteks suara pada lingkungan yang terlihat tanpa menutupi VO.", tags: ["sfx", "cuaca", "ambience"] }
+    ];
+
+    const assets = [
+      {
+        id: "ruang-cahaya",
+        title: "Ruang 3D dengan cahaya jendela",
+        category: "latar",
+        categoryLabel: "Latar 3D · interior",
+        status: "Referensi disetujui",
+        statusType: "reference",
+        icon: "☀",
+        mediaType: "image",
+        media: "../contoh-still/still_01_ruangan_cahaya.png",
+        description: "Contoh ruang bertekstur dengan arah cahaya yang terbaca, bayangan, dan sumber cahaya di dalam frame.",
+        purpose: "Memberi lokasi, suasana, dan kedalaman tanpa menahan bidang kosong.",
+        source: "contoh-still/still_01_ruangan_cahaya.png",
+        production: "Pakai sebagai acuan komposisi. Bangun ulang ruang final dengan geometri dan pencahayaan 3D sesuai lokasi cerita.",
+        tags: ["interior", "cahaya", "tekstur"]
+      },
+      {
+        id: "lingkungan-skala",
+        title: "Lingkungan 3D berskala besar",
+        category: "latar",
+        categoryLabel: "Latar 3D · lingkungan",
+        status: "Referensi disetujui",
+        statusType: "reference",
+        icon: "🏛",
+        mediaType: "image",
+        media: "../contoh-still/still_04_lingkungan_3d.png",
+        description: "Contoh lingkungan berlapis: lantai, foreground, ruang utama, dan balkon membangun skala.",
+        purpose: "Menempatkan aksi karakter di ruang nyata dan memberi parallax untuk kamera.",
+        source: "contoh-still/still_04_lingkungan_3d.png",
+        production: "Pertahankan garis lantai dan skala karakter. Jangan memakai gambar referensi ini langsung sebagai latar final.",
+        tags: ["ruang", "skala", "parallax"]
+      },
+      {
+        id: "perspektif-atas",
+        title: "Sudut atas untuk membaca ruang",
+        category: "kamera",
+        categoryLabel: "Shot · perspektif",
+        status: "Referensi disetujui",
+        statusType: "reference",
+        icon: "◈",
+        mediaType: "image",
+        media: "../contoh-still/still_02_sudut_atas.png",
+        description: "Contoh sudut tinggi yang memperlihatkan tata ruang, jarak, dan hubungan karakter dengan lingkungan.",
+        purpose: "Menjelaskan posisi, rute, atau perubahan skala dalam satu beat.",
+        source: "contoh-still/still_02_sudut_atas.png",
+        production: "Gunakan hanya jika top view menambah informasi. Pertahankan objek penting di dalam batas frame.",
+        tags: ["kamera", "top view", "komposisi"]
+      },
+      {
+        id: "closeup-karakter",
+        title: "Close-up karakter dan aksi",
+        category: "kamera",
+        categoryLabel: "Shot · detail",
+        status: "Referensi disetujui",
+        statusType: "reference",
+        icon: "◎",
+        mediaType: "image",
+        media: "../contoh-still/still_03_karakter_closeup.png",
+        description: "Contoh crop dekat untuk ekspresi, gestur, dan interaksi dengan benda.",
+        purpose: "Mengarahkan perhatian ke reaksi atau detail yang sedang disebut.",
+        source: "contoh-still/still_03_karakter_closeup.png",
+        production: "Pastikan karakter dan properti yang dibahas tidak tertutup caption atau terpotong tanggung.",
+        tags: ["close-up", "ekspresi", "aksi"]
+      },
+      {
+        id: "efek-dramatis",
+        title: "Cahaya dan efek dramatis",
+        category: "efek",
+        categoryLabel: "Efek · atmosfer",
+        status: "Referensi disetujui",
+        statusType: "reference",
+        icon: "✦",
+        mediaType: "image",
+        media: "../contoh-still/still_05_efek_dramatis.png",
+        description: "Contoh kontras cahaya, retakan, dan aksen efek yang menegaskan klimaks.",
+        purpose: "Memperkuat emosi atau memperlihatkan dampak aksi.",
+        source: "contoh-still/still_05_efek_dramatis.png",
+        production: "Efek harus mengikuti sebab-akibat adegan. Batasi aksen dominan dan jangan menutupi aksi utama.",
+        tags: ["cahaya", "klimaks", "dampak"]
+      },
+      {
+        id: "interaksi-karakter",
+        title: "Interaksi dua karakter",
+        category: "aksi",
+        categoryLabel: "Karakter & aksi",
+        status: "Contoh clip",
+        statusType: "reference",
+        icon: "↔",
+        mediaType: "video",
+        poster: "../contoh-still/still_03_karakter_closeup.png",
+        media: "../contoh-clip/clip_02_interaksi_karakter.mp4",
+        description: "Clip contoh untuk membaca aksi, reaksi, jarak, dan giliran fokus antarkarakter.",
+        purpose: "Memerankan hubungan atau konflik, bukan membiarkan karakter hanya berdiri sebagai dekorasi.",
+        source: "contoh-clip/clip_02_interaksi_karakter.mp4",
+        production: "Gunakan koreografi 3D yang punya kontak visual dan respons. Audio aksi ditambahkan jika sesuai.",
+        tags: ["interaksi", "reaksi", "blocking"]
+      },
+      {
+        id: "opening-cepat",
+        title: "Pembuka dengan pergantian cepat",
+        category: "kamera",
+        categoryLabel: "Shot · ritme",
+        status: "Contoh clip",
+        statusType: "reference",
+        icon: "➜",
+        mediaType: "video",
+        poster: "../contoh-still/still_02_sudut_atas.png",
+        media: "../contoh-clip/clip_01_fast_cut_pembuka.mp4",
+        description: "Clip contoh pembuka yang cepat membawa fokus ke aksi utama.",
+        purpose: "Menetapkan hook dan konteks tanpa dead air.",
+        source: "contoh-clip/clip_01_fast_cut_pembuka.mp4",
+        production: "Pergantian shot mengikuti beat dan tidak mengganti latar hanya demi cepat.",
+        tags: ["hook", "ritme", "cut"]
+      },
+      {
+        id: "klimaks-aksi",
+        title: "Klimaks dengan dampak",
+        category: "efek",
+        categoryLabel: "Efek · klimaks",
+        status: "Contoh clip",
+        statusType: "reference",
+        icon: "✹",
+        mediaType: "video",
+        poster: "../contoh-still/still_05_efek_dramatis.png",
+        media: "../contoh-clip/clip_03_klimaks_dramatis.mp4",
+        description: "Clip contoh untuk lapisan aksi, perubahan cahaya, dan efek yang muncul pada momen puncak.",
+        purpose: "Membuat konsekuensi kejadian langsung terbaca.",
+        source: "contoh-clip/clip_03_klimaks_dramatis.mp4",
+        production: "Tautkan impact, respons karakter, perubahan lingkungan, dan SFX; jangan gunakan flash sebagai ornamen.",
+        tags: ["impact", "klimaks", "sfx"]
+      },
+      {
+        id: "galangan-vasa",
+        title: "Galangan kapal aktif",
+        category: "latar",
+        categoryLabel: "Latar 3D · kerja",
+        status: "Implementasi di Vasa",
+        statusType: "",
+        icon: "⚓",
+        description: "Set galangan dengan pekerja, balok, ganjal, rangka kapal, dan meja denah.",
+        purpose: "Memperlihatkan pembangunan dan keputusan desain lewat aktivitas, bukan kapal statis saja.",
+        source: "../../OpenMontage/remotion-composer/projects/vasa/Set3D.tsx · ShipyardActionShowcase",
+        sourceHref: "../../OpenMontage/remotion-composer/projects/vasa/Set3D.tsx",
+        production: "Dibuat sebagai scene 3D di Vasa. Audit geometri, kamera, dan aksi sebelum dipakai ulang.",
+        tags: ["galangan", "pekerja", "properti"]
+      },
+      {
+        id: "bawah-laut",
+        title: "Laut, badai, dan bawah air",
+        category: "efek",
+        categoryLabel: "Efek · lingkungan 3D",
+        status: "Implementasi di Vasa",
+        statusType: "",
+        icon: "≈",
+        description: "Sistem ombak, gust angin, suasana bawah laut, ikan, dan partikel untuk kejadian maritim.",
+        purpose: "Memperlihatkan cuaca, gerak air, dan konteks tenggelam.",
+        source: "../../OpenMontage/remotion-composer/projects/vasa/Set3D.tsx · Waves, WindGust, Underwater, FishSchool",
+        sourceHref: "../../OpenMontage/remotion-composer/projects/vasa/Set3D.tsx",
+        production: "Komponen dibuat untuk Vasa; skala, pencahayaan, dan animasinya perlu disesuaikan saat dipakai pada cerita lain.",
+        tags: ["air", "angin", "partikel"]
+      },
+      {
+        id: "meriam-properti",
+        title: "Properti kerja tangan",
+        category: "objek",
+        categoryLabel: "Objek · properti 3D",
+        status: "Implementasi di Vasa",
+        statusType: "",
+        icon: "⚙",
+        description: "Palu, pahat, bola meriam, dan balok kayu yang dipasang pada anchor tangan pemeran.",
+        purpose: "Membuat karakter benar-benar mengerjakan objek yang sedang dijelaskan.",
+        source: "../../OpenMontage/remotion-composer/projects/_pustaka/VisualProps3D.tsx",
+        sourceHref: "../../OpenMontage/remotion-composer/projects/_pustaka/VisualProps3D.tsx",
+        production: "Properti 3D reusable tersedia; periksa skala dan titik genggam agar tidak tampak melayang.",
+        tags: ["palu", "pahat", "objek"]
+      },
+      {
+        id: "potongan-geladak",
+        title: "Cutaway dua geladak",
+        category: "penjelasan",
+        categoryLabel: "Explainer · cutaway",
+        status: "Implementasi di Vasa",
+        statusType: "",
+        icon: "▤",
+        description: "Potongan samping yang memperlihatkan susunan dua geladak dan meriam.",
+        purpose: "Memvisualisasikan struktur internal kapal yang sulit dibaca dari wide shot.",
+        source: "../../OpenMontage/remotion-composer/projects/_pustaka/VisualExplainers.tsx · TwoGunDeckCutaway",
+        sourceHref: "../../OpenMontage/remotion-composer/projects/_pustaka/VisualExplainers.tsx",
+        production: "Jaga klaim diagram sesuai riset; beri tanda ilustrasi konseptual jika bentuknya bukan rekonstruksi historis.",
+        tags: ["cutaway", "kapal", "struktur"]
+      },
+      {
+        id: "stabilitas",
+        title: "Berat dan keseimbangan",
+        category: "penjelasan",
+        categoryLabel: "Explainer · simulasi",
+        status: "Implementasi di Vasa",
+        statusType: "",
+        icon: "⚖",
+        description: "Explainer titik berat dan daya apung, termasuk kapal oleng dan urutan sebab-akibat.",
+        purpose: "Menghubungkan letak bobot dengan perubahan keseimbangan.",
+        source: "../../OpenMontage/remotion-composer/projects/_pustaka/VisualExplainers.tsx · StabilityExplainer, CauseEffectDiagram",
+        sourceHref: "../../OpenMontage/remotion-composer/projects/_pustaka/VisualExplainers.tsx",
+        production: "Tunjukkan konsep dengan objek bergerak; label hanya membantu. Jangan memberi kesan angka historis yang tidak tersedia.",
+        tags: ["fisika", "stabilitas", "sebab-akibat", "diagram"]
+      },
+      {
+        id: "perbandingan",
+        title: "Perbandingan sebelum/sesudah",
+        category: "penjelasan",
+        categoryLabel: "Explainer · perbandingan",
+        status: "Implementasi di Vasa",
+        statusType: "",
+        icon: "⇄",
+        description: "Dua kondisi ditampilkan berdampingan untuk memperjelas perubahan yang sedang dibahas.",
+        purpose: "Menyorot satu perbedaan informatif, bukan membuat layar penuh angka.",
+        source: "../../OpenMontage/remotion-composer/projects/_pustaka/VisualExplainers.tsx · StabilityComparison",
+        sourceHref: "../../OpenMontage/remotion-composer/projects/_pustaka/VisualExplainers.tsx",
+        production: "Pastikan kedua kondisi memiliki skala serta sudut pandang yang sebanding.",
+        tags: ["perbandingan", "sebelum-sesudah", "informasi"]
+      },
+      {
+        id: "peta-timbul",
+        title: "Peta lokasi timbul",
+        category: "penjelasan",
+        categoryLabel: "Explainer · konsep baru",
+        status: "Belum dibuat",
+        statusType: "planned",
+        icon: "⌖",
+        description: "Gagasan koleksi peta relief 3D untuk lokasi, rute, dan perpindahan tempat.",
+        purpose: "Menjawab narasi yang menyebut lokasi atau perjalanan.",
+        source: "Koleksi baru · belum ada komponen reusable",
+        production: "Buat hanya bila narasi memerlukan peta; sumber batas wilayah/fakta lokasi harus diverifikasi.",
+        tags: ["peta", "lokasi", "rute"]
+      },
+      {
+        id: "timeline-3d",
+        title: "Timeline peristiwa 3D",
+        category: "penjelasan",
+        categoryLabel: "Explainer · konsep baru",
+        status: "Belum dibuat",
+        statusType: "planned",
+        icon: "⇢",
+        description: "Gagasan garis waktu bertingkat dengan objek/adegan 3D yang muncul pada tanggal relevan.",
+        purpose: "Menjelaskan urutan peristiwa dan jarak waktu.",
+        source: "Koleksi baru · belum ada komponen reusable",
+        production: "Cocok untuk sejarah; tanggal dan rentang waktu harus punya sumber serta selaras dengan VO.",
+        tags: ["sejarah", "waktu", "tanggal"]
+      },
+      {
+        id: "kerumunan",
+        title: "Extras dan kerumunan kontekstual",
+        category: "aksi",
+        categoryLabel: "Karakter & aksi · konsep baru",
+        status: "Belum dibuat",
+        statusType: "planned",
+        icon: "♟",
+        description: "Gagasan beberapa extras 3D dengan aksi berbeda untuk menghidupkan pelabuhan, kota, atau tempat kerja.",
+        purpose: "Memberi skala dan aktivitas tanpa mengalihkan fokus dari pemeran utama.",
+        source: "Koleksi baru · perlu audit sistem extras lintas proyek",
+        production: "Variasikan pose, jarak, dan tugas; hindari duplikasi identik atau kerumunan yang sekadar memenuhi layar.",
+        tags: ["extras", "kerumunan", "skala"]
+      },
+      {
+        id: "sfx-langkah",
+        title: "SFX langkah",
+        category: "audio",
+        categoryLabel: "Audio · aksi",
+        status: "Aset tersedia",
+        statusType: "",
+        icon: "♫",
+        mediaType: "audio",
+        media: "../musik/sfx-langkah-tangga.mp3",
+        description: "Efek langkah lokal untuk gerak berjalan atau naik tangga.",
+        purpose: "Mengikat gerak karakter ke ruang.",
+        source: "musik/sfx-langkah-tangga.mp3",
+        production: "Sesuaikan ritme dan volume dengan langkah/VO. Pakai hanya bila adegan memang menunjukkan langkah.",
+        tags: ["langkah", "audio", "aksi"]
+      },
+      {
+        id: "sfx-whoosh",
+        title: "SFX whoosh pendek",
+        category: "audio",
+        categoryLabel: "Audio · transisi",
+        status: "Aset tersedia",
+        statusType: "",
+        icon: "♫",
+        mediaType: "audio",
+        media: "../musik/sfx-whoosh-kamera-pendek.mp3",
+        description: "Whoosh pendek untuk perpindahan kamera atau objek yang bermakna.",
+        purpose: "Menegaskan transisi yang termotivasi.",
+        source: "musik/sfx-whoosh-kamera-pendek.mp3",
+        production: "Jangan dipakai di setiap cut; jaga agar tidak menutupi kata narator.",
+        tags: ["whoosh", "transisi", "audio"]
+      },
+      ...plannedVisuals.map((visual) => {
+        const hasPrototype = Boolean(visual.component);
+        return {
+          ...visual,
+          status: hasPrototype ? "Prototype 3D · perlu review" : "Paket dasar · perlu dibuat",
+          statusType: hasPrototype ? "prototype" : "planned",
+          source: hasPrototype
+            ? `VisualWorld3D.tsx · ${visual.component}`
+            : "Paket visual reusable Ruang Pikir · komponen belum tersedia",
+          sourceHref: hasPrototype
+            ? "../../OpenMontage/remotion-composer/projects/_pustaka/VisualWorld3D.tsx"
+            : undefined,
+          production: hasPrototype
+            ? "Komponen 3D dasar tersedia; tinjau still di scene, framing, material, gerak, dan detail sebelum dipakai pada video final."
+            : "Belum ada komponen reusable. Prioritaskan berdasarkan naskah dan storyboard, lalu buat serta tinjau sebagai visual 3D."
+        };
+      })
+    ];
+
+    const grid = document.getElementById("visual-grid");
+    const emptyState = document.getElementById("empty-state");
+    const resultCount = document.getElementById("result-count");
+    const search = document.getElementById("search");
+    const filters = Array.from(document.querySelectorAll(".filter"));
+    let activeFilter = "semua";
+    let activeId = assets[0]?.id;
+
+    const getStatusClass = (asset) => asset.statusType ? ` ${asset.statusType}` : "";
+
+    function createMedia(asset, isDetail = false) {
+      if (asset.mediaType === "image" && asset.media) {
+        const image = document.createElement("img");
+        image.src = asset.media;
+        image.alt = asset.title;
+        image.loading = "lazy";
+        image.onerror = () => {
+          const parent = image.parentElement;
+          image.remove();
+          const fallback = document.createElement("span");
+          fallback.className = "thumbnail-fallback";
+          fallback.textContent = asset.icon || "◇";
+          parent?.appendChild(fallback);
+        };
+        return image;
+      }
+      if ((asset.mediaType === "video" || asset.mediaType === "audio") && asset.media) {
+        if (asset.mediaType === "audio" && !isDetail) {
+          const icon = document.createElement("span");
+          icon.className = "thumbnail-fallback";
+          icon.textContent = asset.icon || "♫";
+          return icon;
+        }
+        const media = document.createElement(asset.mediaType);
+        media.controls = true;
+        media.preload = "none";
+        if (asset.poster) media.poster = asset.poster;
+        if (asset.mediaType === "video") {
+          media.muted = true;
+          media.playsInline = true;
+          if (!isDetail) media.removeAttribute("controls");
+        }
+        const source = document.createElement("source");
+        source.src = asset.media;
+        source.type = asset.mediaType === "audio" ? "audio/mpeg" : "video/mp4";
+        media.appendChild(source);
+        return media;
+      }
+      const fallback = document.createElement("span");
+      fallback.className = "thumbnail-fallback";
+      fallback.textContent = asset.icon || "◇";
+      return fallback;
+    }
+
+    function matches(asset) {
+      const query = search.value.trim().toLowerCase();
+      const searchable = [
+        asset.title, asset.categoryLabel, asset.status, asset.description,
+        asset.purpose, asset.source, ...(asset.tags || [])
+      ].join(" ").toLowerCase();
+      return (activeFilter === "semua" || asset.category === activeFilter) && (!query || searchable.includes(query));
+    }
+
+    function renderDetail(asset) {
+      const preview = document.getElementById("inspector-preview");
+      preview.replaceChildren(createMedia(asset, true));
+      document.getElementById("inspector-category").textContent = asset.categoryLabel;
+      document.getElementById("inspector-title").textContent = asset.title;
+      document.getElementById("inspector-description").textContent = asset.description;
+      document.getElementById("inspector-status").textContent = asset.status;
+      document.getElementById("inspector-purpose").textContent = asset.purpose;
+      const source = document.getElementById("inspector-source");
+      source.replaceChildren();
+      if (asset.sourceHref) {
+        const link = document.createElement("a");
+        link.href = asset.sourceHref;
+        link.textContent = asset.source;
+        link.style.color = "var(--cyan)";
+        source.appendChild(link);
+      } else {
+        source.textContent = asset.source;
+      }
+      document.getElementById("inspector-production").textContent = asset.production;
+    }
+
+    function renderGrid() {
+      const visible = assets.filter(matches);
+      if (visible.length && !visible.some((asset) => asset.id === activeId)) {
+        activeId = visible[0].id;
+        renderDetail(visible[0]);
+      }
+      grid.replaceChildren();
+      resultCount.textContent = `${visible.length} dari ${assets.length} visual`;
+      emptyState.style.display = visible.length ? "none" : "block";
+
+      visible.forEach((asset) => {
+        const card = document.createElement("button");
+        card.className = "card";
+        card.type = "button";
+        card.setAttribute("aria-pressed", String(asset.id === activeId));
+        card.setAttribute("aria-label", `${asset.title}, ${asset.status}`);
+
+        const thumbnail = document.createElement("div");
+        thumbnail.className = "thumbnail";
+        thumbnail.appendChild(createMedia(asset));
+        const badge = document.createElement("span");
+        badge.className = `status${getStatusClass(asset)}`;
+        badge.textContent = asset.status;
+        thumbnail.appendChild(badge);
+
+        const title = document.createElement("span");
+        title.className = "card-title";
+        title.textContent = asset.title;
+        const description = document.createElement("span");
+        description.className = "card-desc";
+        description.textContent = asset.description;
+        const meta = document.createElement("span");
+        meta.className = "card-meta";
+        (asset.tags || []).slice(0, 3).forEach((tagText) => {
+          const tag = document.createElement("span");
+          tag.className = "tag";
+          tag.textContent = tagText;
+          meta.appendChild(tag);
+        });
+
+        card.append(thumbnail, title, description, meta);
+        card.addEventListener("click", () => {
+          activeId = asset.id;
+          renderDetail(asset);
+          renderGrid();
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    filters.forEach((button) => {
+      button.addEventListener("click", () => {
+        activeFilter = button.dataset.filter;
+        filters.forEach((filter) => filter.setAttribute("aria-pressed", String(filter === button)));
+        renderGrid();
+      });
+    });
+    search.addEventListener("input", renderGrid);
+
+    const initial = assets.find((asset) => asset.id === activeId);
+    if (initial) renderDetail(initial);
+    renderGrid();
+  </script>
+</body>
+</html>

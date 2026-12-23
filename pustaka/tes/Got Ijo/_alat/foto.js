@@ -1,0 +1,7 @@
+// node _alat/foto.js <keluaran.jpg> <t1,t2,...> [lebar=360] — foto Got_Ijo.html di waktu-waktu tertentu, disusun berjajar
+const { chromium } = require("playwright"), path = require("path"), [out, ts, lb] = process.argv.slice(2), W = +(lb || 360), H = Math.round(W * 16 / 9);
+(async () => { const br = await chromium.launch({ headless: false, args: ["--use-gl=angle", "--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"] }), pg = await br.newPage({ viewport: { width: W, height: H } });
+  pg.on("pageerror", (e) => console.log("pageerror:", e.message)); await pg.goto("file://" + path.join(__dirname, "..", "Got_Ijo.html")); await pg.waitForFunction(() => window.GotIjo, null, { timeout: 40000 }); await pg.addStyleTag({ content: "#ui{display:none!important}" });
+  const G = []; for (const t of ts.split(",")) { await pg.evaluate((t) => { const A = window.GotIjo; (A.render || A.update)(+t); }, t); G.push([(await pg.screenshot({ type: "jpeg", quality: 85 })).toString("base64"), t]); }
+  const p2 = await br.newPage({ viewport: { width: G.length * (W + 3), height: H } }); await p2.setContent(`<body style="margin:0;background:#111;display:flex;gap:3px">` + G.map(([b, l]) => `<div style="position:relative"><img src="data:image/jpeg;base64,${b}"><b style="position:absolute;left:2px;top:2px;font:700 13px Arial;color:#fff;background:#000a;padding:2px 4px">${l}</b></div>`).join(""));
+  await p2.screenshot({ path: out, type: "jpeg", quality: 85 }); await br.close(); })();

@@ -1,0 +1,233 @@
+[
+ {
+  "no": 1,
+  "pembicara": "narator",
+  "asal": [
+   0.0,
+   6.07
+  ],
+  "mulai": 0.0,
+  "akhir": 6.07,
+  "teks": "Tiap sore, dia ngasih makan lele pakai ember biru. Tapi kolamnya bukan punya dia. Punya tetangga."
+ },
+ {
+  "no": 2,
+  "pembicara": "narator",
+  "asal": [
+   6.07,
+   12.12
+  ],
+  "mulai": 6.07,
+  "akhir": 12.12,
+  "teks": "Jadi gini, di kampung itu ada aturan lama. Ikan masuk kolam siapa, punya yang punya kolam."
+ },
+ {
+  "no": 3,
+  "pembicara": "narator",
+  "asal": [
+   12.12,
+   14.36
+  ],
+  "mulai": 12.12,
+  "akhir": 14.36,
+  "teks": "Hari pertama, Pak Sarmin heran."
+ },
+ {
+  "no": 4,
+  "pembicara": "sarmin",
+  "asal": [
+   102.34,
+   104.88
+  ],
+  "mulai": 14.58,
+  "akhir": 17.12,
+  "teks": "Lele saya, kok dikasih makan orang?"
+ },
+ {
+  "no": 5,
+  "pembicara": "narator",
+  "asal": [
+   14.36,
+   23.69
+  ],
+  "mulai": 17.34,
+  "akhir": 26.67,
+  "teks": "Sebulan kemudian, lelenya gendut-gendut. Karung pelet Pak Sarmin awet. Bebeknya ikut gendut. Dan kolam dia sendiri, dikuras. Kosong."
+ },
+ {
+  "no": 6,
+  "pembicara": "narator",
+  "asal": [
+   23.69,
+   30.11
+  ],
+  "mulai": 26.67,
+  "akhir": 33.09,
+  "teks": "Mau dilarang? Ngasih makan ikan, salahnya apa? Mau diusir? Pelet gratis, siapa nolak?"
+ },
+ {
+  "no": 7,
+  "pembicara": "narator",
+  "asal": [
+   30.11,
+   33.57
+  ],
+  "mulai": 33.09,
+  "akhir": 36.55,
+  "teks": "Tukang galon lewat, ngeliat kolam kosong, nahan ketawa."
+ },
+ {
+  "no": 8,
+  "pembicara": "galon",
+  "asal": [
+   110.48,
+   112.62
+  ],
+  "mulai": 36.77,
+  "akhir": 38.91,
+  "teks": "Nunggu ikan turun dari langit, Mas?"
+ },
+ {
+  "no": 9,
+  "pembicara": "narator",
+  "asal": [
+   33.6,
+   46.88
+  ],
+  "mulai": 39.13,
+  "akhir": 52.41,
+  "teks": "Besoknya, Pak Sarmin ngasih makan duluan, biar lelenya kenyang. Sorenya, dia ngetuk ember tiga kali. Kenyang, tapi lelenya tetap dateng. Lama-lama, dia lewat aja, lelenya ngikutin. Tukang galon ketawa lagi."
+ },
+ {
+  "no": 10,
+  "pembicara": "galon",
+  "asal": [
+   113.1,
+   115.14
+  ],
+  "mulai": 52.63,
+  "akhir": 54.67,
+  "teks": "Lelenya lebih kenal dia, Pak."
+ },
+ {
+  "no": 11,
+  "pembicara": "narator",
+  "asal": [
+   46.94,
+   56.72
+  ],
+  "mulai": 54.89,
+  "akhir": 64.67,
+  "teks": "Suatu malam, Pak Sarmin ngintip dari jendela. Jam dua, ketiduran. Paginya, kolam dia digali makin dalam. Dan bebek Pak Sarmin, tidur di pinggirnya."
+ },
+ {
+  "no": 12,
+  "pembicara": "narator",
+  "asal": [
+   56.72,
+   58.01
+  ],
+  "mulai": 64.67,
+  "akhir": 65.96,
+  "teks": "Pak Sarmin nyerah."
+ },
+ {
+  "no": 13,
+  "pembicara": "sarmin",
+  "asal": [
+   105.8,
+   109.86
+  ],
+  "mulai": 66.18,
+  "akhir": 70.24,
+  "teks": "Ya udah, cuma dikasih makan. Bulan depan juga saya panen."
+ },
+ {
+  "no": 14,
+  "pembicara": "narator",
+  "asal": [
+   58.01,
+   68.83
+  ],
+  "mulai": 70.46,
+  "akhir": 81.28,
+  "teks": "Seminggu sebelum panen, kali meluap. Kayak tiap tahun. Paginya, dua kolam jadi satu. Pak Sarmin ngetuk ember. Diem. Dia ngetuk tiga kali. Airnya langsung bergolak."
+ },
+ {
+  "no": 15,
+  "pembicara": "narator",
+  "asal": [
+   68.83,
+   73.25
+  ],
+  "mulai": 81.28,
+  "akhir": 85.7,
+  "teks": "Banjir surut. Kolam Pak Sarmin, sepi. Kolam dia, penuh lele."
+ },
+ {
+  "no": 16,
+  "pembicara": "galon",
+  "asal": [
+   115.3,
+   117.04
+  ],
+  "mulai": 85.92,
+  "akhir": 87.66,
+  "teks": "Beneran turun dari langit, Mas."
+ },
+ {
+  "no": 17,
+  "pembicara": "narator",
+  "asal": [
+   73.25,
+   75.99
+  ],
+  "mulai": 87.88,
+  "akhir": 90.62,
+  "teks": "Dia senyum. Di tangannya, ember biru."
+ },
+ {
+  "no": 18,
+  "pembicara": "narator",
+  "asal": [
+   75.99,
+   87.14
+  ],
+  "mulai": 90.62,
+  "akhir": 101.77,
+  "teks": "Konon, ikan bisa diajari bunyi. Tiap habis ketukan dikasih makan, ketukannya jadi panggilan. Di Jepang, ikan laut dipanggil pulang pakai bunyi. Kolam dia dikuras dan digali, biar lelenya nggak balik."
+ },
+ {
+  "no": 19,
+  "pembicara": "narator",
+  "asal": [
+   87.14,
+   93.05
+  ],
+  "mulai": 101.77,
+  "akhir": 107.68,
+  "teks": "Dua ribu lele ikut pindah. Lima juta, sekali banjir. Modalnya, segenggam pelet tiap sore."
+ },
+ {
+  "no": 20,
+  "pembicara": "narator",
+  "asal": [
+   93.05,
+   98.01
+  ],
+  "mulai": 107.68,
+  "akhir": 112.64,
+  "teks": "Itulah kenapa dia cuma ngasih makan lele tetangga. Yang dia cicil... lelenya."
+ },
+ {
+  "no": 21,
+  "pembicara": "narator",
+  "asal": [
+   98.01,
+   102.26
+  ],
+  "mulai": 112.64,
+  "akhir": 116.89,
+  "teks": "Oh iya, bebek Pak Sarmin juga ikut pindah. Bebeknya hafal tiga ketukan."
+ }
+]

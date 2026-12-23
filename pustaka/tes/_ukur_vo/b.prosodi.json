@@ -1,0 +1,388 @@
+{
+ "ringkas": {
+  "nama": "b",
+  "durasi": 90.7,
+  "kata": 202,
+  "kps": 2.23,
+  "nada_sd_semiton": 4.21,
+  "nada_rentang_p5_p95": 13.4,
+  "rentang_kalimat_rata": 9.4,
+  "tempo_kalimat_sd": 0.54,
+  "tempo_kalimat_min_max": [
+   1.5,
+   3.8
+  ],
+  "keras_kalimat_sd_dB": 3.61,
+  "jeda_n": 61,
+  "jeda_median": 0.24,
+  "jeda_p90": 0.36,
+  "jeda_gt_0_5": 0,
+  "akhir_turun_pct": 33.0,
+  "akhir_naik_pct": 28.0,
+  "kata_ditekan_pct": 0.0,
+  "contoh_tekan": []
+ },
+ "kalimat": [
+  {
+   "t": "Menu tengah ini nggak pernah dibeli siapapun.",
+   "dur": 2.58,
+   "kps": 2.71,
+   "rentang": 9.2,
+   "nada": 1.0,
+   "turunNaik": -5.0,
+   "dB": 73.9
+  },
+  {
+   "t": "Tapi tiap dihapus, warungnya rugi.",
+   "dur": 2.24,
+   "kps": 2.23,
+   "rentang": 11.8,
+   "nada": 2.3,
+   "turunNaik": 7.6,
+   "dB": 69.6
+  },
+  {
+   "t": "Laras bantu bapaknya jualan es teh depan sekolah.",
+   "dur": 2.42,
+   "kps": 3.31,
+   "rentang": 8.6,
+   "nada": -2.2,
+   "turunNaik": -13.7,
+   "dB": 72.8
+  },
+  {
+   "t": "Gula naik, kaleng uangnya makin tipis.",
+   "dur": 2.4,
+   "kps": 2.5,
+   "rentang": 8.9,
+   "nada": 0.5,
+   "turunNaik": 7.5,
+   "dB": 68.2
+  },
+  {
+   "t": "Kata bapak, kalau akhir bulan masih sepi, grobaknya dijual.",
+   "dur": 3.52,
+   "kps": 2.56,
+   "rentang": 9.1,
+   "nada": 0.4,
+   "turunNaik": -3.4,
+   "dB": 71.2
+  },
+  {
+   "t": "Malamnya, Laras cuma nambah satu baris.",
+   "dur": 2.54,
+   "kps": 2.36,
+   "rentang": 11.6,
+   "nada": -0.8,
+   "turunNaik": -0.6,
+   "dB": 68.7
+  },
+  {
+   "t": "Sedang, cuma beda gopek dari jumbo.",
+   "dur": 2.06,
+   "kps": 2.91,
+   "rentang": 4.5,
+   "nada": -2.3,
+   "turunNaik": -2.0,
+   "dB": 73.3
+  },
+  {
+   "t": "Gelas sedangnya cuma satu, buat pajangan.",
+   "dur": 2.3,
+   "kps": 2.61,
+   "rentang": 8.1,
+   "nada": 2.2,
+   "turunNaik": 2.4,
+   "dB": 71.2
+  },
+  {
+   "t": "Bang Ucok, penjual es berang, ngakak.",
+   "dur": 2.12,
+   "kps": 2.83,
+   "rentang": 9.5,
+   "nada": -2.2,
+   "turunNaik": -0.1,
+   "dB": 69.4
+  },
+  {
+   "t": "Beda gopek, siapa yang mau?",
+   "dur": 1.62,
+   "kps": 3.09,
+   "rentang": 8.9,
+   "nada": 3.6,
+   "turunNaik": 5.9,
+   "dB": 72.1
+  },
+  {
+   "t": "Besoknya jumbo laris.",
+   "dur": 1.76,
+   "kps": 1.7,
+   "rentang": 9.6,
+   "nada": 2.9,
+   "turunNaik": 4.7,
+   "dB": 69.3
+  },
+  {
+   "t": "Sedang, 0.",
+   "dur": 1.1,
+   "kps": 1.82,
+   "rentang": 15.8,
+   "nada": 0.1,
+   "turunNaik": 0.5,
+   "dB": 65.1
+  },
+  {
+   "t": "Kata bapak, kebetulan lagi panas.",
+   "dur": 2.44,
+   "kps": 2.05,
+   "rentang": 7.4,
+   "nada": -1.8,
+   "turunNaik": 2.2,
+   "dB": 64.5
+  },
+  {
+   "t": "Baris tengah dihapus, semua balik beli kecil.",
+   "dur": 2.68,
+   "kps": 2.61,
+   "rentang": 12.0,
+   "nada": 1.2,
+   "turunNaik": -6.4,
+   "dB": 69.8
+  },
+  {
+   "t": "Ditulis lagi, jumbo laris lagi.",
+   "dur": 2.28,
+   "kps": 2.19,
+   "rentang": 10.8,
+   "nada": 1.9,
+   "turunNaik": -3.4,
+   "dB": 71.4
+  },
+  {
+   "t": "Hapus, sepi.",
+   "dur": 1.16,
+   "kps": 1.72,
+   "rentang": 16.7,
+   "nada": -1.9,
+   "turunNaik": -9.2,
+   "dB": 58.8
+  },
+  {
+   "t": "Tulis, laris.",
+   "dur": 1.32,
+   "kps": 1.52,
+   "rentang": 11.3,
+   "nada": -1.5,
+   "turunNaik": 1.0,
+   "dB": 64.3
+  },
+  {
+   "t": "Tiga hari, cuacanya sama.",
+   "dur": 1.9,
+   "kps": 2.11,
+   "rentang": 6.8,
+   "nada": 3.4,
+   "turunNaik": -1.6,
+   "dB": 74.0
+  },
+  {
+   "t": "Pelanggan Bang Ucok ikut nyebrang.",
+   "dur": 1.72,
+   "kps": 2.91,
+   "rentang": 8.1,
+   "nada": 2.2,
+   "turunNaik": -9.7,
+   "dB": 66.8
+  },
+  {
+   "t": "Gelasnya digedein, es ditambah.",
+   "dur": 2.28,
+   "kps": 1.75,
+   "rentang": 10.8,
+   "nada": -0.4,
+   "turunNaik": -0.2,
+   "dB": 65.3
+  },
+  {
+   "t": "Dangdut dikencengin, tetap aja nyebrang.",
+   "dur": 2.44,
+   "kps": 2.05,
+   "rentang": 10.6,
+   "nada": 2.8,
+   "turunNaik": 5.6,
+   "dB": 70.0
+  },
+  {
+   "t": "Tahasianya ada di kepala pembeli.",
+   "dur": 1.84,
+   "kps": 2.72,
+   "rentang": 6.6,
+   "nada": -1.4,
+   "turunNaik": 1.2,
+   "dB": 72.2
+  },
+  {
+   "t": "Tanpa menu tengah, otak bandingin 3000 sama 6000.",
+   "dur": 3.36,
+   "kps": 2.38,
+   "rentang": 10.9,
+   "nada": 0.4,
+   "turunNaik": -2.2,
+   "dB": 74.5
+  },
+  {
+   "t": "Dua kali lipat, mahal.",
+   "dur": 1.8,
+   "kps": 2.22,
+   "rentang": 8.9,
+   "nada": 4.0,
+   "turunNaik": -2.2,
+   "dB": 67.1
+  },
+  {
+   "t": "Ada 5500, jumbo cuma nambah gopek.",
+   "dur": 3.06,
+   "kps": 1.96,
+   "rentang": 9.6,
+   "nada": 0.8,
+   "turunNaik": 6.6,
+   "dB": 71.1
+  },
+  {
+   "t": "Murah.",
+   "dur": 0.58,
+   "kps": 1.72,
+   "rentang": 5.8,
+   "nada": 9.6,
+   "turunNaik": -3.8,
+   "dB": 63.1
+  },
+  {
+   "t": "Menu tengah bukan buat dibeli.",
+   "dur": 1.52,
+   "kps": 3.29,
+   "rentang": 8.5,
+   "nada": 0.1,
+   "turunNaik": 0.5,
+   "dB": 75.9
+  },
+  {
+   "t": "Tugasnya bikin jumbo kelihatan murah.",
+   "dur": 2.14,
+   "kps": 2.34,
+   "rentang": 6.6,
+   "nada": -1.5,
+   "turunNaik": -0.9,
+   "dB": 73.4
+  },
+  {
+   "t": "Namanya efek umpan.",
+   "dur": 1.54,
+   "kps": 1.95,
+   "rentang": 10.4,
+   "nada": -1.8,
+   "turunNaik": 0.4,
+   "dB": 68.3
+  },
+  {
+   "t": "Pernah diuji ke 100 mahasiswa.",
+   "dur": 1.74,
+   "kps": 2.87,
+   "rentang": 9.1,
+   "nada": 2.3,
+   "turunNaik": -6.6,
+   "dB": 72.7
+  },
+  {
+   "t": "Tanpa umpan, paket mahal dipilih 32.",
+   "dur": 2.6,
+   "kps": 2.31,
+   "rentang": 10.3,
+   "nada": -0.3,
+   "turunNaik": 0.6,
+   "dB": 72.9
+  },
+  {
+   "t": "Paket umpan, 84.",
+   "dur": 1.66,
+   "kps": 1.81,
+   "rentang": 13.2,
+   "nada": -2.0,
+   "turunNaik": -1.0,
+   "dB": 72.6
+  },
+  {
+   "t": "Umpannya sendiri, gak ada yang pilih.",
+   "dur": 2.02,
+   "kps": 2.97,
+   "rentang": 8.5,
+   "nada": -0.7,
+   "turunNaik": -6.5,
+   "dB": 69.3
+  },
+  {
+   "t": "Bioskop sama boba juga gitu.",
+   "dur": 1.64,
+   "kps": 3.05,
+   "rentang": 10.2,
+   "nada": -0.1,
+   "turunNaik": 2.6,
+   "dB": 74.9
+  },
+  {
+   "t": "Akhir bulan, kalengnya penuh.",
+   "dur": 1.72,
+   "kps": 2.33,
+   "rentang": 10.6,
+   "nada": -0.9,
+   "turunNaik": 2.9,
+   "dB": 70.2
+  },
+  {
+   "t": "Gerobak batal dijual.",
+   "dur": 1.32,
+   "kps": 2.27,
+   "rentang": 7.6,
+   "nada": -2.3,
+   "turunNaik": -2.0,
+   "dB": 73.2
+  },
+  {
+   "t": "Oh iya, sekali ada yang mau beli sedang.",
+   "dur": 2.16,
+   "kps": 3.7,
+   "rentang": 10.7,
+   "nada": -1.5,
+   "turunNaik": -10.1,
+   "dB": 70.1
+  },
+  {
+   "t": "Kata Laras, habis.",
+   "dur": 1.52,
+   "kps": 1.97,
+   "rentang": 7.0,
+   "nada": 0.2,
+   "turunNaik": 4.7,
+   "dB": 66.4
+  },
+  {
+   "t": "Sorenya, bang Ucok nyebrang bawa papan.",
+   "dur": 2.44,
+   "kps": 2.46,
+   "rentang": 7.8,
+   "nada": -1.8,
+   "turunNaik": -2.9,
+   "dB": 71.3
+  },
+  {
+   "t": "Ras, ajarin abang nulis menu yang gak laku.",
+   "dur": 2.12,
+   "kps": 3.77,
+   "rentang": 5.3,
+   "nada": -1.2,
+   "turunNaik": -1.0,
+   "dB": 72.7
+  }
+ ],
+ "teks": "Menu tengah ini nggak pernah dibeli siapapun. Tapi tiap dihapus, warungnya rugi. Laras bantu bapaknya jualan es teh depan sekolah. Gula naik, kaleng uangnya makin tipis. Kata bapak, kalau akhir bulan masih sepi, grobaknya dijual. Malamnya, Laras cuma nambah satu baris. Sedang, cuma beda gopek dari jumbo. Gelas sedangnya cuma satu, buat pajangan. Bang Ucok, penjual es berang, ngakak. Beda gopek, siapa yang mau? Besoknya jumbo laris. Sedang, 0. Kata bapak, kebetulan lagi panas. Baris tengah dihapus, semua balik beli kecil. Ditulis lagi, jumbo laris lagi. Hapus, sepi. Tulis, laris. Tiga hari, cuacanya sama. Pelanggan Bang Ucok ikut nyebrang. Gelasnya digedein, es ditambah. Dangdut dikencengin, tetap aja nyebrang. Tahasianya ada di kepala pembeli. Tanpa menu tengah, otak bandingin 3000 sama 6000. Dua kali lipat, mahal. Ada 5500, jumbo cuma nambah gopek. Murah. Menu tengah bukan buat dibeli. Tugasnya bikin jumbo kelihatan murah. Namanya efek umpan. Pernah diuji ke 100 mahasiswa. Tanpa umpan, paket mahal dipilih 32. Paket umpan, 84. Umpannya sendiri, gak ada yang pilih. Bioskop sama boba juga gitu. Akhir bulan, kalengnya penuh. Gerobak batal dijual. Oh iya, sekali ada yang mau beli sedang. Kata Laras, habis. Sorenya, bang Ucok nyebrang bawa papan. Ras, ajarin abang nulis menu yang gak laku."
+}

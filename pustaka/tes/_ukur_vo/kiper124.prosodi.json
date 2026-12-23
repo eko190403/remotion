@@ -1,0 +1,643 @@
+{
+ "ringkas": {
+  "nama": "kiper124",
+  "durasi": 102.3,
+  "kata": 220,
+  "kps": 2.15,
+  "nada_sd_semiton": 6.31,
+  "nada_rentang_p5_p95": 19.8,
+  "rentang_kalimat_rata": 7.8,
+  "tempo_kalimat_sd": 0.77,
+  "tempo_kalimat_min_max": [
+   1.2,
+   4.9
+  ],
+  "keras_kalimat_sd_dB": 58.32,
+  "jeda_n": 69,
+  "jeda_median": 0.3,
+  "jeda_p90": 0.52,
+  "jeda_gt_0_5": 8,
+  "akhir_turun_pct": 41.0,
+  "akhir_naik_pct": 14.0,
+  "kata_ditekan_pct": 0.9,
+  "contoh_tekan": [
+   "Terus",
+   "Bejo"
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Final adu penalty, keeper ini malah berdiri diam.",
+   "dur": 2.64,
+   "kps": 3.03,
+   "rentang": 9.6,
+   "nada": 0.2,
+   "turunNaik": -6.8,
+   "dB": 62.6
+  },
+  {
+   "t": "Bolanya lewat gitu aja.",
+   "dur": 1.22,
+   "kps": 3.28,
+   "rentang": 14.0,
+   "nada": 7.7,
+   "turunNaik": -9.7,
+   "dB": 63.0
+  },
+  {
+   "t": "Goal.",
+   "dur": 0.66,
+   "kps": 1.52,
+   "rentang": 19.0,
+   "nada": 13.5,
+   "turunNaik": 0.0,
+   "dB": -156.5
+  },
+  {
+   "t": "RONCAT JOH! DIBAYAR BERAPA KAMU!",
+   "dur": 2.24,
+   "kps": 2.23,
+   "rentang": 7.7,
+   "nada": 14.1,
+   "turunNaik": 1.6,
+   "dB": 21.8
+  },
+  {
+   "t": "Kalau Real mandi kalah,",
+   "dur": 1.04,
+   "kps": 3.85,
+   "rentang": 4.9,
+   "nada": -3.1,
+   "turunNaik": 0.3,
+   "dB": 70.3
+  },
+  {
+   "t": "Bejo di cap penghianat sekampung.",
+   "dur": 1.66,
+   "kps": 3.01,
+   "rentang": 5.6,
+   "nada": -1.9,
+   "turunNaik": -5.7,
+   "dB": 43.9
+  },
+  {
+   "t": "Apalagi lawannya Barcelona.",
+   "dur": 1.14,
+   "kps": 2.63,
+   "rentang": 8.0,
+   "nada": 3.5,
+   "turunNaik": 0.3,
+   "dB": 79.2
+  },
+  {
+   "t": "Musuh bebuyutan.",
+   "dur": 0.84,
+   "kps": 2.38,
+   "rentang": 12.4,
+   "nada": -1.5,
+   "turunNaik": -11.5,
+   "dB": 75.8
+  },
+  {
+   "t": "Lapangannya becek.",
+   "dur": 0.86,
+   "kps": 2.33,
+   "rentang": 3.1,
+   "nada": -2.9,
+   "turunNaik": 0.1,
+   "dB": 75.2
+  },
+  {
+   "t": "Semua pemain belepotan lumpur.",
+   "dur": 1.46,
+   "kps": 2.74,
+   "rentang": 10.3,
+   "nada": -0.3,
+   "turunNaik": -11.5,
+   "dB": 67.4
+  },
+  {
+   "t": "Cuma baju Bejo yang putih bersih.",
+   "dur": 1.34,
+   "kps": 4.48,
+   "rentang": 10.2,
+   "nada": 3.8,
+   "turunNaik": -9.2,
+   "dB": 45.1
+  },
+  {
+   "t": "Penonton nyorakin.",
+   "dur": 0.98,
+   "kps": 2.04,
+   "rentang": 3.9,
+   "nada": -3.1,
+   "turunNaik": 0.1,
+   "dB": 76.3
+  },
+  {
+   "t": "Itu keeper apa jemuran?",
+   "dur": 1.36,
+   "kps": 2.94,
+   "rentang": 7.5,
+   "nada": 14.4,
+   "turunNaik": 2.9,
+   "dB": 75.8
+  },
+  {
+   "t": "Tendangan kedua, Bejo diem lagi.",
+   "dur": 2.06,
+   "kps": 2.43,
+   "rentang": 8.1,
+   "nada": -0.1,
+   "turunNaik": -1.2,
+   "dB": 50.4
+  },
+  {
+   "t": "Bolanya nabrak dadanya sendiri.",
+   "dur": 1.34,
+   "kps": 2.99,
+   "rentang": 11.5,
+   "nada": 4.6,
+   "turunNaik": -9.3,
+   "dB": 74.4
+  },
+  {
+   "t": "Ah, hoki!",
+   "dur": 0.92,
+   "kps": 2.17,
+   "rentang": 9.0,
+   "nada": 5.6,
+   "turunNaik": 5.6,
+   "dB": 71.5
+  },
+  {
+   "t": "Ketiga, masih diam.",
+   "dur": 1.52,
+   "kps": 1.97,
+   "rentang": 6.2,
+   "nada": -1.3,
+   "turunNaik": -3.0,
+   "dB": 41.5
+  },
+  {
+   "t": "Bolanya ke tengah lagi.",
+   "dur": 1.36,
+   "kps": 2.94,
+   "rentang": 6.3,
+   "nada": 4.8,
+   "turunNaik": 1.3,
+   "dB": 13.4
+  },
+  {
+   "t": "Dipeluk.",
+   "dur": 0.48,
+   "kps": 2.08,
+   "rentang": 2.8,
+   "nada": 0.0,
+   "turunNaik": 1.6,
+   "dB": -11.6
+  },
+  {
+   "t": "Sekarang, gak ada yang ketawa.",
+   "dur": 1.46,
+   "kps": 3.42,
+   "rentang": 3.7,
+   "nada": -3.6,
+   "turunNaik": -1.8,
+   "dB": 63.2
+  },
+  {
+   "t": "Keeper lain buru-buru loncat.",
+   "dur": 1.1,
+   "kps": 3.64,
+   "rentang": 6.8,
+   "nada": 1.0,
+   "turunNaik": -3.0,
+   "dB": 78.3
+  },
+  {
+   "t": "Takut dibilang gak usaha.",
+   "dur": 1.1,
+   "kps": 3.64,
+   "rentang": 10.6,
+   "nada": -1.7,
+   "turunNaik": -9.3,
+   "dB": 52.7
+  },
+  {
+   "t": "Tengahnya malah kosong.",
+   "dur": 1.3,
+   "kps": 2.31,
+   "rentang": 6.6,
+   "nada": -2.0,
+   "turunNaik": 3.4,
+   "dB": 24.3
+  },
+  {
+   "t": "Pelati Barcelona mulai curiga.",
+   "dur": 1.66,
+   "kps": 2.41,
+   "rentang": 4.9,
+   "nada": -2.8,
+   "turunNaik": -0.5,
+   "dB": 69.6
+  },
+  {
+   "t": "Dia gak pernah loncat!",
+   "dur": 1.14,
+   "kps": 3.51,
+   "rentang": 3.3,
+   "nada": 11.8,
+   "turunNaik": 1.1,
+   "dB": 68.7
+  },
+  {
+   "t": "Tendang ke pojok!",
+   "dur": 1.02,
+   "kps": 2.94,
+   "rentang": 5.4,
+   "nada": 13.9,
+   "turunNaik": 2.5,
+   "dB": 72.9
+  },
+  {
+   "t": "Keempat, ke pojok.",
+   "dur": 1.26,
+   "kps": 2.38,
+   "rentang": 4.2,
+   "nada": -1.5,
+   "turunNaik": -0.9,
+   "dB": 28.7
+  },
+  {
+   "t": "Bejo cuma ngelirik.",
+   "dur": 0.88,
+   "kps": 3.41,
+   "rentang": 6.4,
+   "nada": -0.1,
+   "turunNaik": -0.6,
+   "dB": 23.3
+  },
+  {
+   "t": "Goal.",
+   "dur": 0.48,
+   "kps": 2.08,
+   "rentang": 0.0,
+   "nada": 0.0,
+   "turunNaik": 0.0,
+   "dB": -197.7
+  },
+  {
+   "t": "Udah ketahuan, Jo!",
+   "dur": 0.96,
+   "kps": 3.12,
+   "rentang": 5.9,
+   "nada": 14.9,
+   "turunNaik": -1.6,
+   "dB": 78.6
+  },
+  {
+   "t": "RONCAT!",
+   "dur": 0.48,
+   "kps": 2.08,
+   "rentang": 6.9,
+   "nada": 18.0,
+   "turunNaik": -1.0,
+   "dB": -14.1
+  },
+  {
+   "t": "Bejo malah sibuk nginjek-injek lumpur.",
+   "dur": 1.68,
+   "kps": 2.98,
+   "rentang": 12.9,
+   "nada": 1.5,
+   "turunNaik": -6.4,
+   "dB": 63.3
+  },
+  {
+   "t": "Raka, andalan Barcelona, ngeledek.",
+   "dur": 1.88,
+   "kps": 2.13,
+   "rentang": 5.3,
+   "nada": -3.2,
+   "turunNaik": 2.5,
+   "dB": 37.9
+  },
+  {
+   "t": "Nyari coin, Jo?",
+   "dur": 0.92,
+   "kps": 3.26,
+   "rentang": 9.9,
+   "nada": 4.0,
+   "turunNaik": 8.1,
+   "dB": 79.0
+  },
+  {
+   "t": "Tendangan terakhir.",
+   "dur": 0.96,
+   "kps": 2.08,
+   "rentang": 8.0,
+   "nada": -1.5,
+   "turunNaik": 0.5,
+   "dB": 40.3
+  },
+  {
+   "t": "Raka sendiri yang maju.",
+   "dur": 1.08,
+   "kps": 3.7,
+   "rentang": 9.3,
+   "nada": 3.5,
+   "turunNaik": -7.1,
+   "dB": 66.0
+  },
+  {
+   "t": "Gak pernah gagal.",
+   "dur": 1.12,
+   "kps": 2.68,
+   "rentang": 7.5,
+   "nada": -0.3,
+   "turunNaik": -6.8,
+   "dB": 38.9
+  },
+  {
+   "t": "Real mandi unggul satu goal.",
+   "dur": 1.36,
+   "kps": 3.68,
+   "rentang": 7.2,
+   "nada": -0.8,
+   "turunNaik": -1.6,
+   "dB": 75.5
+  },
+  {
+   "t": "Kalo ketahan, juara.",
+   "dur": 1.9,
+   "kps": 1.58,
+   "rentang": 5.0,
+   "nada": -3.5,
+   "turunNaik": 0.7,
+   "dB": -8.3
+  },
+  {
+   "t": "Raka senyum.",
+   "dur": 0.86,
+   "kps": 2.33,
+   "rentang": 3.6,
+   "nada": -2.6,
+   "turunNaik": -1.7,
+   "dB": -13.0
+  },
+  {
+   "t": "Dia udah tau harus kemana.",
+   "dur": 1.12,
+   "kps": 4.46,
+   "rentang": 12.5,
+   "nada": 0.7,
+   "turunNaik": -12.7,
+   "dB": 71.2
+  },
+  {
+   "t": "Pojok kanan.",
+   "dur": 0.78,
+   "kps": 2.56,
+   "rentang": 2.9,
+   "nada": -3.3,
+   "turunNaik": -0.2,
+   "dB": 20.9
+  },
+  {
+   "t": "Lega banget.",
+   "dur": 0.86,
+   "kps": 2.33,
+   "rentang": 13.6,
+   "nada": -0.9,
+   "turunNaik": -2.4,
+   "dB": 64.5
+  },
+  {
+   "t": "Oh, tolong!",
+   "dur": 1.22,
+   "kps": 1.64,
+   "rentang": 6.6,
+   "nada": 9.3,
+   "turunNaik": 2.0,
+   "dB": 18.5
+  },
+  {
+   "t": "LONCAT!",
+   "dur": 0.64,
+   "kps": 1.56,
+   "rentang": 2.2,
+   "nada": 15.3,
+   "turunNaik": 0.0,
+   "dB": -162.0
+  },
+  {
+   "t": "Peluhin.",
+   "dur": 0.52,
+   "kps": 1.92,
+   "rentang": 7.6,
+   "nada": 9.5,
+   "turunNaik": 2.3,
+   "dB": -88.5
+  },
+  {
+   "t": "Raka nendang.",
+   "dur": 0.98,
+   "kps": 2.04,
+   "rentang": 7.1,
+   "nada": 1.0,
+   "turunNaik": -4.0,
+   "dB": 44.9
+  },
+  {
+   "t": "Keras!",
+   "dur": 0.24,
+   "kps": 4.17,
+   "rentang": 0.0,
+   "nada": 0.0,
+   "turunNaik": 0.0,
+   "dB": 77.1
+  },
+  {
+   "t": "Pojok kanan.",
+   "dur": 0.86,
+   "kps": 2.33,
+   "rentang": 10.6,
+   "nada": 1.5,
+   "turunNaik": -6.6,
+   "dB": 14.3
+  },
+  {
+   "t": "Dan Bejo terbang.",
+   "dur": 2.5,
+   "kps": 1.2,
+   "rentang": 4.5,
+   "nada": -1.8,
+   "turunNaik": 0.2,
+   "dB": -97.1
+  },
+  {
+   "t": "Ketepis!",
+   "dur": 0.64,
+   "kps": 1.56,
+   "rentang": 8.4,
+   "nada": 13.0,
+   "turunNaik": 0.0,
+   "dB": 14.8
+  },
+  {
+   "t": "Satu lapangan bengong.",
+   "dur": 1.64,
+   "kps": 1.83,
+   "rentang": 4.9,
+   "nada": -1.0,
+   "turunNaik": -1.5,
+   "dB": -13.6
+  },
+  {
+   "t": "Terus meledak.",
+   "dur": 1.26,
+   "kps": 1.59,
+   "rentang": 13.7,
+   "nada": 4.4,
+   "turunNaik": -10.6,
+   "dB": -68.6
+  },
+  {
+   "t": "Raka masih melongo.",
+   "dur": 1.02,
+   "kps": 2.94,
+   "rentang": 3.6,
+   "nada": -2.9,
+   "turunNaik": 0.9,
+   "dB": 78.7
+  },
+  {
+   "t": "Kok dia tau?",
+   "dur": 0.64,
+   "kps": 4.69,
+   "rentang": 20.5,
+   "nada": 15.2,
+   "turunNaik": -10.1,
+   "dB": 77.7
+  },
+  {
+   "t": "Bejo nunjuk ke lumpur.",
+   "dur": 1.3,
+   "kps": 3.08,
+   "rentang": 10.3,
+   "nada": 4.0,
+   "turunNaik": -4.4,
+   "dB": 46.3
+  },
+  {
+   "t": "Jejak kakinya geser sejengkal dari tengah.",
+   "dur": 2.44,
+   "kps": 2.46,
+   "rentang": 8.0,
+   "nada": -2.3,
+   "turunNaik": -2.7,
+   "dB": 14.9
+  },
+  {
+   "t": "Diamnya selama ini.",
+   "dur": 1.02,
+   "kps": 2.94,
+   "rentang": 4.6,
+   "nada": -3.4,
+   "turunNaik": 3.8,
+   "dB": 36.6
+  },
+  {
+   "t": "Umpan.",
+   "dur": 0.56,
+   "kps": 1.79,
+   "rentang": 3.6,
+   "nada": -3.6,
+   "turunNaik": -0.5,
+   "dB": 38.9
+  },
+  {
+   "t": "Biar semua yakin dia gak bakal loncat.",
+   "dur": 1.92,
+   "kps": 3.65,
+   "rentang": 9.3,
+   "nada": -0.5,
+   "turunNaik": -7.9,
+   "dB": 35.5
+  },
+  {
+   "t": "Gara-gara geser itu, sisi kanan kelihatan lega.",
+   "dur": 2.68,
+   "kps": 2.61,
+   "rentang": 4.3,
+   "nada": -3.6,
+   "turunNaik": 2.0,
+   "dB": 30.8
+  },
+  {
+   "t": "Raka kepancing.",
+   "dur": 1.02,
+   "kps": 1.96,
+   "rentang": 7.2,
+   "nada": 2.0,
+   "turunNaik": -4.0,
+   "dB": 70.2
+  },
+  {
+   "t": "Bejo gak perlu nebak.",
+   "dur": 0.82,
+   "kps": 4.88,
+   "rentang": 6.4,
+   "nada": 6.7,
+   "turunNaik": -1.2,
+   "dB": 70.9
+  },
+  {
+   "t": "Tinggal terbang.",
+   "dur": 0.8,
+   "kps": 2.5,
+   "rentang": 12.0,
+   "nada": 7.8,
+   "turunNaik": -7.5,
+   "dB": 75.7
+  },
+  {
+   "t": "Kaptennya nyamperin.",
+   "dur": 1.04,
+   "kps": 1.92,
+   "rentang": 3.9,
+   "nada": -2.5,
+   "turunNaik": 0.3,
+   "dB": 55.4
+  },
+  {
+   "t": "Oh, bajumu kotor!",
+   "dur": 1.54,
+   "kps": 1.95,
+   "rentang": 8.1,
+   "nada": 13.4,
+   "turunNaik": 2.6,
+   "dB": 54.8
+  },
+  {
+   "t": "Bejo nyengir.",
+   "dur": 1.12,
+   "kps": 1.79,
+   "rentang": 4.0,
+   "nada": -3.6,
+   "turunNaik": -0.6,
+   "dB": 46.0
+  },
+  {
+   "t": "Sekali aja cukup!",
+   "dur": 1.0,
+   "kps": 3.0,
+   "rentang": 18.8,
+   "nada": 11.4,
+   "turunNaik": -12.9,
+   "dB": 76.6
+  }
+ ],
+ "teks": "Final adu penalty, keeper ini malah berdiri diam. Bolanya lewat gitu aja. Goal. RONCAT JOH! DIBAYAR BERAPA KAMU! Kalau Real mandi kalah, Bejo di cap penghianat sekampung. Apalagi lawannya Barcelona. Musuh bebuyutan. Lapangannya becek. Semua pemain belepotan lumpur. Cuma baju Bejo yang putih bersih. Penonton nyorakin. Itu keeper apa jemuran? Tendangan kedua, Bejo diem lagi. Bolanya nabrak dadanya sendiri. Ah, hoki! Ketiga, masih diam. Bolanya ke tengah lagi. Dipeluk. Sekarang, gak ada yang ketawa. Keeper lain buru-buru loncat. Takut dibilang gak usaha. Tengahnya malah kosong. Pelati Barcelona mulai curiga. Dia gak pernah loncat! Tendang ke pojok! Keempat, ke pojok. Bejo cuma ngelirik. Goal. Udah ketahuan, Jo! RONCAT! Bejo malah sibuk nginjek-injek lumpur. Raka, andalan Barcelona, ngeledek. Nyari coin, Jo? Tendangan terakhir. Raka sendiri yang maju. Gak pernah gagal. Real mandi unggul satu goal. Kalo ketahan, juara. Raka senyum. Dia udah tau harus kemana. Pojok kanan. Lega banget. Oh, tolong! LONCAT! Peluhin. Raka nendang. Keras! Pojok kanan. Dan Bejo terbang. Ketepis! Satu lapangan bengong. Terus meledak. Raka masih melongo. Kok dia tau? Bejo nunjuk ke lumpur. Jejak kakinya geser sejengkal dari tengah. Diamnya selama ini. Umpan. Biar semua yakin dia gak bakal loncat. Gara-gara geser itu, sisi kanan kelihatan lega. Raka kepancing. Bejo gak perlu nebak. Tinggal terbang. Kaptennya nyamperin. Oh, bajumu kotor! Bejo nyengir. Sekali aja cukup!"
+}

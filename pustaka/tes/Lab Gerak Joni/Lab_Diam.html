@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab Gerak — Joni: Diam, Menoleh, Berhenti</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: system-ui, Arial, sans-serif; }
+  #c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px; display: flex; gap: 8px; align-items: center; z-index: 50; background: linear-gradient(transparent, rgba(0,0,0,.7)); }
+  #ui button { font: 700 14px system-ui; padding: 8px 14px; border-radius: 10px; border: 0; background: #ffd400; cursor: pointer; }
+  #ui input { flex: 1; } #ui span { color: #fff; font: 600 13px system-ui; min-width: 150px; text-align: right; }
+</style>
+</head><body>
+<canvas id="c"></canvas>
+<div id="ui"><button id="play" type="button">▶ Putar</button><input id="seek" type="range" min="0" max="26" step="0.05" value="0" aria-label="Posisi"><span id="time">0.0</span></div>
+<script src="../three.min.js"></script>
+<script src="../sinematik.js"></script>
+<script src="../rig3d.js"></script>
+<script src="../joni3d.js"></script>
+<script src="../gerak3d.js"></script>
+<script src="studio.js"></script>
+<script src="diam.js"></script>
+</body></html>

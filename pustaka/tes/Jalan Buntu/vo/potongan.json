@@ -1,0 +1,274 @@
+[
+ {
+  "no": 1,
+  "kode": "N1",
+  "pembicara": "narator",
+  "mulai": 0.12,
+  "akhir": 5.799,
+  "teks": "Bapak ini bikin jalan, ujungnya sengaja dibuntuin. Ada yang lewat? Diusir. Warga ngakak."
+ },
+ {
+  "no": 2,
+  "kode": "W1",
+  "pembicara": "warga",
+  "mulai": 6.049,
+  "akhir": 7.921,
+  "teks": "Terus buat apa, Pak?"
+ },
+ {
+  "no": 3,
+  "kode": "N2",
+  "pembicara": "narator",
+  "mulai": 8.171,
+  "akhir": 9.294,
+  "teks": "Pak Gimin cuma bilang,"
+ },
+ {
+  "no": 4,
+  "kode": "G1",
+  "pembicara": "gimin",
+  "mulai": 9.444,
+  "akhir": 11.085,
+  "teks": "Mudah-mudahan nggak pernah kepake."
+ },
+ {
+  "no": 5,
+  "kode": "N3",
+  "pembicara": "narator",
+  "mulai": 11.485,
+  "akhir": 12.478,
+  "teks": "Pak Kades marah."
+ },
+ {
+  "no": 6,
+  "kode": "K1",
+  "pembicara": "kades",
+  "mulai": 12.728,
+  "akhir": 14.703,
+  "teks": "Sekali bikin masalah, saya bongkar!"
+ },
+ {
+  "no": 7,
+  "kode": "N4",
+  "pembicara": "narator",
+  "mulai": 14.953,
+  "akhir": 16.97,
+  "teks": "Pak Gimin nyodorin surat. Nggak dibaca."
+ },
+ {
+  "no": 8,
+  "kode": "N5",
+  "pembicara": "narator",
+  "mulai": 17.47,
+  "akhir": 21.412,
+  "teks": "Padahal itu tanah terakhirnya. Ditawar mahal buat warung, dia tolak."
+ },
+ {
+  "no": 9,
+  "kode": "N6",
+  "pembicara": "narator",
+  "mulai": 21.662,
+  "akhir": 27.931,
+  "teks": "Anehnya lagi, jalannya nanjak, isinya kerikil. Tebal. Tiap subuh, sambil pincang, dia cangkulin."
+ },
+ {
+  "no": 10,
+  "kode": "W2",
+  "pembicara": "warga",
+  "mulai": 28.181,
+  "akhir": 29.394,
+  "teks": "Mau nanem batu, Pak?"
+ },
+ {
+  "no": 11,
+  "kode": "N7",
+  "pembicara": "narator",
+  "mulai": 29.644,
+  "akhir": 33.133,
+  "teks": "Suatu sore, ada yang nekat lewat. Sekejap, motornya amblas."
+ },
+ {
+  "no": 12,
+  "kode": "W3",
+  "pembicara": "warga",
+  "mulai": 33.383,
+  "akhir": 35.809,
+  "teks": "Tuh kan, jebakan! Biar dapat ongkos narik!"
+ },
+ {
+  "no": 13,
+  "kode": "N8",
+  "pembicara": "narator",
+  "mulai": 36.059,
+  "akhir": 40.994,
+  "teks": "Tapi motornya dia tarik sendiri. Dikasih uang, dia geleng. Malah buru-buru ngeratain kerikilnya lagi."
+ },
+ {
+  "no": 14,
+  "kode": "N9",
+  "pembicara": "narator",
+  "mulai": 41.244,
+  "akhir": 44.658,
+  "teks": "Pak Kades habis sabar. Besoknya, truk pengangkut dipanggil."
+ },
+ {
+  "no": 15,
+  "kode": "N10",
+  "pembicara": "narator",
+  "mulai": 45.158,
+  "akhir": 49.091,
+  "teks": "Siang itu, bel sekolah bunyi. Anak-anak nyebrang, di balik tikungan."
+ },
+ {
+  "no": 16,
+  "kode": "N11",
+  "pembicara": "narator",
+  "mulai": 49.341,
+  "akhir": 54.722,
+  "teks": "Dari atas turunan, truknya kelihatan. Tapi kok… makin kencang? Klakson. Panjang."
+ },
+ {
+  "no": 17,
+  "kode": "S1",
+  "pembicara": "sopir",
+  "mulai": 54.822,
+  "akhir": 55.965,
+  "teks": "Remnya blong!"
+ },
+ {
+  "no": 18,
+  "kode": "N12",
+  "pembicara": "narator",
+  "mulai": 56.215,
+  "akhir": 59.633,
+  "teks": "Pak Gimin lari, sekuat kaki pincangnya. Sarungnya dikibasin."
+ },
+ {
+  "no": 19,
+  "kode": "G2",
+  "pembicara": "gimin",
+  "mulai": 59.733,
+  "akhir": 62.613,
+  "teks": "Lurus! Jangan belok! Masuk sini!"
+ },
+ {
+  "no": 20,
+  "kode": "N13",
+  "pembicara": "narator",
+  "mulai": 62.863,
+  "akhir": 66.063,
+  "teks": "Truknya lurus. Masuk ke jalan buntu. Kerikil muncrat."
+ },
+ {
+  "no": 21,
+  "kode": "N14",
+  "pembicara": "narator",
+  "mulai": 66.463,
+  "akhir": 72.891,
+  "teks": "Rodanya tenggelam. Pelan… makin pelan… berhenti. Sejengkal dari ujung."
+ },
+ {
+  "no": 22,
+  "kode": "N15",
+  "pembicara": "narator",
+  "mulai": 73.891,
+  "akhir": 76.746,
+  "teks": "Truk itu… yang mau ngebongkar jalannya."
+ },
+ {
+  "no": 23,
+  "kode": "N16",
+  "pembicara": "narator",
+  "mulai": 77.146,
+  "akhir": 81.299,
+  "teks": "Di balik tikungan, anak-anak masih nyebrang. Sambil ketawa. Nggak ada yang tahu."
+ },
+ {
+  "no": 24,
+  "kode": "N17",
+  "pembicara": "narator",
+  "mulai": 81.999,
+  "akhir": 83.73,
+  "teks": "Sopirnya turun, gemeteran."
+ },
+ {
+  "no": 25,
+  "kode": "S2",
+  "pembicara": "sopir",
+  "mulai": 83.98,
+  "akhir": 85.553,
+  "teks": "Untung… belum dibongkar, Pak."
+ },
+ {
+  "no": 26,
+  "kode": "N18",
+  "pembicara": "narator",
+  "mulai": 85.803,
+  "akhir": 86.816,
+  "teks": "Pak Kades pucat."
+ },
+ {
+  "no": 27,
+  "kode": "K2",
+  "pembicara": "kades",
+  "mulai": 87.066,
+  "akhir": 88.278,
+  "teks": "Kenapa Bapak nggak bilang?"
+ },
+ {
+  "no": 28,
+  "kode": "G3",
+  "pembicara": "gimin",
+  "mulai": 88.678,
+  "akhir": 90.141,
+  "teks": "Udah, Pak. Di surat."
+ },
+ {
+  "no": 29,
+  "kode": "N19",
+  "pembicara": "narator",
+  "mulai": 90.391,
+  "akhir": 93.295,
+  "teks": "Suratnya baru dibuka. Isinya cuma tiga kalimat."
+ },
+ {
+  "no": 30,
+  "kode": "G4",
+  "pembicara": "gimin",
+  "mulai": 93.695,
+  "akhir": 98.531,
+  "teks": "Ini jalur penyelamat, kayak di jalan tol. Kerikilnya harus gembur. Jalannya harus kosong."
+ },
+ {
+  "no": 31,
+  "kode": "N20",
+  "pembicara": "narator",
+  "mulai": 99.131,
+  "akhir": 101.879,
+  "teks": "Pak Kades ngelirik kaki pincang itu. Pak Gimin nunduk."
+ },
+ {
+  "no": 32,
+  "kode": "G5",
+  "pembicara": "gimin",
+  "mulai": 102.679,
+  "akhir": 105.808,
+  "teks": "Waktu rem saya blong, Pak… jalan ini belum ada."
+ },
+ {
+  "no": 33,
+  "kode": "N21",
+  "pembicara": "narator",
+  "mulai": 106.608,
+  "akhir": 111.431,
+  "teks": "Besok subuhnya, Pak Gimin datang bawa cangkul. Ternyata, Pak Kades udah nyangkul duluan."
+ },
+ {
+  "no": 34,
+  "kode": "K3",
+  "pembicara": "kades",
+  "mulai": 112.331,
+  "akhir": 113.795,
+  "teks": "Mudah-mudahan nggak kepake lagi, Pak."
+ }
+]

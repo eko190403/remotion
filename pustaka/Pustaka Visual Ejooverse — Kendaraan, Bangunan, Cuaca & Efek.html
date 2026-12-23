@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Pustaka Visual Ejooverse — Kendaraan, Bangunan, Cuaca & Efek</title>
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0f172a;color:#f8fafc;padding:28px;line-height:1.5}
+.header{max-width:1280px;margin:0 auto 28px;background:linear-gradient(135deg,#1e293b,#0f172a);border:1px solid #334155;padding:20px 24px;border-radius:16px}
+.header h1{font-size:24px;font-weight:800;color:#f472b6}
+.header p{font-size:14px;color:#94a3b8;margin-top:4px}
+.layout{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:380px 1fr;gap:24px}
+@media(max-width:960px){.layout{grid-template-columns:1fr}body{padding:16px}}
+.sandbox-card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:20px;position:sticky;top:20px;height:fit-content}
+@media(max-width:960px){.sandbox-card{position:static}}
+.stage{width:100%;aspect-ratio:4/3;border-radius:12px;border:3px solid #0f172a;overflow:hidden;background:#2b4c65}
+.stage svg,.item-preview svg{display:block;width:100%;height:100%}
+.controls{margin-top:16px;display:grid;gap:12px}
+.control-group label{display:block;font-size:12px;font-weight:700;color:#94a3b8;margin-bottom:4px}
+select{width:100%;padding:10px 12px;border-radius:8px;background:#0f172a;color:#f8fafc;border:1px solid #475569;font-size:14px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{padding:6px 10px;border-radius:999px;border:1px solid #475569;background:#0f172a;color:#cbd5e1;font-size:12px;font-weight:600;cursor:pointer}
+.chip.on{background:#be185d;border-color:#f472b6;color:#fff}
+.chip:focus-visible,.item-card:focus-visible,select:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}
+.code-box{margin-top:14px;background:#090d16;border:1px solid #334155;padding:10px 12px;border-radius:8px;font-family:Consolas,monospace;font-size:12px;color:#38bdf8;overflow-x:auto;white-space:pre-wrap;word-break:break-word}
+.section-title{font-size:18px;font-weight:800;margin:0 0 6px;color:#e2e8f0}
+.section-note{font-size:13px;color:#94a3b8;margin-bottom:12px}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:14px;margin-bottom:28px}
+.item-card{background:#1e293b;border:2px solid #334155;border-radius:12px;padding:12px;cursor:pointer;text-align:center;transition:border-color .15s,background .15s}
+.item-card:hover,.item-card.active{border-color:#f472b6;background:#26354d}
+.item-preview{aspect-ratio:4/3;border-radius:8px;margin-bottom:8px;overflow:hidden;background:#2b4c65}
+.item-card h4{font-size:14px}
+.item-card p{font-size:11px;color:#94a3b8;margin-top:3px}
+@media(prefers-reduced-motion:reduce){.item-card{transition:none}}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🌧️ Pustaka Visual Ejooverse (Siap Pakai)</h1>
+  <p>Kendaraan, bangunan, latar waktu, cuaca, dan efek gerak untuk adegan animasi 2D. Pakai bersama pustaka karakter: panggil <code>EjooverseVisual.render()</code> sebagai lapisan latar.</p>
+</div>
+<div class="layout">
+  <div class="sandbox-card">
+    <div class="stage" id="stage"></div>
+    <div class="controls">
+      <div class="control-group"><label>1. Objek Utama</label><select id="sel-objek"></select></div>
+      <div class="control-group"><label>2. Objek Belakang (diulang 3x)</label><select id="sel-belakang"></select></div>
+      <div class="control-group"><label>3. Latar Waktu / Cuaca</label><select id="sel-latar"></select></div>
+      <div class="control-group"><label>4. Efek (boleh lebih dari satu)</label><div class="chips" id="chips"></div></div>
+      <div class="control-group"><label>5. Gerak Kendaraan</label>
+        <select id="sel-gerak"><option value="diam">Diam</option><option value="jalan" selected>Jalan</option><option value="ngebut">Ngebut</option></select></div>
+      <div class="control-group"><label>6. Arah Hadap</label>
+        <select id="sel-dir"><option value="1">Ke Kanan</option><option value="-1">Ke Kiri</option></select></div>
+      <div class="control-group"><label>7. Warna Objek</label><select id="sel-warna"></select></div>
+    </div>
+    <div class="code-box" id="code"></div>
+  </div>
+  <div>
+    <h3 class="section-title">🎬 Adegan Siap Pakai</h3>
+    <p class="section-note">Klik untuk memuat semua pengaturannya ke panggung kiri.</p>
+    <div class="grid-cards" id="grid-adegan"></div>
+    <h3 class="section-title">🚗 Kendaraan</h3>
+    <div class="grid-cards" id="grid-kendaraan"></div>
+    <h3 class="section-title">🏠 Bangunan & Lingkungan</h3>
+    <div class="grid-cards" id="grid-bangunan"></div>
+    <h3 class="section-title">☁️ Langit</h3>
+    <div class="grid-cards" id="grid-langit"></div>
+    <h3 class="section-title">🌄 Alam & Pemandangan</h3>
+    <p class="section-note">Gunung, bukit, rumput, bunga, hutan, dan pemandangan lengkap. Bisa jadi objek utama atau objek belakang.</p>
+    <div class="grid-cards" id="grid-alam"></div>
+    <h3 class="section-title">👥 Keramaian</h3>
+    <p class="section-note">Figur latar bergaya sama: pakai saat butuh banyak orang di belakang karakter utama.</p>
+    <div class="grid-cards" id="grid-keramaian"></div>
+    <h3 class="section-title">⚡ Efek Cuaca & Gerak</h3>
+    <p class="section-note">Klik kartu untuk menyalakan atau mematikan efek di panggung.</p>
+    <div class="grid-cards" id="grid-efek"></div>
+    <h3 class="section-title">🎭 Efek Storytelling & Emosi</h3>
+    <p class="section-note">Untuk adegan kaget, dapat ide, jatuh cinta, tegang, kilas balik, ledakan, perayaan, dan lainnya. Bisa ditumpuk dengan efek cuaca.</p>
+    <div class="grid-cards" id="grid-cerita"></div>
+    <h3 class="section-title">🔥 Asap, Api & Debu</h3>
+    <p class="section-note">Untuk kebakaran, kecelakaan, masakan, rem mendadak, dan suasana dramatis.</p>
+    <div class="grid-cards" id="grid-asap"></div>
+    <h3 class="section-title">🌗 Latar Waktu</h3>
+    <div class="grid-cards" id="grid-latar"></div>
+  </div>
+</div>
+
+<script>
+const EjooverseVisual = (() => {
+  const O = '#1b1030', W = 400, H = 300, G = 232;
+  const st = `stroke="${O}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"`;
+  const st2 = `stroke="${O}" stroke-width="2.5" stroke-linejoin="round"`;
+  const rnd = (s) => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+  let uid = 0;
+
+  const WARNA = { merah: '#ef4444', pink: '#ec4899', biru: '#3b82f6', kuning: '#facc15', hijau: '#22c55e', hitam: '#475569' };
+  const LATAR = {
+    siang:   { label: 'Siang Cerah', desc: 'Langit biru muda', top: '#38bdf8', bot: '#e0f2fe' },
+    sore:    { label: 'Sore / Senja', desc: 'Langit oranye', top: '#fb923c', bot: '#fde68a' },
+    malam:   { label: 'Malam', desc: 'Langit ungu + bintang', top: '#1e1b4b', bot: '#6d28d9' },
+    mendung: { label: 'Mendung', desc: 'Langit abu-abu', top: '#475569', bot: '#94a3b8' },
+    cerah:   { label: 'Langit Cerah', desc: 'Biru terang', top: '#0ea5e9', bot: '#bae6fd' },
+    pagi:    { label: 'Pagi / Fajar', desc: 'Biru muda ke oranye lembut', top: '#93c5fd', bot: '#fed7aa' },
+    badai:   { label: 'Langit Badai', desc: 'Gelap, siap hujan deras', top: '#1e293b', bot: '#64748b' }
+  };
+
+  const ln = (a, b, c, d, col, w = 5) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${O}" stroke-width="${w + 4}" stroke-linecap="round"/><line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+  const roda = (cx, cy, r, t, sp) => {
+    const a = (t * sp * 360) % 360; let s = '';
+    for (let i = 0; i < 3; i++) s += `<line x1="${cx - r * .7}" y1="${cy}" x2="${cx + r * .7}" y2="${cy}" transform="rotate(${a + i * 60} ${cx} ${cy})" stroke="#94a3b8" stroke-width="2"/>`;
+    return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#1e293b" ${st}/><circle cx="${cx}" cy="${cy}" r="${r * .6}" fill="#e2e8f0" ${st2}/>${s}<circle cx="${cx}" cy="${cy}" r="${r * .15}" fill="${O}"/>`;
+  };
+  const awanBulat = (fill) => `<g fill="${fill}" ${st}><circle cx="-24" cy="0" r="16"/><circle cx="0" cy="-8" r="22"/><circle cx="26" cy="0" r="17"/><rect x="-24" y="0" width="50" height="16" stroke="none"/></g><rect x="-24" y="-4" width="50" height="18" fill="${fill}"/>`;
+
+  const kerum = (t, sorak) => { const SK = ['#fcd9b6', '#e0ac69', '#c68642', '#8d5524'], BJ = ['#ef4444', '#3b82f6', '#22c55e', '#f59e0b', '#a855f7', '#ec4899', '#14b8a6', '#64748b'], HR = ['#1b1030', '#78350f', '#451a03', '#facc15']; let s = '';
+    for (let i = 0; i < 8; i++) { const x = -160 + i * 46 + (i % 2 ? 6 : -6), k = .85 + rnd(i + 3) * .3, y = i % 2 ? 0 : -6, b = sorak ? Math.abs(Math.sin(t * 5 + i * 1.7)) * 10 : Math.sin(t * 3 + i) * 1.5, aw = Math.sin(t * 9 + i) * 6;
+      s += `<g transform='translate(${x},${(y - b).toFixed(1)}) scale(${k})'>` + (sorak ? ln(-11, -36, -22 - aw, -66, SK[i % 4], 5) + ln(11, -36, 22 + aw, -66, SK[i % 4], 5) : '') + `<path d='M-14 0 L-14 -30 Q-14 -46 0 -46 Q14 -46 14 -30 L14 0Z' fill='${BJ[i]}' ${st}/><circle cy='-58' r='12' fill='${SK[(i * 3) % 4]}' ${st}/><path d='M-12 -62 Q0 -78 12 -62 Q0 -66 -12 -62Z' fill='${HR[i % 4]}' ${st2}/></g>`; } return s; };
+  // gambar objek: titik (0,0) = tengah-bawah, menghadap kanan
+  const OBJEK = {
+    motor: { kat: 'kendaraan', label: 'Motor', desc: 'Matic/bebek, roda berputar', sc: 1.6, tail: 46, veh: 1,
+      draw: (c, t, sp) => `${roda(-32, -17, 17, t, sp)}${roda(34, -17, 17, t, sp)}
+        ${ln(34, -17, 28, -62, '#94a3b8', 4)}
+        <rect x="-48" y="-26" width="22" height="7" rx="3" fill="#94a3b8" ${st2}/>
+        <path d="M-30 -30 Q-26 -54 0 -52 L18 -50 L26 -36 L14 -22 L-14 -20 Z" fill="${c}" ${st}/>
+        <path d="M-36 -52 Q-20 -60 -2 -54 L-4 -46 L-34 -45 Z" fill="#1e293b" ${st}/>
+        ${ln(24, -62, 18, -72, '#1e293b', 4)}<ellipse cx="38" cy="-58" rx="6" ry="7" fill="#fde047" ${st2}/>
+        <path d="M-22 -40 Q-8 -46 6 -40" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="3"/>` },
+    mobil: { kat: 'kendaraan', label: 'Mobil', desc: 'Sedan kartun, lampu menyala', sc: 1.35, tail: 76, veh: 1,
+      draw: (c, t, sp) => `<path d="M-72 -22 L-72 -42 Q-72 -50 -62 -52 L-36 -56 Q-26 -80 -4 -80 L26 -80 Q42 -80 50 -58 L68 -52 Q76 -50 76 -40 L76 -22 Z" fill="${c}" ${st}/>
+        <path d="M-30 -57 Q-22 -74 -4 -74 L8 -74 L8 -57 Z" fill="#bae6fd" ${st2}/><path d="M14 -74 L26 -74 Q38 -74 44 -57 L14 -57 Z" fill="#bae6fd" ${st2}/>
+        <path d="M-62 -44 L68 -44" stroke="rgba(255,255,255,.45)" stroke-width="4" fill="none"/>
+        <rect x="-74" y="-27" width="152" height="7" rx="3" fill="#94a3b8" ${st2}/>
+        <rect x="66" y="-47" width="10" height="9" rx="3" fill="#fde047" ${st2}/><rect x="-74" y="-47" width="8" height="9" rx="3" fill="#dc2626" ${st2}/>
+        ${roda(-42, -14, 16, t, sp)}${roda(42, -14, 16, t, sp)}` },
+    sepeda: { kat: 'kendaraan', label: 'Sepeda', desc: 'Pedal ikut berputar', sc: 1.7, tail: 52, veh: 1,
+      draw: (c, t, sp) => { const a = (t * sp * 360) % 360;
+        const tire = (x) => `<circle cx="${x}" cy="-20" r="20" fill="none" ${st} stroke-width="6"/><circle cx="${x}" cy="-20" r="20" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6 5" transform="rotate(${a} ${x} -20)"/>`;
+        return `${tire(-32)}${tire(32)}${ln(-32, -20, -4, -20, c)}${ln(-4, -20, -14, -52, c)}${ln(-14, -52, 22, -52, c)}${ln(-4, -20, 22, -52, c)}${ln(32, -20, 22, -52, '#94a3b8', 4)}
+        ${ln(22, -52, 18, -62, '#1e293b', 4)}${ln(18, -62, 30, -64, '#1e293b', 4)}<rect x="-24" y="-60" width="18" height="6" rx="3" fill="#1e293b" ${st2}/>
+        <g transform="rotate(${a} -4 -20)">${ln(-4, -28, -4, -12, '#94a3b8', 3)}<rect x="-8" y="-31" width="9" height="4" fill="${O}"/><rect x="-8" y="-13" width="9" height="4" fill="${O}"/></g>`; } },
+    rumah: { kat: 'bangunan', label: 'Rumah', desc: 'Atap genteng, jendela menyala malam', sc: 1.4, base: 1,
+      draw: (c, t, sp, m) => { const jd = m ? '#fde047' : '#bae6fd';
+        const j = (x) => `${m ? `<circle cx="${x + 12}" cy="-44" r="26" fill="#fde047" opacity=".25"/>` : ''}<rect x="${x}" y="-56" width="24" height="24" fill="${jd}" ${st2}/><path d="M${x + 12} -56V-32M${x} -44H${x + 24}" ${st2}/>`;
+        return `<rect x="30" y="-112" width="14" height="30" fill="#92400e" ${st}/><rect x="-60" y="-70" width="120" height="70" fill="${c}" ${st}/>
+        <path d="M-72 -70 L0 -122 L72 -70 Z" fill="#b91c1c" ${st}/><path d="M-40 -78 L0 -106 M-20 -72 L20 -100" stroke="rgba(255,255,255,.3)" stroke-width="3"/>
+        <rect x="-12" y="-44" width="26" height="44" rx="2" fill="#92400e" ${st}/><circle cx="8" cy="-22" r="2.5" fill="#fde047"/>${j(-50)}${j(28)}`; } },
+    gedung: { kat: 'bangunan', label: 'Gedung', desc: 'Kantor/apartemen, jendela acak menyala', sc: 1.05, base: 1,
+      draw: (c, t, sp, m) => { let w = '';
+        for (let r = 0; r < 5; r++) for (let k = 0; k < 3; k++) w += `<rect x="${-34 + k * 26}" y="${-136 + r * 26}" width="18" height="16" fill="${m && rnd(r * 3 + k + 2) > .45 ? '#fde047' : '#bae6fd'}" ${st2}/>`;
+        return `<line x1="0" y1="-150" x2="0" y2="-172" ${st}/><rect x="-45" y="-150" width="90" height="150" fill="${c}" ${st}/>${w}<rect x="-10" y="-26" width="20" height="26" fill="#334155" ${st}/>`; } },
+    pohon: { kat: 'bangunan', label: 'Pohon', desc: 'Bergoyang pelan', sc: 1.6, base: 1,
+      draw: (c, t) => `<g transform="rotate(${(Math.sin(t * 2) * 1.5).toFixed(2)})"><rect x="-7" y="-50" width="14" height="50" fill="#92400e" ${st}/><circle cx="-22" cy="-52" r="20" fill="#16a34a" ${st}/><circle cx="22" cy="-52" r="20" fill="#16a34a" ${st}/><circle cx="0" cy="-70" r="30" fill="#22c55e" ${st}/><circle cx="-9" cy="-80" r="8" fill="rgba(255,255,255,.3)"/></g>` },
+    lampu_jalan: { kat: 'bangunan', label: 'Lampu Jalan', desc: 'Menyala saat malam/mendung', sc: 1.6, base: 1,
+      draw: (c, t, sp, m, l) => `${m || l === 'mendung' ? '<circle cx="22" cy="-100" r="46" fill="#fde047" opacity=".3"/>' : ''}<rect x="-5" y="-100" width="10" height="100" fill="#475569" ${st}/><path d="M0 -100 H22" ${st} stroke-width="6"/><path d="M12 -96 H34 L30 -86 H16 Z" fill="#fde047" ${st2}/>` },
+    awan: { kat: 'langit', label: 'Awan', desc: 'Melayang pelan', sc: 1.5, draw: (c, t) => `<g transform="translate(${(Math.sin(t) * 10).toFixed(1)},-150)">${awanBulat('#fff')}</g>` },
+    matahari: { kat: 'langit', label: 'Matahari', desc: 'Sinar berputar', sc: 1.3,
+      draw: (c, t) => { let r = ''; for (let i = 0; i < 8; i++) r += `<line x1="0" y1="-44" x2="0" y2="-56" transform="rotate(${i * 45 + t * 20})" ${st} stroke="${O}"/>`;
+        return `<g transform="translate(0,-150)">${r}<circle r="28" fill="#fde047" ${st}/><circle cx="-8" cy="-8" r="8" fill="rgba(255,255,255,.5)"/></g>`; } },
+    bulan: { kat: 'langit', label: 'Bulan Sabit', desc: 'Dengan bintang kecil', sc: 1.3,
+      draw: () => `<g transform="translate(0,28)"><path d="M10 -178 A28 28 0 1 0 10 -122 A40 40 0 0 1 10 -178 Z" fill="#fef9c3" ${st}/><circle cx="40" cy="-168" r="3" fill="#fef9c3"/><circle cx="52" cy="-140" r="2" fill="#fef9c3"/></g>` },
+    awan_cerah: { kat: 'langit', label: 'Awan Cerah', desc: 'Tiga awan putih melayang', sc: 1,
+      draw: (c, t) => [[-120, -170, 1], [40, -190, 1.4], [140, -150, .8]].map(([x, y, s], i) => `<g transform='translate(${(x + Math.sin(t * .5 + i) * 14).toFixed(1)},${y}) scale(${s})'>${awanBulat('#fff')}</g>`).join('') },
+    awan_gelap: { kat: 'langit', label: 'Awan Gelap', desc: 'Mendung tebal', sc: 1,
+      draw: (c, t) => [[-110, -175, 1.5], [60, -190, 1.8], [150, -160, 1.1]].map(([x, y, s], i) => `<g transform='translate(${(x + Math.sin(t * .4 + i) * 10).toFixed(1)},${y}) scale(${s})'>${awanBulat('#475569')}</g>`).join('') },
+    awan_hujan: { kat: 'langit', label: 'Awan Hujan', desc: 'Awan gelap + hujan jatuh dari bawahnya', sc: 1,
+      draw: (c, t) => { let r = ''; for (let i = 0; i < 30; i++) { const x = -150 + rnd(i) * 300, y = ((rnd(i + 4) * 150 + t * 340) % 150) - 150; r += `<line x1='${x.toFixed(0)}' y1='${y.toFixed(0)}' x2='${(x - 4).toFixed(0)}' y2='${(y + 14).toFixed(0)}' stroke='#bfdbfe' stroke-width='2' stroke-linecap='round'/>`; }
+        return r + [[-90, -180, 1.8], [70, -190, 2]].map(([x, y, s]) => `<g transform='translate(${x},${y}) scale(${s})'>${awanBulat('#334155')}</g>`).join(''); } },
+    gunung: { kat: 'alam', label: 'Gunung', desc: 'Tiga puncak, ada salju', sc: .9, base: 1,
+      draw: () => `<path d='M-190 0 L-90 -120 L10 0Z' fill='#64748b' ${st}/><path d='M60 0 L150 -100 L230 0Z' fill='#64748b' ${st}/><path d='M-120 0 L10 -175 L140 0Z' fill='#475569' ${st}/><path d='M10 -175 L-16 -138 L-2 -146 L10 -128 L24 -146 L38 -138Z' fill='#fff' ${st2}/><path d='M-90 -120 L-108 -96 L-96 -102 L-88 -90 L-76 -102 L-70 -96Z' fill='#fff' ${st2}/>` },
+    bukit: { kat: 'alam', label: 'Bukit Hijau', desc: 'Dua bukit landai', sc: 1, base: 1,
+      draw: () => `<path d='M-240 0 Q-100 -130 60 0Z' fill='#4ade80' ${st}/><path d='M-40 0 Q110 -160 250 0Z' fill='#22c55e' ${st}/><path d='M-150 -12 Q-120 -40 -90 -24 M80 -30 Q110 -64 140 -44' fill='none' stroke='rgba(255,255,255,.35)' stroke-width='4' stroke-linecap='round'/>` },
+    rumput: { kat: 'alam', label: 'Rumput', desc: 'Rumpun bergoyang', sc: 1, base: 1,
+      draw: (c, t) => { let s = ''; for (let i = 0; i < 14; i++) { const x = -182 + i * 28, w = Math.sin(t * 2 + i) * 4;
+        s += `<path d='M${x - 7} 0 Q${x - 5} -14 ${x - 9 + w} -24 M${x} 0 Q${x} -20 ${x + 2 + w} -34 M${x + 7} 0 Q${x + 5} -12 ${x + 11 + w} -20' fill='none' stroke='${i % 2 ? '#16a34a' : '#22c55e'}' stroke-width='4.5' stroke-linecap='round'/>`; } return s; } },
+    bunga: { kat: 'alam', label: 'Bunga-bunga', desc: 'Taman bunga warna-warni', sc: 1, base: 1,
+      draw: (c, t) => { const P = ['#f472b6', '#fde047', '#f87171', '#c084fc', '#fb923c']; let s = '';
+        for (let i = 0; i < 11; i++) { const x = -170 + i * 34, h = 26 + rnd(i) * 26, w = Math.sin(t * 2 + i) * 3, hx = x + w, hy = -h; let p = '';
+          for (let j = 0; j < 5; j++) p += `<circle cx='${(hx + Math.cos(j * 1.2566) * 7).toFixed(1)}' cy='${(hy + Math.sin(j * 1.2566) * 7).toFixed(1)}' r='5.5' fill='${P[i % 5]}' ${st2} stroke-width='1.8'/>`;
+          s += `<path d='M${x} 0 Q${x} ${-h / 2} ${hx} ${hy}' fill='none' stroke='#16a34a' stroke-width='3.5' stroke-linecap='round'/>${p}<circle cx='${hx.toFixed(1)}' cy='${hy.toFixed(1)}' r='4' fill='#fde047' stroke='${O}' stroke-width='1.5'/>`; } return s; } },
+    hutan: { kat: 'alam', label: 'Hutan / Pohon-pohon', desc: 'Pohon bulat + pinus, bergoyang', sc: .9, base: 1,
+      draw: (c, t) => { let s = ''; [[-170, 1, 0], [-110, .8, 1], [-50, 1.1, 0], [10, .9, 1], [70, 1.2, 0], [130, .85, 1], [185, 1, 0]].forEach(([x, k, pn], i) => {
+        s += `<g transform='translate(${x},0) scale(${k}) rotate(${(Math.sin(t * 2 + i) * 1.5).toFixed(2)})'>` + (pn ? `<rect x='-5' y='-24' width='10' height='24' fill='#92400e' ${st}/><path d='M-26 -22 L0 -74 L26 -22Z' fill='#15803d' ${st}/><path d='M-20 -52 L0 -100 L20 -52Z' fill='#16a34a' ${st}/>` : `<rect x='-7' y='-46' width='14' height='46' fill='#92400e' ${st}/><circle cx='-18' cy='-50' r='18' fill='#16a34a' ${st}/><circle cx='18' cy='-50' r='18' fill='#16a34a' ${st}/><circle cx='0' cy='-66' r='26' fill='#22c55e' ${st}/>`) + '</g>'; }); return s; } },
+    pemandangan: { kat: 'alam', label: 'Pemandangan Desa', desc: 'Gunung + bukit + rumah + pohon + matahari', sc: .9, base: 1,
+      draw: (c, t, sp, m) => `<g transform='translate(130,-30) scale(.55)'>${OBJEK.matahari.draw(c, t)}</g>${OBJEK.gunung.draw()}${OBJEK.bukit.draw()}<g transform='translate(-110,0) scale(.55)'>${OBJEK.rumah.draw('#fde68a', t, 0, m)}</g><g transform='translate(120,0) scale(.7)'>${OBJEK.pohon.draw(c, t)}</g><g transform='translate(160,0) scale(.5)'>${OBJEK.pohon.draw(c, t + 1)}</g>` },
+    kerumunan: { kat: 'keramaian', label: 'Kerumunan', desc: 'Orang berdiri, baju & kulit beragam', sc: 1.1, base: 1, draw: (c, t) => kerum(t, 0) },
+    penonton_sorak: { kat: 'keramaian', label: 'Penonton Bersorak', desc: 'Tangan terangkat, melompat kecil', sc: 1.1, base: 1, draw: (c, t) => kerum(t, 1) }
+  };
+
+  const EFEK = {
+    awan_mendung: { label: 'Awan Mendung', desc: 'Awan gelap bergeser di atas' },
+    kabut: { label: 'Kabut', desc: 'Selubung putih tipis' },
+    hujan_ringan: { label: 'Hujan Ringan', desc: 'Gerimis miring, 45 tetes' },
+    hujan_deras: { label: 'Hujan Deras', desc: 'Tetes cepat, 140 garis' },
+    petir: { label: 'Petir + Kilatan', desc: 'Sambaran acak tiap 2,6 detik' },
+    kilat_layar: { label: 'Kilat Layar', desc: 'Layar berkedip putih saja' },
+    genangan: { label: 'Genangan & Riak', desc: 'Riak air di jalan' },
+    angin: { label: 'Angin & Daun', desc: 'Garis angin + daun terbang' },
+    asap_knalpot: { label: 'Asap Knalpot', desc: 'Kepulan di belakang kendaraan' },
+    garis_kecepatan: { label: 'Garis Kecepatan', desc: 'Garis horizontal, kesan ngebut' },
+    salju: { label: 'Salju', desc: 'Butiran jatuh pelan' },
+    kunang: { label: 'Kunang-kunang', desc: 'Titik cahaya berkedip, suasana malam tenang' },
+    garis_fokus: { kat: 'cerita', label: 'Garis Fokus', desc: 'Garis radial manga: momen kaget/klimaks' },
+    ledakan: { kat: 'cerita', label: 'Ledakan', desc: 'Bintang ledak + kilatan, berulang' },
+    bintang_pusing: { kat: 'cerita', label: 'Bintang Pusing', desc: 'Bintang berputar: pusing/kena pukul' },
+    hati: { kat: 'cerita', label: 'Hati Melayang', desc: 'Jatuh cinta, adegan manis' },
+    tanda_seru: { kat: 'cerita', label: 'Tanda Seru', desc: 'Pop merah: tersadar/bahaya' },
+    tanda_tanya: { kat: 'cerita', label: 'Tanda Tanya', desc: 'Goyang: bingung' },
+    lampu_ide: { kat: 'cerita', label: 'Lampu Ide', desc: 'Bohlam menyala: dapat ide' },
+    detak_jantung: { kat: 'cerita', label: 'Detak Jantung', desc: 'Cincin berdenyut: tegang/gugup' },
+    vignette: { kat: 'cerita', label: 'Vignette Gelap', desc: 'Tepi layar menggelap: mencekam' },
+    alarm_merah: { kat: 'cerita', label: 'Alarm Merah', desc: 'Layar berkedip merah: bahaya' },
+    glitch: { kat: 'cerita', label: 'Glitch', desc: 'Layar rusak: ingatan kacau/digital' },
+    film_lama: { kat: 'cerita', label: 'Film Lama', desc: 'Sepia, bintik, goresan: kilas balik' },
+    bar_sinema: { kat: 'cerita', label: 'Bar Sinema', desc: 'Pita hitam atas-bawah: dramatis' },
+    sorot_lampu: { kat: 'cerita', label: 'Sorot Lampu', desc: 'Kerucut cahaya bergoyang: fokus/interogasi' },
+    konfeti: { kat: 'cerita', label: 'Konfeti', desc: 'Perayaan, berhasil' },
+    asap_tebal: { kat: 'asap', label: 'Asap Tebal', desc: 'Kolom asap hitam naik: kebakaran/kecelakaan' },
+    uap: { kat: 'asap', label: 'Uap', desc: 'Uap putih bergelombang: kopi, masakan' },
+    debu_jalan: { kat: 'asap', label: 'Debu Jalan', desc: 'Kepulan debu: rem mendadak, jatuh' },
+    api: { kat: 'asap', label: 'Api', desc: 'Lidah api menari' },
+    bara: { kat: 'asap', label: 'Percikan Bara', desc: 'Bara oranye beterbangan' }
+  };
+
+  function efekSVG(k, t, o, seed, tx, ty) {
+    let s = '';
+    if (k === 'awan_mendung') for (let i = 0; i < 4; i++) s += `<g transform="translate(${((i * 130 + t * 14) % 520) - 60},${34 + (i % 2) * 22}) scale(1.6)">${awanBulat('#475569')}</g>`;
+    else if (k === 'kabut') for (let i = 0; i < 3; i++) s += `<ellipse cx="${((i * 190 + t * 12) % 600) - 100}" cy="${150 + i * 45}" rx="190" ry="34" fill="#fff" opacity=".28"/>`;
+    else if (k === 'hujan_ringan' || k === 'hujan_deras') {
+      const d = k === 'hujan_deras', n = d ? 140 : 45, len = d ? 24 : 14;
+      for (let i = 0; i < n; i++) {
+        const x0 = rnd(i + 1) * (W + 100) - 20, sp = (d ? 560 : 300) + rnd(i + 5) * 160, y = ((rnd(i + 9) * (H + 60) + t * sp) % (H + 60)) - 30;
+        s += `<line x1="${(x0 - y * .25).toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x0 - y * .25 - len * .3).toFixed(1)}" y2="${(y + len).toFixed(1)}" stroke="#dbeafe" stroke-width="${d ? 1.8 : 1.3}" opacity=".7"/>`;
+      }
+    } else if (k === 'petir' || k === 'kilat_layar') {
+      const P = k === 'petir' ? 2.6 : 2, ph = t % P, cyc = Math.floor(t / P) + seed;
+      if (k === 'petir' && (ph < .12 || (ph > .18 && ph < .3))) {
+        let x = 50 + rnd(cyc) * 300, y = 0, p = `${x},0`, br = '';
+        for (let i = 1; y < G; i++) { y += 26; x += (rnd(cyc * 7 + i) - .5) * 52; p += ` ${x.toFixed(0)},${y}`; if (i === 3) br = ` M${x.toFixed(0)},${y} l${(rnd(cyc) > .5 ? 30 : -30)},34 l${(rnd(cyc) > .5 ? -8 : 8)},28`; }
+        s += `<polyline points="${p}" fill="none" stroke="#fde047" stroke-width="13" opacity=".45" stroke-linejoin="round"/><polyline points="${p}" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="${br.trim()}" fill="none" stroke="#fff" stroke-width="3"/>`;
+      }
+      const op = k === 'petir' ? (ph < .35 ? Math.pow(1 - ph / .35, 2) * .6 : 0) : Math.max(0, .75 - ph * 3.2) + (ph > .3 && ph < .42 ? .35 : 0);
+      if (op > 0) s += `<rect width="${W}" height="${H}" fill="#fff" opacity="${op.toFixed(2)}"/>`;
+    } else if (k === 'genangan') {
+      for (let i = 0; i < 7; i++) { const a = (t * 1.1 + rnd(i + 3)) % 1, x = 20 + rnd(i) * 360, y = G + 24 + rnd(i + 20) * 40, r = 4 + a * 20;
+        s += `<ellipse cx="${x}" cy="${y}" rx="26" ry="5" fill="#93c5fd" opacity=".28"/><ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * .32}" fill="none" stroke="#e0f2fe" stroke-width="1.6" opacity="${(1 - a).toFixed(2)}"/>`; }
+    } else if (k === 'angin') {
+      for (let i = 0; i < 6; i++) { const r = rnd(i + 2), x = ((t * 190 * (.6 + r) + r * 500) % 520) - 60, y = 40 + r * 150;
+        s += `<path d="M${x} ${y} q20 -9 40 0 t40 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>`; }
+      for (let i = 0; i < 6; i++) { const r = rnd(i + 30), x = ((t * 150 * (.7 + r) + r * 500) % 480) - 40, y = 70 + r * 160 + Math.sin(t * 4 + i) * 14;
+        s += `<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="7" ry="3.5" transform="rotate(${(t * 200 + i * 40) % 360} ${x.toFixed(0)} ${y.toFixed(0)})" fill="${i % 2 ? '#84cc16' : '#b45309'}" ${st2} stroke-width="1.5"/>`; }
+    } else if (k === 'asap_knalpot') {
+      for (let i = 0; i < 6; i++) { const a = (t * 1.3 + i / 6) % 1; s += `<circle cx="${(tx - o.dir * a * 60).toFixed(1)}" cy="${(ty - a * 36).toFixed(1)}" r="${(4 + a * 13).toFixed(1)}" fill="#e2e8f0" opacity="${((1 - a) * .85).toFixed(2)}"/>`; }
+    } else if (k === 'garis_kecepatan') {
+      for (let i = 0; i < 14; i++) { const r = rnd(i + 11), l = 40 + r * 70, m = (t * 900 * (.5 + r) + r * 600) % 640, x = o.dir > 0 ? 440 - m : m - 60, y = 14 + rnd(i + 40) * 280;
+        s += `<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x + l).toFixed(0)}" y2="${y.toFixed(0)}" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".5"/>`; }
+    }
+    return s + efekCerita(k, t, o, seed);
+  }
+
+  function efekCerita(k, t, o, seed) {
+    let s = '';
+    const f = Math.floor(t * 12), PAL = ['#f472b6', '#fde047', '#38bdf8', '#4ade80', '#fb923c'];
+    const pop = (ph) => ph < .2 ? ph / .2 * 1.25 : ph < .32 ? 1.25 - (ph - .2) * 2 : 1;
+    if (k === 'garis_fokus') for (let i = 0; i < 36; i++) { const a = i / 36 * 6.283 + rnd(i + f) * .06, r1 = 70 + rnd(i + f * 3) * 40;
+      s += `<line x1="${(200 + Math.cos(a) * r1).toFixed(0)}" y1="${(140 + Math.sin(a) * r1).toFixed(0)}" x2="${(200 + Math.cos(a) * 280).toFixed(0)}" y2="${(140 + Math.sin(a) * 280).toFixed(0)}" stroke="#fff" stroke-width="${(1 + rnd(i) * 3).toFixed(1)}" opacity=".75"/>`; }
+    else if (k === 'ledakan') { const a = (t % 2.2) / 1.1;
+      if (a < 1) { const r = 24 + a * 110; let p = '';
+        for (let i = 0; i < 16; i++) { const g = i / 16 * 6.283, rr = i % 2 ? r * .6 : r * (1 + rnd(i + seed) * .25); p += `${(200 + Math.cos(g) * rr).toFixed(0)},${(180 + Math.sin(g) * rr).toFixed(0)} `; }
+        s += `<polygon points="${p}" fill="#f97316" ${st} opacity="${(1 - a * .6).toFixed(2)}"/><circle cx="200" cy="180" r="${(r * .5).toFixed(0)}" fill="#fde047" opacity="${(1 - a).toFixed(2)}"/>`;
+        if (a < .12) s += `<rect width="400" height="300" fill="#fff" opacity=".7"/>`; } }
+    else if (k === 'bintang_pusing') for (let i = 0; i < 5; i++) { const g = t * 4 + i * 1.2566;
+      s += `<text x="${(200 + Math.cos(g) * 55).toFixed(0)}" y="${(95 + Math.sin(g) * 12).toFixed(0)}" font-size="22" text-anchor="middle" fill="#fde047" stroke="${O}" stroke-width="1.5">★</text>`; }
+    else if (k === 'hati') for (let i = 0; i < 8; i++) { const a = (t * .5 + i / 8) % 1;
+      s += `<text x="${(50 + rnd(i) * 300 + Math.sin(a * 8 + i) * 14).toFixed(0)}" y="${(270 - a * 240).toFixed(0)}" font-size="${(16 + rnd(i + 4) * 16).toFixed(0)}" fill="#f472b6" stroke="${O}" stroke-width="1.2" opacity="${(1 - a * .8).toFixed(2)}">♥</text>`; }
+    else if (k === 'tanda_seru') { const ph = t % 1.8;
+      if (ph < 1.3) s += `<g transform="translate(200,80) scale(${pop(ph).toFixed(2)})"><rect x="-11" y="-46" width="22" height="56" rx="9" fill="#ef4444" ${st}/><circle cy="28" r="11" fill="#ef4444" ${st}/></g>`; }
+    else if (k === 'tanda_tanya') s += `<text x="200" y="100" font-size="96" font-weight="900" text-anchor="middle" fill="#38bdf8" stroke="${O}" stroke-width="4" transform="rotate(${(Math.sin(t * 5) * 10).toFixed(1)} 200 70)">?</text>`;
+    else if (k === 'lampu_ide') { const ph = t % 2.4;
+      if (ph < 1.7) s += `<g transform="translate(200,70) scale(${pop(ph).toFixed(2)})"><circle r="44" fill="#fde047" opacity=".3"/>${[0, 1, 2, 3, 4, 5].map((i) => `<line x1="0" y1="-34" x2="0" y2="-48" transform="rotate(${i * 60 - 150})" ${st}/>`).join('')}<circle r="22" fill="#fde047" ${st}/><rect x="-10" y="20" width="20" height="12" rx="3" fill="#94a3b8" ${st2}/></g>`; }
+    else if (k === 'detak_jantung') for (let i = 0; i < 3; i++) { const a = (t * .9 + i / 3) % 1;
+      s += `<circle cx="200" cy="150" r="${(10 + a * 190).toFixed(0)}" fill="none" stroke="#f43f5e" stroke-width="${(5 * (1 - a)).toFixed(1)}" opacity="${(1 - a).toFixed(2)}"/>`; }
+    else if (k === 'vignette') { const u = ++uid;
+      s += `<defs><radialGradient id="vg${u}"><stop offset=".4" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="${(.8 + .15 * Math.sin(t * 3)).toFixed(2)}"/></radialGradient></defs><rect width="400" height="300" fill="url(#vg${u})"/>`; }
+    else if (k === 'alarm_merah') s += `<rect width="400" height="300" fill="#ef4444" opacity="${(.12 + .3 * Math.max(0, Math.sin(t * 6))).toFixed(2)}"/><rect x="3" y="3" width="394" height="294" fill="none" stroke="#ef4444" stroke-width="6" opacity="${(.4 + .6 * Math.max(0, Math.sin(t * 6))).toFixed(2)}"/>`;
+    else if (k === 'glitch') for (let i = 0; i < 7; i++) { if (rnd(i + f * 5) > .45) { const y = rnd(i + f) * 280, h = 5 + rnd(i + 2) * 14, dx = (rnd(i + f * 2) - .5) * 50;
+      s += `<rect x="${dx.toFixed(0)}" y="${y.toFixed(0)}" width="400" height="${h.toFixed(0)}" fill="#22d3ee" opacity=".4"/><rect x="${(-dx).toFixed(0)}" y="${(y + 3).toFixed(0)}" width="400" height="${(h * .6).toFixed(0)}" fill="#f0abfc" opacity=".4"/>`; } }
+    else if (k === 'film_lama') { s += `<rect width="400" height="300" fill="#a16207" opacity=".3" style="mix-blend-mode:multiply"/><rect width="400" height="300" fill="#fff" opacity="${(rnd(f) * .08).toFixed(2)}"/>`;
+      for (let i = 0; i < 40; i++) s += `<circle cx="${(rnd(i + f * 7) * 400).toFixed(0)}" cy="${(rnd(i + f * 3 + 99) * 300).toFixed(0)}" r=".9" fill="${i % 2 ? '#fff' : '#000'}" opacity=".5"/>`;
+      if (rnd(f + 3) > .5) s += `<line x1="${(rnd(f) * 400).toFixed(0)}" y1="0" x2="${(rnd(f) * 400 + 3).toFixed(0)}" y2="300" stroke="#fff" opacity=".35"/>`; }
+    else if (k === 'bar_sinema') s += `<rect width="400" height="34" fill="#000"/><rect y="266" width="400" height="34" fill="#000"/>`;
+    else if (k === 'sorot_lampu') { const x = Math.sin(t) * 40; s += `<polygon points="200,-6 ${(140 + x).toFixed(0)},250 ${(260 + x).toFixed(0)},250" fill="#fff" opacity=".22"/><ellipse cx="${(200 + x).toFixed(0)}" cy="252" rx="62" ry="11" fill="#fff" opacity=".3"/>`; }
+    else if (k === 'konfeti') for (let i = 0; i < 50; i++) { const x = rnd(i) * 400 + Math.sin(t * 3 + i) * 12, y = ((rnd(i + 3) * 340 + t * (90 + rnd(i + 8) * 80)) % 340) - 20;
+      s += `<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="7" height="3.5" transform="rotate(${((t * 300 + i * 40) % 360).toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})" fill="${PAL[i % 5]}"/>`; }
+    else if (k === 'salju') for (let i = 0; i < 60; i++) s += `<circle cx="${(rnd(i) * 440 - 20 + Math.sin(t + i) * 14).toFixed(0)}" cy="${(((rnd(i + 9) * 340 + t * (30 + rnd(i + 5) * 40)) % 320) - 10).toFixed(0)}" r="${(1.5 + rnd(i + 2) * 2.5).toFixed(1)}" fill="#fff" opacity=".9"/>`;
+    else if (k === 'kunang') for (let i = 0; i < 14; i++) { const x = rnd(i) * 400 + Math.sin(t * .8 + i) * 30, y = 60 + rnd(i + 5) * 190 + Math.cos(t * .6 + i) * 20, b = .5 + .5 * Math.sin(t * 3 + i);
+      s += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="8" fill="#fde047" opacity="${(b * .35).toFixed(2)}"/><circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="2.2" fill="#fef9c3" opacity="${(.4 + b * .6).toFixed(2)}"/>`; }
+    return s + efekAsap(k, t);
+  }
+
+  function efekAsap(k, t) {
+    let s = '';
+    if (k === 'asap_tebal') for (let i = 0; i < 10; i++) { const a = (t * .4 + i / 10) % 1, g = Math.round(40 + a * 100);
+      s += `<circle cx='${(200 + Math.sin(a * 6 + i) * 16 + a * 40).toFixed(0)}' cy='${(250 - a * 230).toFixed(0)}' r='${(14 + a * 38).toFixed(0)}' fill='rgb(${g},${g},${g + 8})' opacity='${((1 - a) * .9).toFixed(2)}'/>`; }
+    else if (k === 'uap') for (let i = 0; i < 5; i++) { let p = ''; for (let y = 250; y >= 120; y -= 10) p += `${(100 + i * 50 + Math.sin(t * 2 + y * .05 + i) * 9).toFixed(0)},${y} `;
+      s += `<polyline points='${p}' fill='none' stroke='#fff' stroke-width='5' stroke-linecap='round' opacity='${(.35 + .2 * Math.sin(t * 2 + i)).toFixed(2)}'/>`; }
+    else if (k === 'debu_jalan') for (let i = 0; i < 7; i++) { const a = (t * 1.1 + i / 7) % 1;
+      s += `<circle cx='${(200 + (rnd(i) - .5) * 180).toFixed(0)}' cy='${(G + 40 - a * 22).toFixed(0)}' r='${(8 + a * 22).toFixed(0)}' fill='#d6c7a1' opacity='${((1 - a) * .7).toFixed(2)}'/>`; }
+    else if (k === 'api') for (let i = 0; i < 5; i++) { const x = 140 + i * 30, h = 52 + Math.sin(t * 10 + i * 2) * 14 + rnd(i) * 14, y = G + 8;
+      s += `<path d='M${x - 15} ${y} Q${x - 15} ${y - h * .6} ${x} ${y - h} Q${x + 15} ${y - h * .6} ${x + 15} ${y}Z' fill='#f97316' ${st}/><path d='M${x - 8} ${y} Q${x - 8} ${y - h * .4} ${x} ${y - h * .65} Q${x + 8} ${y - h * .4} ${x + 8} ${y}Z' fill='#fde047'/>`; }
+    else if (k === 'bara') for (let i = 0; i < 32; i++) { const y = 300 - ((t * (40 + rnd(i + 4) * 60) + rnd(i) * 300) % 300);
+      s += `<circle cx='${(rnd(i + 9) * 400 + Math.sin(t * 3 + i) * 10).toFixed(0)}' cy='${y.toFixed(0)}' r='${(1.4 + rnd(i + 2) * 1.8).toFixed(1)}' fill='${i % 3 ? '#fb923c' : '#fde047'}' opacity='${(y / 300).toFixed(2)}'/>`; }
+    return s;
+  }
+
+  function render(o) {
+    o = Object.assign({ latar: 'siang', objek: 'mobil', belakang: '', efek: [], gerak: 'jalan', dir: 1, warna: 'merah', time: 0.5, seedEfek: 1 }, o);
+    const u = ++uid, t = o.time, L = LATAR[o.latar] || LATAR.siang, m = o.latar === 'malam', c = WARNA[o.warna] || WARNA.merah;
+    const sp = { diam: 0, jalan: .9, ngebut: 2.4 }[o.gerak] ?? .9, D = OBJEK[o.objek];
+    let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}"><defs><linearGradient id="sk${u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${L.top}"/><stop offset="1" stop-color="${L.bot}"/></linearGradient></defs><rect width="${W}" height="${G}" fill="url(#sk${u})"/>`;
+    if (m) for (let i = 0; i < 30; i++) s += `<circle cx="${rnd(i) * W}" cy="${rnd(i + 50) * 150}" r="${(1 + rnd(i + 9) * 1.5).toFixed(1)}" fill="#fff" opacity="${(.5 + .5 * Math.sin(t * 3 + i)).toFixed(2)}"/>`;
+    const B = OBJEK[o.belakang];
+    if (B) [70, 200, 330].forEach((x, i) => { s += `<g transform="translate(${x},${G - 14}) scale(${(B.sc || 1) * .5})">${B.draw(c, t + i, 0, m, o.latar)}</g>`; });
+    s += `<rect y="${G - 18}" width="${W}" height="18" fill="#94a3b8" stroke="${O}" stroke-width="3"/><rect y="${G}" width="${W}" height="${H - G}" fill="#334155"/>`;
+    const off = (t * sp * 90) % 60;
+    for (let x = -60; x < W + 60; x += 60) s += `<rect x="${(x - off * -o.dir * -1).toFixed(1)}" y="284" width="32" height="5" rx="2" fill="#fde68a" opacity=".85"/>`;
+    s += '<g>';
+    const efekDi = (list) => list.filter((k) => o.efek.includes(k)).map((k) => efekSVG(k, t, o, o.seedEfek, 0, 0)).join('');
+    s += efekDi(['awan_mendung', 'kabut']);
+    let tailX = 200, tailY = 262;
+    if (D) {
+      const bob = D.veh && sp ? Math.sin(t * 18 * sp) * 1.2 * D.sc : 0, by = D.veh ? 268 : D.base ? G - 4 : 0;
+      tailX = 200 - o.dir * D.tail * D.sc; tailY = by - 16 * D.sc;
+      s += `<g transform="translate(200,${(by + bob).toFixed(2)}) scale(${o.dir * D.sc},${D.sc})">${D.draw(c, t, sp, m, o.latar)}</g>`;
+    }
+    s += o.efek.includes('asap_knalpot') ? efekSVG('asap_knalpot', t, o, 0, tailX, tailY) : '';
+    s += efekDi(['genangan', 'api', 'asap_tebal', 'uap', 'debu_jalan', 'bara', 'salju', 'kunang', 'angin', 'konfeti', 'hujan_ringan', 'hujan_deras', 'petir', 'garis_kecepatan', 'sorot_lampu', 'ledakan', 'garis_fokus', 'hati', 'bintang_pusing', 'tanda_seru', 'tanda_tanya', 'lampu_ide', 'kilat_layar', 'detak_jantung', 'film_lama', 'vignette', 'alarm_merah', 'glitch', 'bar_sinema']);
+    return s + '</g></svg>';
+  }
+  return { OBJEK, EFEK, LATAR, WARNA, render };
+})();
+
+const V = EjooverseVisual, $ = (id) => document.getElementById(id);
+const state = { objek: 'mobil', belakang: 'rumah', latar: 'malam', efek: ['hujan_deras', 'petir'], gerak: 'jalan', dir: 1, warna: 'merah' };
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const opt = (el, v, l) => { const o = document.createElement('option'); o.value = v; o.textContent = l; el.appendChild(o); };
+Object.entries(V.OBJEK).forEach(([k, d]) => { opt($('sel-objek'), k, d.label); });
+opt($('sel-belakang'), '', '— kosong —');
+Object.entries(V.OBJEK).filter(([, d]) => ['bangunan', 'alam', 'keramaian'].includes(d.kat)).forEach(([k, d]) => opt($('sel-belakang'), k, d.label));
+Object.entries(V.LATAR).forEach(([k, d]) => opt($('sel-latar'), k, d.label));
+Object.keys(V.WARNA).forEach((k) => opt($('sel-warna'), k, k));
+Object.entries(V.EFEK).forEach(([k, d]) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.dataset.k = k; b.textContent = d.label; b.onclick = () => toggleEfek(k); $('chips').appendChild(b); });
+const toggleEfek = (k) => { const i = state.efek.indexOf(k); i < 0 ? state.efek.push(k) : state.efek.splice(i, 1); sync(); };
+[['sel-objek', 'objek'], ['sel-belakang', 'belakang'], ['sel-latar', 'latar'], ['sel-gerak', 'gerak'], ['sel-warna', 'warna']].forEach(([id, k]) => $(id).addEventListener('change', (e) => { state[k] = e.target.value; sync(); }));
+$('sel-dir').addEventListener('change', (e) => { state.dir = Number(e.target.value); sync(); });
+
+function sync() {
+  $('sel-objek').value = state.objek; $('sel-belakang').value = state.belakang; $('sel-latar').value = state.latar;
+  $('sel-gerak').value = state.gerak; $('sel-dir').value = String(state.dir); $('sel-warna').value = state.warna;
+  document.querySelectorAll('.chip').forEach((b) => b.classList.toggle('on', state.efek.includes(b.dataset.k)));
+  document.querySelectorAll('.item-card[data-k]').forEach((c) => c.classList.toggle('active', state.efek.includes(c.dataset.k)));
+  $('code').textContent = `EjooverseVisual.render({ latar: '${state.latar}', objek: '${state.objek}', belakang: '${state.belakang}', efek: [${state.efek.map((e) => `'${e}'`).join(', ')}], gerak: '${state.gerak}', dir: ${state.dir}, warna: '${state.warna}', time: t })`;
+}
+
+function kartu(grid, judul, ket, svg, onclick, key) {
+  const c = document.createElement('div'); c.className = 'item-card'; c.tabIndex = 0; c.setAttribute('role', 'button'); if (key) c.dataset.k = key;
+  c.innerHTML = `<div class="item-preview">${svg}</div><h4>${judul}</h4><p>${ket}</p>`;
+  c.onclick = onclick; c.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onclick(); } };
+  $(grid).appendChild(c);
+}
+const ADEGAN = [
+  ['Hujan petir malam', 'Mobil + rumah + petir', { latar: 'malam', objek: 'mobil', belakang: 'rumah', efek: ['awan_mendung', 'hujan_deras', 'petir', 'genangan'], gerak: 'jalan', time: 2.68 }],
+  ['Motor ngebut digerimisi', 'Gedung + asap + garis kecepatan', { latar: 'mendung', objek: 'motor', belakang: 'gedung', efek: ['hujan_ringan', 'asap_knalpot', 'garis_kecepatan'], gerak: 'ngebut', warna: 'biru' }],
+  ['Sepeda sore berangin', 'Pohon + daun terbang', { latar: 'sore', objek: 'sepeda', belakang: 'pohon', efek: ['angin'], gerak: 'jalan', warna: 'hijau' }],
+  ['Rumah malam berkabut', 'Jendela menyala', { latar: 'malam', objek: 'rumah', belakang: 'pohon', efek: ['kabut'], gerak: 'diam', warna: 'kuning' }],
+  ['Kilat di langit mendung', 'Lampu jalan + hujan deras', { latar: 'mendung', objek: 'lampu_jalan', belakang: 'rumah', efek: ['awan_mendung', 'kilat_layar', 'hujan_deras'], gerak: 'diam', time: 2.05 }],
+  ['Mobil melaju siang', 'Gedung + garis kecepatan', { latar: 'siang', objek: 'mobil', belakang: 'gedung', efek: ['garis_kecepatan', 'asap_knalpot'], gerak: 'ngebut', warna: 'kuning' }],
+  ['Kejutan di jalan', 'Garis fokus + tanda seru', { latar: 'siang', objek: 'mobil', belakang: 'gedung', efek: ['garis_fokus', 'tanda_seru'], gerak: 'diam' }],
+  ['Dapat ide tengah malam', 'Lampu ide + kunang-kunang', { latar: 'malam', objek: 'rumah', belakang: 'pohon', efek: ['lampu_ide', 'kunang'], gerak: 'diam', warna: 'kuning' }],
+  ['Bingung di perempatan', 'Tanda tanya + lampu jalan', { latar: 'siang', objek: 'lampu_jalan', belakang: 'gedung', efek: ['tanda_tanya'], gerak: 'diam' }],
+  ['Jatuh cinta di sore hari', 'Hati melayang + pohon', { latar: 'sore', objek: 'pohon', belakang: 'rumah', efek: ['hati', 'kunang'], gerak: 'diam', warna: 'pink' }],
+  ['Ledakan di jalan', 'Ledakan + kilat + guncangan fokus', { latar: 'sore', objek: 'mobil', belakang: 'gedung', efek: ['ledakan', 'garis_fokus', 'kilat_layar'], gerak: 'diam', time: 0.3 }],
+  ['Kilas balik masa kecil', 'Film lama + vignette + bar sinema', { latar: 'siang', objek: 'rumah', belakang: 'pohon', efek: ['film_lama', 'vignette', 'bar_sinema'], gerak: 'diam', warna: 'kuning' }],
+  ['Dikejar tengah malam', 'Motor + alarm + detak jantung', { latar: 'malam', objek: 'motor', belakang: 'gedung', efek: ['alarm_merah', 'detak_jantung', 'garis_kecepatan', 'hujan_deras'], gerak: 'ngebut', warna: 'hitam', time: 0.26 }],
+  ['Ruang interogasi', 'Sorot lampu + vignette', { latar: 'malam', objek: 'lampu_jalan', belakang: '', efek: ['sorot_lampu', 'vignette', 'bar_sinema'], gerak: 'diam' }],
+  ['Rumah kosong mencekam', 'Kabut + vignette + awan gelap', { latar: 'malam', objek: 'rumah', belakang: 'pohon', efek: ['awan_mendung', 'kabut', 'vignette'], gerak: 'diam', warna: 'hitam' }],
+  ['Salju yang sepi', 'Salju + kabut', { latar: 'mendung', objek: 'rumah', belakang: 'pohon', efek: ['salju', 'kabut'], gerak: 'diam', warna: 'biru', time: 1 }],
+  ['Perayaan berhasil', 'Konfeti + mobil melaju', { latar: 'siang', objek: 'mobil', belakang: 'gedung', efek: ['konfeti'], gerak: 'jalan', warna: 'kuning', time: 0.8 }],
+  ['Ingatan kacau', 'Glitch + detak jantung', { latar: 'malam', objek: 'gedung', belakang: '', efek: ['glitch', 'vignette', 'detak_jantung'], gerak: 'diam', time: 0.3 }],
+  ['Kena pukul, pusing', 'Bintang pusing + tanda tanya', { latar: 'siang', objek: 'sepeda', belakang: 'pohon', efek: ['bintang_pusing', 'tanda_tanya'], gerak: 'diam' }],
+  ['Badai besar', 'Awan + hujan deras + angin + petir', { latar: 'mendung', objek: 'pohon', belakang: 'rumah', efek: ['awan_mendung', 'hujan_deras', 'angin', 'petir'], gerak: 'diam', time: 2.68 }],
+  ['Kilat tengah malam', 'Kilat layar + gerimis + kabut', { latar: 'malam', objek: 'rumah', belakang: 'pohon', efek: ['kilat_layar', 'hujan_ringan', 'kabut'], gerak: 'diam', warna: 'hitam', time: 0.1 }],
+  ['Pagi yang cerah', 'Matahari + angin sepoi', { latar: 'siang', objek: 'matahari', belakang: 'rumah', efek: ['angin'], gerak: 'diam', warna: 'hijau', time: 1.2 }],
+  ['Malam bulan sabit', 'Bulan + kunang-kunang', { latar: 'malam', objek: 'bulan', belakang: 'rumah', efek: ['kunang'], gerak: 'diam', time: 1 }],
+  ['Sore romantis berhujan', 'Sepeda + gerimis + hati', { latar: 'sore', objek: 'sepeda', belakang: 'pohon', efek: ['hujan_ringan', 'hati', 'genangan'], gerak: 'jalan', warna: 'pink', time: 0.6 }],
+  ['Balapan nekat', 'Motor + asap + garis fokus', { latar: 'sore', objek: 'motor', belakang: '', efek: ['garis_kecepatan', 'asap_knalpot', 'garis_fokus'], gerak: 'ngebut' }],
+  ['Mobil rusak, bahaya', 'Alarm + glitch + hujan', { latar: 'malam', objek: 'mobil', belakang: 'gedung', efek: ['alarm_merah', 'glitch', 'hujan_deras'], gerak: 'jalan', time: 0.26 }],
+  ['Plot twist', 'Garis fokus + tanda seru + bar sinema', { latar: 'siang', objek: 'gedung', belakang: 'rumah', efek: ['garis_fokus', 'tanda_seru', 'kilat_layar', 'bar_sinema'], gerak: 'diam' }],
+  ['Tegang sebelum meledak', 'Detak + vignette + sorot', { latar: 'malam', objek: 'mobil', belakang: 'gedung', efek: ['detak_jantung', 'vignette', 'sorot_lampu'], gerak: 'diam' }],
+  ['Mimpi indah', 'Awan + hati + kunang-kunang', { latar: 'malam', objek: 'awan', belakang: 'rumah', efek: ['hati', 'kunang'], gerak: 'diam', time: 0.6 }],
+  ['Perjalanan sore', 'Mobil + angin + garis kecepatan', { latar: 'sore', objek: 'mobil', belakang: 'pohon', efek: ['angin', 'garis_kecepatan'], gerak: 'ngebut', warna: 'biru', time: 1.2 }],
+  ['Pemandangan desa', 'Gunung + bukit + rumah + pohon', { latar: 'cerah', objek: 'pemandangan', belakang: '', efek: ['angin'], gerak: 'diam', time: 1 }],
+  ['Langit cerah', 'Awan putih melayang', { latar: 'cerah', objek: 'awan_cerah', belakang: 'bukit', efek: [], gerak: 'diam' }],
+  ['Langit mendung hujan', 'Awan hujan + genangan + kabut', { latar: 'badai', objek: 'awan_hujan', belakang: 'rumah', efek: ['genangan', 'kabut'], gerak: 'diam' }],
+  ['Taman bunga', 'Bunga + pohon + angin', { latar: 'cerah', objek: 'bunga', belakang: 'pohon', efek: ['angin'], gerak: 'diam', time: 1.2 }],
+  ['Hutan berkabut', 'Hutan + kabut + uap', { latar: 'pagi', objek: 'hutan', belakang: 'hutan', efek: ['kabut', 'uap'], gerak: 'diam' }],
+  ['Hutan saat badai', 'Pohon goyang + hujan + petir', { latar: 'badai', objek: 'hutan', belakang: 'bukit', efek: ['awan_mendung', 'hujan_deras', 'angin', 'petir'], gerak: 'diam', time: 2.68 }],
+  ['Pagi di kaki gunung', 'Gunung + rumput + uap', { latar: 'pagi', objek: 'gunung', belakang: 'rumput', efek: ['uap', 'kabut'], gerak: 'diam' }],
+  ['Demo di kota', 'Kerumunan + gedung', { latar: 'siang', objek: 'kerumunan', belakang: 'gedung', efek: [], gerak: 'diam' }],
+  ['Penonton bersorak', 'Sorak + konfeti', { latar: 'sore', objek: 'penonton_sorak', belakang: 'gedung', efek: ['konfeti', 'garis_fokus'], gerak: 'diam', time: 0.8 }],
+  ['Rumah terbakar', 'Api + asap tebal + bara', { latar: 'malam', objek: 'rumah', belakang: 'pohon', efek: ['api', 'asap_tebal', 'bara', 'alarm_merah'], gerak: 'diam', warna: 'hitam', time: 0.26 }],
+  ['Rem mendadak', 'Debu + tanda seru', { latar: 'siang', objek: 'mobil', belakang: 'gedung', efek: ['debu_jalan', 'garis_fokus', 'tanda_seru'], gerak: 'diam' }]
+];
+ADEGAN.forEach(([j, k, o]) => kartu('grid-adegan', j, k, V.render(Object.assign({ time: .5 }, o)), () => { Object.assign(state, { warna: 'merah', dir: 1 }, o, { efek: [...o.efek] }); sync(); }));
+Object.entries(V.OBJEK).forEach(([k, d]) => kartu({ kendaraan: 'grid-kendaraan', bangunan: 'grid-bangunan', langit: 'grid-langit', alam: 'grid-alam', keramaian: 'grid-keramaian' }[d.kat], d.label, d.desc,
+  V.render({ objek: k, latar: k === 'bulan' ? 'malam' : 'siang', gerak: 'diam', time: .4 }), () => { state.objek = k; sync(); }));
+const LT = { petir: ['malam', .08], kilat_layar: ['malam', .1], asap_knalpot: ['sore', .6], angin: ['siang', 1.2], garis_kecepatan: ['siang', .5], garis_fokus: ['siang', .5], ledakan: ['siang', .3], bintang_pusing: ['siang', .4], hati: ['sore', .6], tanda_seru: ['siang', .35], tanda_tanya: ['siang', .5], lampu_ide: ['malam', .4], detak_jantung: ['malam', .5], vignette: ['siang', .5], alarm_merah: ['siang', .26], glitch: ['malam', .3], film_lama: ['siang', .5], bar_sinema: ['siang', .5], sorot_lampu: ['malam', .5], konfeti: ['siang', .8], salju: ['mendung', 1], kunang: ['malam', 1], asap_tebal: ['siang', .8], uap: ['mendung', .5], debu_jalan: ['siang', .7], api: ['malam', .5], bara: ['malam', .8] };
+Object.entries(V.EFEK).forEach(([k, d]) => { const [l, t] = LT[k] || ['mendung', .6];
+  kartu({ cerita: 'grid-cerita', asap: 'grid-asap' }[d.kat] || 'grid-efek', d.label, d.desc, V.render({ objek: k === 'asap_knalpot' ? 'motor' : 'mobil', latar: l, efek: [k], gerak: 'diam', time: t }), () => toggleEfek(k), k); });
+Object.entries(V.LATAR).forEach(([k, d]) => kartu('grid-latar', d.label, d.desc, V.render({ objek: 'pohon', latar: k, gerak: 'diam', time: .5 }), () => { state.latar = k; sync(); }));
+
+sync();
+const t0 = performance.now();
+(function tick(now) {
+  $('stage').innerHTML = V.render(Object.assign({}, state, { time: reduce ? .6 : (now - t0) / 1000 }));
+  requestAnimationFrame(tick);
+})(t0);
+</script>
+</body>
+</html>

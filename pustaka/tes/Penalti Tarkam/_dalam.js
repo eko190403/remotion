@@ -1,0 +1,8 @@
+// node _dalam.js t tokoh x0 y0 z0 x1 y1 z1 -> verteks tubuh di dalam kotak: jumlah, rentang, bagian
+const { chromium } = require("playwright"), path = require("path"), [t, nm, ...B] = process.argv.slice(2);
+(async () => { const br = await chromium.launch({ headless: false, args: ["--use-gl=angle", "--use-angle=d3d11"] }), pg = await br.newPage({ viewport: { width: 90, height: 160 } });
+  await pg.goto("file://" + path.join(__dirname, "Penalti_Tarkam.html"), { waitUntil: "domcontentloaded", timeout: 120000 }); await pg.waitForFunction(() => window.PenaltiTarkam, null, { timeout: 120000 });
+  console.log(await pg.evaluate(({ t, nm, B }) => { const A = window.PenaltiTarkam; A.update(+t); const k = A.N[nm]; k.root.updateMatrixWorld(true); const v = new THREE.Vector3(), lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9], bag = {}; let n = 0;
+    k.root.traverse((m) => { if (!m.isMesh || /garis/.test(m.name || "")) return; const g = m.geometry.attributes.position; for (let i = 0; i < g.count; i++) { v.fromBufferAttribute(g, i).applyMatrix4(m.matrixWorld); if (v.x > B[0] && v.y > B[1] && v.z > B[2] && v.x < B[3] && v.y < B[4] && v.z < B[5]) { n++; [v.x, v.y, v.z].forEach((a, j) => { lo[j] = Math.min(lo[j], a); hi[j] = Math.max(hi[j], a); }); const b = (m.name || "?") + "<" + (m.parent && m.parent.name); bag[b] = (bag[b] || 0) + 1; } } });
+    return nm + " " + n + " verteks di dalam; rentang " + lo.map((a) => a.toFixed(3)) + " .. " + hi.map((a) => a.toFixed(3)) + " | " + JSON.stringify(bag) + " | pinggul " + JSON.stringify(k.posisi("pinggul")); }, { t, nm, B: B.map(Number) }));
+  await br.close(); })();

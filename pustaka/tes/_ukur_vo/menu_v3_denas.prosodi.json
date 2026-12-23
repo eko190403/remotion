@@ -1,0 +1,369 @@
+{
+ "ringkas": {
+  "nama": "menu_v3_denas",
+  "durasi": 97.7,
+  "kata": 215,
+  "kps": 2.2,
+  "nada_sd_semiton": 3.66,
+  "nada_rentang_p5_p95": 11.6,
+  "rentang_kalimat_rata": 8.4,
+  "tempo_kalimat_sd": 0.45,
+  "tempo_kalimat_min_max": [
+   1.5,
+   3.4
+  ],
+  "keras_kalimat_sd_dB": 3.63,
+  "jeda_n": 64,
+  "jeda_median": 0.25,
+  "jeda_p90": 0.4,
+  "jeda_gt_0_5": 4,
+  "akhir_turun_pct": 51.0,
+  "akhir_naik_pct": 26.0,
+  "kata_ditekan_pct": 12.1,
+  "contoh_tekan": [
+   "Di",
+   "gerobak",
+   "Gerobak",
+   "itu",
+   "Malamnya,",
+   "Bang",
+   "penjual",
+   "Ras,",
+   "jualan",
+   "apa",
+   "museum?",
+   "jumbo.",
+   "Barisnya",
+   "Bedanya,",
+   "gerobak",
+   "Jadi",
+   "Begitu",
+   "ada",
+   "jawabannya",
+   "Umpan",
+   "Akhir",
+   "Sorenya,",
+   "ajarin",
+   "abang",
+   "Boleh"
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Di gerobak Laras, ada satu menu yang gak pernah dibeli siapapun.",
+   "dur": 4.26,
+   "kps": 2.58,
+   "rentang": 8.3,
+   "nada": 0.9,
+   "turunNaik": -4.5,
+   "dB": 60.7
+  },
+  {
+   "t": "Tapi tiap dihapus, gerobaknya sepi.",
+   "dur": 2.64,
+   "kps": 1.89,
+   "rentang": 8.5,
+   "nada": -0.9,
+   "turunNaik": 0.9,
+   "dB": 54.1
+  },
+  {
+   "t": "Gerobak itu peninggalan almarhumah ibu.",
+   "dur": 2.5,
+   "kps": 2.0,
+   "rentang": 6.7,
+   "nada": -1.4,
+   "turunNaik": -2.3,
+   "dB": 63.0
+  },
+  {
+   "t": "Kata bapak, kalau akhir bulan masih sepi, gerobaknya dijual.",
+   "dur": 3.6,
+   "kps": 2.5,
+   "rentang": 6.1,
+   "nada": -1.8,
+   "turunNaik": 3.3,
+   "dB": 61.1
+  },
+  {
+   "t": "Malamnya, Laras nambah satu baris di papan.",
+   "dur": 2.62,
+   "kps": 2.67,
+   "rentang": 9.7,
+   "nada": -1.4,
+   "turunNaik": -11.8,
+   "dB": 61.1
+  },
+  {
+   "t": "Glasnya cuma satu. Dipajang, gak pernah diisi.",
+   "dur": 3.36,
+   "kps": 2.08,
+   "rentang": 9.9,
+   "nada": -0.9,
+   "turunNaik": -2.2,
+   "dB": 57.9
+  },
+  {
+   "t": "Bang Ucok, penjual seberang, ngakak.",
+   "dur": 2.24,
+   "kps": 2.23,
+   "rentang": 7.0,
+   "nada": -1.8,
+   "turunNaik": -5.1,
+   "dB": 58.8
+  },
+  {
+   "t": "Ras, ini jualan apa museum?",
+   "dur": 2.08,
+   "kps": 2.4,
+   "rentang": 11.4,
+   "nada": 3.8,
+   "turunNaik": 5.3,
+   "dB": 67.4
+  },
+  {
+   "t": "Besoknya, ada anak yang nunjuk glas itu.",
+   "dur": 2.42,
+   "kps": 2.89,
+   "rentang": 8.7,
+   "nada": 0.0,
+   "turunNaik": -2.1,
+   "dB": 60.6
+  },
+  {
+   "t": "Kata Ras, habis.",
+   "dur": 2.06,
+   "kps": 1.46,
+   "rentang": 11.0,
+   "nada": 1.2,
+   "turunNaik": 8.6,
+   "dB": 51.0
+  },
+  {
+   "t": "Habis kok dipajang, Ras?",
+   "dur": 1.34,
+   "kps": 2.99,
+   "rentang": 13.3,
+   "nada": 0.9,
+   "turunNaik": 10.3,
+   "dB": 65.8
+  },
+  {
+   "t": "Tapi anehnya, yang laris malah jumbo. Yang paling mahal.",
+   "dur": 3.8,
+   "kps": 2.37,
+   "rentang": 10.2,
+   "nada": 2.3,
+   "turunNaik": -5.3,
+   "dB": 61.3
+  },
+  {
+   "t": "Bapak gak percaya. Barisnya diahapus.",
+   "dur": 2.54,
+   "kps": 1.97,
+   "rentang": 7.8,
+   "nada": -1.8,
+   "turunNaik": 1.5,
+   "dB": 58.7
+  },
+  {
+   "t": "Besoknya, semua balik-beli kecil. Ditulis lagi, jumbo laris lagi.",
+   "dur": 4.6,
+   "kps": 1.96,
+   "rentang": 11.8,
+   "nada": 2.0,
+   "turunNaik": -0.7,
+   "dB": 60.4
+  },
+  {
+   "t": "Bang Ucok penasaran.",
+   "dur": 1.3,
+   "kps": 2.31,
+   "rentang": 4.7,
+   "nada": -2.1,
+   "turunNaik": -2.2,
+   "dB": 57.9
+  },
+  {
+   "t": "Malam-malam, baris itu dia salin ke gerobaknya.",
+   "dur": 2.6,
+   "kps": 2.69,
+   "rentang": 8.9,
+   "nada": -1.4,
+   "turunNaik": -3.7,
+   "dB": 64.2
+  },
+  {
+   "t": "Bedanya, glasnya diisi semua. Harganya dimurahin.",
+   "dur": 3.3,
+   "kps": 1.82,
+   "rentang": 9.2,
+   "nada": 0.5,
+   "turunNaik": 4.3,
+   "dB": 63.3
+  },
+  {
+   "t": "Besoknya, gerobak ucok diserbu satu sekolah.",
+   "dur": 2.74,
+   "kps": 2.19,
+   "rentang": 9.0,
+   "nada": 0.6,
+   "turunNaik": -2.4,
+   "dB": 59.9
+  },
+  {
+   "t": "Semua beli menu baru. Jumbo-nya gak ada yang nyentuh.",
+   "dur": 2.94,
+   "kps": 3.06,
+   "rentang": 10.8,
+   "nada": -1.8,
+   "turunNaik": -2.7,
+   "dB": 65.2
+  },
+  {
+   "t": "Sorenya, kalengnya malah makin ringan.",
+   "dur": 2.92,
+   "kps": 1.71,
+   "rentang": 6.8,
+   "nada": 2.1,
+   "turunNaik": 2.2,
+   "dB": 58.0
+  },
+  {
+   "t": "Jadi gini, jumbo harganya dua kali yang kecil.",
+   "dur": 3.12,
+   "kps": 2.56,
+   "rentang": 7.9,
+   "nada": -0.6,
+   "turunNaik": -7.3,
+   "dB": 62.8
+  },
+  {
+   "t": "Kerasa mahal.",
+   "dur": 0.94,
+   "kps": 2.13,
+   "rentang": 4.8,
+   "nada": -0.9,
+   "turunNaik": 0.9,
+   "dB": 60.1
+  },
+  {
+   "t": "Begitu ada menu sedang yang cuma beda gopek, jumbo tiba-tiba kerasa untung.",
+   "dur": 4.12,
+   "kps": 2.91,
+   "rentang": 9.7,
+   "nada": -0.1,
+   "turunNaik": -0.5,
+   "dB": 64.7
+  },
+  {
+   "t": "Menu sedang itu bukan buat dijual.",
+   "dur": 1.76,
+   "kps": 3.41,
+   "rentang": 7.1,
+   "nada": 0.6,
+   "turunNaik": -4.2,
+   "dB": 66.8
+  },
+  {
+   "t": "Tugasnya cuma bikin jumbo kelihatan murah.",
+   "dur": 2.56,
+   "kps": 2.34,
+   "rentang": 7.1,
+   "nada": -0.5,
+   "turunNaik": 6.0,
+   "dB": 62.2
+  },
+  {
+   "t": "Namanya, efek umpan.",
+   "dur": 1.48,
+   "kps": 2.03,
+   "rentang": 6.7,
+   "nada": -1.1,
+   "turunNaik": 2.8,
+   "dB": 60.8
+  },
+  {
+   "t": "Makanya, glasnya cuma satu.",
+   "dur": 1.44,
+   "kps": 2.78,
+   "rentang": 5.6,
+   "nada": -0.6,
+   "turunNaik": -2.8,
+   "dB": 63.9
+  },
+  {
+   "t": "Makanya, jawabannya selalu habis.",
+   "dur": 1.68,
+   "kps": 2.38,
+   "rentang": 8.3,
+   "nada": 0.7,
+   "turunNaik": -2.0,
+   "dB": 66.1
+  },
+  {
+   "t": "Umpan yang kebeli, bukan umpan lagi.",
+   "dur": 2.08,
+   "kps": 2.88,
+   "rentang": 6.0,
+   "nada": 1.0,
+   "turunNaik": -1.6,
+   "dB": 65.2
+  },
+  {
+   "t": "Umpan ucok, habis dimakan.",
+   "dur": 1.82,
+   "kps": 2.2,
+   "rentang": 10.5,
+   "nada": -0.1,
+   "turunNaik": -3.0,
+   "dB": 57.7
+  },
+  {
+   "t": "Akhir bulan, kaleng bapak penuh.",
+   "dur": 1.9,
+   "kps": 2.63,
+   "rentang": 10.5,
+   "nada": 1.2,
+   "turunNaik": -7.6,
+   "dB": 65.4
+  },
+  {
+   "t": "Gerobak ibu, batal dijual.",
+   "dur": 2.18,
+   "kps": 1.83,
+   "rentang": 7.1,
+   "nada": -2.6,
+   "turunNaik": -2.9,
+   "dB": 56.8
+  },
+  {
+   "t": "Sorenya, bang ucok nyebrang bawa papan.",
+   "dur": 2.22,
+   "kps": 2.7,
+   "rentang": 9.3,
+   "nada": -0.4,
+   "turunNaik": -10.5,
+   "dB": 63.5
+  },
+  {
+   "t": "Ras, ajarin abang bikin menu yang gak laku.",
+   "dur": 2.5,
+   "kps": 3.2,
+   "rentang": 6.1,
+   "nada": 1.0,
+   "turunNaik": 1.6,
+   "dB": 63.6
+  },
+  {
+   "t": "Boleh bang, asal glasnya jangan diisi.",
+   "dur": 2.46,
+   "kps": 2.44,
+   "rentang": 8.7,
+   "nada": -0.4,
+   "turunNaik": 5.2,
+   "dB": 65.1
+  }
+ ],
+ "teks": "Di gerobak Laras, ada satu menu yang gak pernah dibeli siapapun. Tapi tiap dihapus, gerobaknya sepi. Gerobak itu peninggalan almarhumah ibu. Kata bapak, kalau akhir bulan masih sepi, gerobaknya dijual. Malamnya, Laras nambah satu baris di papan. Glasnya cuma satu. Dipajang, gak pernah diisi. Bang Ucok, penjual seberang, ngakak. Ras, ini jualan apa museum? Besoknya, ada anak yang nunjuk glas itu. Kata Ras, habis. Habis kok dipajang, Ras? Tapi anehnya, yang laris malah jumbo. Yang paling mahal. Bapak gak percaya. Barisnya diahapus. Besoknya, semua balik-beli kecil. Ditulis lagi, jumbo laris lagi. Bang Ucok penasaran. Malam-malam, baris itu dia salin ke gerobaknya. Bedanya, glasnya diisi semua. Harganya dimurahin. Besoknya, gerobak ucok diserbu satu sekolah. Semua beli menu baru. Jumbo-nya gak ada yang nyentuh. Sorenya, kalengnya malah makin ringan. Jadi gini, jumbo harganya dua kali yang kecil. Kerasa mahal. Begitu ada menu sedang yang cuma beda gopek, jumbo tiba-tiba kerasa untung. Menu sedang itu bukan buat dijual. Tugasnya cuma bikin jumbo kelihatan murah. Namanya, efek umpan. Makanya, glasnya cuma satu. Makanya, jawabannya selalu habis. Umpan yang kebeli, bukan umpan lagi. Umpan ucok, habis dimakan. Akhir bulan, kaleng bapak penuh. Gerobak ibu, batal dijual. Sorenya, bang ucok nyebrang bawa papan. Ras, ajarin abang bikin menu yang gak laku. Boleh bang, asal glasnya jangan diisi."
+}

@@ -1,0 +1,455 @@
+{
+ "ringkas": {
+  "nama": "telur",
+  "durasi": 125.0,
+  "kata": 289,
+  "kps": 2.31,
+  "nada_sd_semiton": 4.93,
+  "nada_rentang_p5_p95": 14.3,
+  "rentang_kalimat_rata": 9.0,
+  "tempo_kalimat_sd": 0.54,
+  "tempo_kalimat_min_max": [
+   1.3,
+   4.3
+  ],
+  "keras_kalimat_sd_dB": 9.92,
+  "jeda_n": 75,
+  "jeda_median": 0.22,
+  "jeda_p90": 0.4,
+  "jeda_gt_0_5": 3,
+  "akhir_turun_pct": 17.0,
+  "akhir_naik_pct": 23.0,
+  "kata_ditekan_pct": 1.0,
+  "contoh_tekan": [
+   "telur",
+   "juga",
+   "Wah,"
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Tiap pagi, anak ini buang telur dagangannya sendiri, padahal mulus semua.",
+   "dur": 4.18,
+   "kps": 2.63,
+   "rentang": 11.2,
+   "nada": 0.2,
+   "turunNaik": -5.9,
+   "dB": 73.6
+  },
+  {
+   "t": "Juragan Kusno dari lapak sebelah langsung nyamber.",
+   "dur": 2.6,
+   "kps": 2.69,
+   "rentang": 7.4,
+   "nada": -1.7,
+   "turunNaik": -1.4,
+   "dB": 48.8
+  },
+  {
+   "t": "Kalau nggak mau, buat saya aja.",
+   "dur": 1.38,
+   "kps": 4.35,
+   "rentang": 9.9,
+   "nada": 7.8,
+   "turunNaik": 8.1,
+   "dB": 63.7
+  },
+  {
+   "t": "Bagas cuma geleng, milihnya selalu dibalik terpal, nggak ada yang pernah lihat caranya.",
+   "dur": 4.5,
+   "kps": 2.89,
+   "rentang": 9.5,
+   "nada": 0.1,
+   "turunNaik": -1.5,
+   "dB": 72.0
+  },
+  {
+   "t": "Yang lolos, dipisah rakiri kanan, yang kanan harus habis hari itu.",
+   "dur": 3.72,
+   "kps": 2.96,
+   "rentang": 9.8,
+   "nada": -1.8,
+   "turunNaik": 0.5,
+   "dB": 71.9
+  },
+  {
+   "t": "Semuanya disusun terbalik, pembeli geleng-geleng.",
+   "dur": 2.84,
+   "kps": 1.76,
+   "rentang": 9.1,
+   "nada": 0.8,
+   "turunNaik": -5.6,
+   "dB": 67.8
+  },
+  {
+   "t": "Ribet amat, Gas. Telur ya telur.",
+   "dur": 2.06,
+   "kps": 2.91,
+   "rentang": 9.4,
+   "nada": 17.2,
+   "turunNaik": 7.7,
+   "dB": 74.5
+  },
+  {
+   "t": "Kusno mulai bisik-bisik ke pembeli.",
+   "dur": 1.92,
+   "kps": 2.6,
+   "rentang": 5.1,
+   "nada": -2.3,
+   "turunNaik": -1.7,
+   "dB": 38.7
+  },
+  {
+   "t": "Hati-hati, itu telur palsu. Makanya ditutupin.",
+   "dur": 2.76,
+   "kps": 2.17,
+   "rentang": 8.3,
+   "nada": 5.3,
+   "turunNaik": 7.4,
+   "dB": 67.4
+  },
+  {
+   "t": "Pembeli pi indah, padahal itu lapak ibunya, yang lagi sakit.",
+   "dur": 4.48,
+   "kps": 2.23,
+   "rentang": 4.7,
+   "nada": 1.9,
+   "turunNaik": 7.8,
+   "dB": 67.3
+  },
+  {
+   "t": "Kalau terus sepi, lapaknya mau dijual.",
+   "dur": 2.04,
+   "kps": 2.94,
+   "rentang": 6.9,
+   "nada": 1.7,
+   "turunNaik": 5.2,
+   "dB": 71.0
+  },
+  {
+   "t": "Ke Kusno. Sementara, gudang Kusno penuh telur sampai atap.",
+   "dur": 3.5,
+   "kps": 2.57,
+   "rentang": 12.6,
+   "nada": -0.4,
+   "turunNaik": -11.1,
+   "dB": 70.6
+  },
+  {
+   "t": "Ditimbun, nunggu harga naik pas lebaran.",
+   "dur": 2.42,
+   "kps": 2.48,
+   "rentang": 6.1,
+   "nada": -1.6,
+   "turunNaik": -4.4,
+   "dB": 69.0
+  },
+  {
+   "t": "Menjelang lebaran, Buratmi, juragan kue paling laris, cari pemasok seribu butir.",
+   "dur": 4.66,
+   "kps": 2.36,
+   "rentang": 9.6,
+   "nada": -1.5,
+   "turunNaik": -0.6,
+   "dB": 72.1
+  },
+  {
+   "t": "Tahun lalu, telur busuk nyelip, adonannya dibuang semua.",
+   "dur": 3.08,
+   "kps": 2.6,
+   "rentang": 8.1,
+   "nada": -1.3,
+   "turunNaik": 0.5,
+   "dB": 75.1
+  },
+  {
+   "t": "Sekarang, ada uji. Kusno datang bawa harga paling murah.",
+   "dur": 3.4,
+   "kps": 2.65,
+   "rentang": 7.6,
+   "nada": -0.9,
+   "turunNaik": 0.9,
+   "dB": 71.7
+  },
+  {
+   "t": "Bagas datang bawa akwarium.",
+   "dur": 2.24,
+   "kps": 1.79,
+   "rentang": 8.7,
+   "nada": -0.7,
+   "turunNaik": 4.3,
+   "dB": 73.8
+  },
+  {
+   "t": "Kosong, diisi air.",
+   "dur": 2.12,
+   "kps": 1.42,
+   "rentang": 9.7,
+   "nada": 7.2,
+   "turunNaik": -4.7,
+   "dB": 66.5
+  },
+  {
+   "t": "Telur bagas dicemplungin pelan-pelan di sisi kiri.",
+   "dur": 2.52,
+   "kps": 2.78,
+   "rentang": 13.1,
+   "nada": 0.0,
+   "turunNaik": -1.7,
+   "dB": 74.1
+  },
+  {
+   "t": "Semua tenggelam, tidur di dasar. Kusno ketawa.",
+   "dur": 3.3,
+   "kps": 2.12,
+   "rentang": 9.7,
+   "nada": 0.0,
+   "turunNaik": -1.4,
+   "dB": 55.4
+  },
+  {
+   "t": "Gitu aja, telur saya juga pasti tenggelam.",
+   "dur": 2.34,
+   "kps": 2.99,
+   "rentang": 14.2,
+   "nada": 7.2,
+   "turunNaik": -4.1,
+   "dB": 57.9
+  },
+  {
+   "t": "Telurnya dimasukin borongan, sebagian.",
+   "dur": 2.54,
+   "kps": 1.57,
+   "rentang": 8.2,
+   "nada": 0.3,
+   "turunNaik": 2.5,
+   "dB": 73.3
+  },
+  {
+   "t": "Ngambang, telur dari gudang.",
+   "dur": 1.9,
+   "kps": 2.11,
+   "rentang": 12.5,
+   "nada": -1.3,
+   "turunNaik": -1.2,
+   "dB": 70.3
+  },
+  {
+   "t": "Kusno ambil yang ngambang, diketuk ke bibir akwarium.",
+   "dur": 2.7,
+   "kps": 2.96,
+   "rentang": 9.9,
+   "nada": -0.4,
+   "turunNaik": -1.5,
+   "dB": 72.4
+  },
+  {
+   "t": "Baunya bikin orang sepasar mundur.",
+   "dur": 2.08,
+   "kps": 2.4,
+   "rentang": 5.2,
+   "nada": -0.6,
+   "turunNaik": -0.3,
+   "dB": 73.0
+  },
+  {
+   "t": "Sisanya memang tenggelam, tapi berdiri semua.",
+   "dur": 3.34,
+   "kps": 1.8,
+   "rentang": 9.6,
+   "nada": -0.9,
+   "turunNaik": 1.2,
+   "dB": 71.7
+  },
+  {
+   "t": "Buratmi langsung nyoret nama Kusno.",
+   "dur": 1.64,
+   "kps": 3.05,
+   "rentang": 8.0,
+   "nada": -1.5,
+   "turunNaik": -0.9,
+   "dB": 41.7
+  },
+  {
+   "t": "Wah, kan tenggelam.",
+   "dur": 1.02,
+   "kps": 2.94,
+   "rentang": 12.6,
+   "nada": 15.3,
+   "turunNaik": 3.5,
+   "dB": 71.6
+  },
+  {
+   "t": "Kulit telur punya lubang-lubang kecil.",
+   "dur": 2.5,
+   "kps": 2.0,
+   "rentang": 11.9,
+   "nada": -0.5,
+   "turunNaik": -1.3,
+   "dB": 44.9
+  },
+  {
+   "t": "Makin lama disimpan, isinya nguap.",
+   "dur": 1.82,
+   "kps": 2.75,
+   "rentang": 8.6,
+   "nada": 0.1,
+   "turunNaik": 6.3,
+   "dB": 74.4
+  },
+  {
+   "t": "Rongga udaranya makin gede.",
+   "dur": 1.68,
+   "kps": 2.38,
+   "rentang": 6.1,
+   "nada": -2.2,
+   "turunNaik": -0.3,
+   "dB": 73.9
+  },
+  {
+   "t": "Telur segar, tenggelam, tidur.",
+   "dur": 1.74,
+   "kps": 2.3,
+   "rentang": 9.0,
+   "nada": -2.5,
+   "turunNaik": 0.1,
+   "dB": 71.3
+  },
+  {
+   "t": "Agak lama, berdiri, gak bakal awet.",
+   "dur": 2.34,
+   "kps": 2.56,
+   "rentang": 11.2,
+   "nada": -1.9,
+   "turunNaik": 5.9,
+   "dB": 72.1
+  },
+  {
+   "t": "Makanya, rakanan harus habis duluan.",
+   "dur": 2.02,
+   "kps": 2.48,
+   "rentang": 7.6,
+   "nada": -0.6,
+   "turunNaik": -1.5,
+   "dB": 76.2
+  },
+  {
+   "t": "Kelamaan, ngambang.",
+   "dur": 1.52,
+   "kps": 1.32,
+   "rentang": 13.1,
+   "nada": -2.4,
+   "turunNaik": 1.1,
+   "dB": 70.8
+  },
+  {
+   "t": "Disusun terbalik, biar rongganya tetap di atas.",
+   "dur": 2.06,
+   "kps": 3.4,
+   "rentang": 7.9,
+   "nada": 0.8,
+   "turunNaik": -3.1,
+   "dB": 74.8
+  },
+  {
+   "t": "Lebih awet.",
+   "dur": 0.86,
+   "kps": 2.33,
+   "rentang": 12.0,
+   "nada": 5.6,
+   "turunNaik": 3.4,
+   "dB": 67.6
+  },
+  {
+   "t": "Dan terpalnya, pesan ibunya.",
+   "dur": 1.56,
+   "kps": 2.56,
+   "rentang": 9.6,
+   "nada": -2.2,
+   "turunNaik": 1.8,
+   "dB": 73.3
+  },
+  {
+   "t": "Jangan nguji di depan pembeli, nanti dikira jelek semua.",
+   "dur": 2.78,
+   "kps": 3.24,
+   "rentang": 7.2,
+   "nada": 1.9,
+   "turunNaik": 0.6,
+   "dB": 75.3
+  },
+  {
+   "t": "Yang dibilang palsu, justru yang paling segar.",
+   "dur": 2.38,
+   "kps": 2.94,
+   "rentang": 11.8,
+   "nada": -2.7,
+   "turunNaik": -0.5,
+   "dB": 74.0
+  },
+  {
+   "t": "Pesanan seribu butir jatuh ke bagas.",
+   "dur": 2.08,
+   "kps": 2.88,
+   "rentang": 7.3,
+   "nada": -2.2,
+   "turunNaik": -0.7,
+   "dB": 71.8
+  },
+  {
+   "t": "Buratmi langganan tiap bulan.",
+   "dur": 1.92,
+   "kps": 2.08,
+   "rentang": 6.1,
+   "nada": -1.9,
+   "turunNaik": -0.9,
+   "dB": 72.9
+  },
+  {
+   "t": "Lapak ibunya gak jadi dijual.",
+   "dur": 1.76,
+   "kps": 2.84,
+   "rentang": 6.8,
+   "nada": -2.0,
+   "turunNaik": -0.1,
+   "dB": 73.8
+  },
+  {
+   "t": "Besoknya, Kusno nyamperin lapak bagas.",
+   "dur": 2.02,
+   "kps": 2.48,
+   "rentang": 10.8,
+   "nada": -1.1,
+   "turunNaik": 0.0,
+   "dB": 43.4
+  },
+  {
+   "t": "Gaaas, telur di gudang.",
+   "dur": 1.46,
+   "kps": 2.74,
+   "rentang": 3.7,
+   "nada": 1.1,
+   "turunNaik": 2.0,
+   "dB": 77.2
+  },
+  {
+   "t": "Buat kamu aja, setengah harga.",
+   "dur": 1.5,
+   "kps": 3.33,
+   "rentang": 8.4,
+   "nada": 6.5,
+   "turunNaik": -2.1,
+   "dB": 50.2
+  },
+  {
+   "t": "Bagas nyodorin akwarium.",
+   "dur": 1.42,
+   "kps": 2.11,
+   "rentang": 5.1,
+   "nada": -2.5,
+   "turunNaik": 0.3,
+   "dB": 77.6
+  }
+ ],
+ "teks": "Tiap pagi, anak ini buang telur dagangannya sendiri, padahal mulus semua. Juragan Kusno dari lapak sebelah langsung nyamber. Kalau nggak mau, buat saya aja. Bagas cuma geleng, milihnya selalu dibalik terpal, nggak ada yang pernah lihat caranya. Yang lolos, dipisah rakiri kanan, yang kanan harus habis hari itu. Semuanya disusun terbalik, pembeli geleng-geleng. Ribet amat, Gas. Telur ya telur. Kusno mulai bisik-bisik ke pembeli. Hati-hati, itu telur palsu. Makanya ditutupin. Pembeli pi indah, padahal itu lapak ibunya, yang lagi sakit. Kalau terus sepi, lapaknya mau dijual. Ke Kusno. Sementara, gudang Kusno penuh telur sampai atap. Ditimbun, nunggu harga naik pas lebaran. Menjelang lebaran, Buratmi, juragan kue paling laris, cari pemasok seribu butir. Tahun lalu, telur busuk nyelip, adonannya dibuang semua. Sekarang, ada uji. Kusno datang bawa harga paling murah. Bagas datang bawa akwarium. Kosong, diisi air. Telur bagas dicemplungin pelan-pelan di sisi kiri. Semua tenggelam, tidur di dasar. Kusno ketawa. Gitu aja, telur saya juga pasti tenggelam. Telurnya dimasukin borongan, sebagian. Ngambang, telur dari gudang. Kusno ambil yang ngambang, diketuk ke bibir akwarium. Baunya bikin orang sepasar mundur. Sisanya memang tenggelam, tapi berdiri semua. Buratmi langsung nyoret nama Kusno. Wah, kan tenggelam. Kulit telur punya lubang-lubang kecil. Makin lama disimpan, isinya nguap. Rongga udaranya makin gede. Telur segar, tenggelam, tidur. Agak lama, berdiri, gak bakal awet. Makanya, rakanan harus habis duluan. Kelamaan, ngambang. Disusun terbalik, biar rongganya tetap di atas. Lebih awet. Dan terpalnya, pesan ibunya. Jangan nguji di depan pembeli, nanti dikira jelek semua. Yang dibilang palsu, justru yang paling segar. Pesanan seribu butir jatuh ke bagas. Buratmi langganan tiap bulan. Lapak ibunya gak jadi dijual. Besoknya, Kusno nyamperin lapak bagas. Gaaas, telur di gudang. Buat kamu aja, setengah harga. Bagas nyodorin akwarium."
+}

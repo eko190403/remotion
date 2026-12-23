@@ -1,0 +1,45 @@
+/* LAB ASET "LEBAH MELON": node lembar.js LabAset.html LabLebah _cek/aset.jpg 1 99 1 360 */
+(() => {
+  "use strict";
+  const K = Kerangka.buat({ sinematik: { bloom: 0.2, ambang: 1.5, ao: 0 } }), { v3, scene } = K, P = Math.PI, PL = PropLebah, N = {};
+  ["wulan", "pak_harjo"].forEach((n) => (N[n] = K.tk(n)));
+  const BENDA = {}, bd = (n, o) => { BENDA[n] = o; scene.add(o); return o; }, KARTU = [];
+  const kartu = (n, p, l, mm, a) => KARTU.push({ t: KARTU.length * 3, d: 3, n, w: "siang", m: "cerah", sisip: true, lebar: true, luncur: false, isi: 1.35, c: () => ({ p: v3(...p), l: v3(...l), mm, gg: 0 }), a: (s, t) => { lepas(); a && a(s, t); } });
+  const diri = (k, x, z, a, t, e) => { Gerak.diam(k, t, { asal: [x, z], arah: a || 0 }); k.root.visible = true; k.setEkspresiLangsung(e || "kalem"); k.tangan("L", "santai"); k.tangan("R", "santai"); };
+  const taruh = (o, x, y, z, ry, rx, rz) => { o.visible = true; o.position.set(x, y, z); o.rotation.set(rx || 0, ry || 0, rz || 0); return o; };
+  const X0 = 40, Z = 4;
+  const tanah = new THREE.Mesh(new THREE.PlaneGeometry(40, 30), new THREE.MeshStandardMaterial({ color: new THREE.Color("#8fa860").convertSRGBToLinear(), roughness: 0.95 })); tanah.rotation.x = -P / 2; tanah.position.set(X0, 0, Z); tanah.receiveShadow = true; scene.add(tanah);
+  const kt = bd("kt", PL.kotakLebah({})), kt2 = bd("kt2", PL.kotakLebah({ kaleng: true })), tk = bd("tk", PL.tumpukKotak({}));
+  const kw = bd("kw", PL.kawanan(60, { s: 1 })), kwM = bd("kwM", PL.kawanan(10, { s: 1.3 })), sm = bd("sm", PL.semut(40));
+  const m1 = bd("m1", PL.melon({ jenis: "mulus" })), m2 = bd("m2", PL.melon({ jenis: "bengkok" })), m3 = bd("m3", PL.melon({ jenis: "busuk" })), mb = bd("mb", PL.melonBelah()), tm = bd("tm", PL.tumpukMelon({ n: 16, jenis: "bengkok" }));
+  const ta = [0, 1, 2].map((i) => bd("ta" + i, PL.tanamanMelon({}))), be = bd("be", PL.bedengan({ p: 6 })), kn = bd("kn", PL.kenikir({}));
+  const bj = bd("bj", PL.bungaMelon({})), bb = bd("bb", PL.bungaMelon({ betina: true }));
+  const ts = bd("ts", PL.tangkiSemprot()), kb = bd("kb", PL.kabut(50));
+  const cp = bd("cp", PL.cupPuding({})), dp = bd("dp", PL.deretPuding({ n: 8, m: 3 })), tp = bd("tp", PL.toplesMadu()), kl = bd("kl", PL.kalengTabungan()), tk2 = bd("tk2", PL.tampahKue()), ps = bd("ps", PL.pisau()), mh = bd("mh", PL.mangkukHancur());
+  const id1 = bd("id1", PL.kartuID({ teks: "KARYAWAN" })), id2 = bd("id2", PL.kartuID({ teks: "PEMASOK" }));
+  const pk = bd("pk", PropHujan.pikap({ warna: "#d8d4c8" })), gc = bd("gc", PropHujan.gerobakCool()), mt = bd("mt", Properti.motorMatic({ warna: "#2a6ad8" })), bk = bd("bk", PropHujan.buku());
+  const meja = bd("meja", new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.05, 0.7), new THREE.MeshStandardMaterial({ color: new THREE.Color("#a87a4c").convertSRGBToLinear(), roughness: 0.8 }))); meja.receiveShadow = true;
+  const lepas = () => { Object.values(BENDA).forEach((o) => (o.visible = false)); Object.values(N).forEach((k) => (k.root.visible = false)); };
+
+  kartu("A1 kotak lebah: biasa / berkaki di kaleng air / tutup terbuka", [X0, 1.4, Z + 4.2], [X0, 0.5, Z], 36, (s, t) => { taruh(kt, X0 - 0.75, 0, Z, 0.25); kt.userData.buka(0); taruh(kt2, X0 + 0.75, 0, Z, -0.25); kt2.userData.buka(s > 1.5 ? 1 : 0); });
+  kartu("A2 kotak dari samping-belakang + kawanan lebah keluar pintu", [X0 + 1.6, 1.0, Z + 0.8], [X0, 0.6, Z], 36, (s, t) => { taruh(kt, X0, 0, Z, 0); taruh(kw, 0, 0, 0); const p = kt.localToWorld(kt.userData.pintu.clone()); kw.userData.update(t, { mode: "jalur", dari: p, ke: [v3(X0 + 0.8, 0.3, Z + 1.2), v3(X0 - 0.7, 0.4, Z + 1.0), v3(X0 + 0.2, 0.9, Z + 1.5)], v: 0.25 }); });
+  kartu("A3 makro lebah klanceng (skala makro) di depan pintu", [X0 + 0.04, 0.66, Z + 0.42], [X0, 0.63, Z + 0.2], 40, (s, t) => { taruh(kt, X0, 0, Z, 0); taruh(kwM, 0, 0, 0); kwM.userData.update(t, { mode: "kerubung", pusat: v3(X0, 0.635, Z + 0.24), r: 0.05, h: 0.02 }); });
+  kartu("A4 semut merah naik kaki kotak + berbalik di bibir kaleng", [X0 + 0.35, 0.35, Z + 0.5], [X0 + 0.18, 0.15, Z + 0.11], 40, (s, t) => { taruh(kt2, X0, 0, Z, 0); taruh(sm, 0, 0, 0); sm.userData.update(t, { jalur: [v3(X0 + 0.5, 0.0, Z + 0.4), v3(X0 + 0.24, 0.0, Z + 0.15), v3(X0 + 0.24, 0.11, Z + 0.15)], maju: 1, balik: 2 }); });
+  kartu("A5 melon mulus / bengkok / busuk / dibelah", [X0, 0.75, Z + 1.75], [X0, 0.1, Z], 40, (s, t) => { taruh(m1, X0 - 0.45, 0, Z); taruh(m2, X0 - 0.15, 0, Z); taruh(m3, X0 + 0.15, 0, Z); taruh(mb, X0 + 0.45, 0, Z); });
+  kartu("A6 tumpukan melon bengkok", [X0, 0.9, Z + 1.6], [X0, 0.2, Z], 36, (s, t) => { taruh(tm, X0, 0, Z); });
+  kartu("A7 bedengan mulsa perak + tanaman: muda / berbunga / berbuah", [X0, 1.2, Z + 2.9], [X0, 0.3, Z], 30, (s, t) => { taruh(be, X0, 0, Z); ta.forEach((p, i) => { taruh(p, X0 + (i - 1) * 0.9, 0.2, Z); p.userData.set([{ daun: 0.4 }, { daun: 1, bunga: 1 }, { daun: 1, bunga: 0.4, buah: 1, jenis: "mulus" }][i]); }); });
+  kartu("A8 tanaman berbuah bengkok (dekat)", [X0 + 0.2, 0.75, Z + 0.9], [X0 + 0.1, 0.25, Z], 36, (s, t) => { taruh(be, X0, 0, Z); taruh(ta[0], X0, 0.2, Z); ta[0].userData.set({ daun: 1, bunga: 0.2, buah: 1, jenis: "bengkok" }); });
+  kartu("A9 rumpun kenikir + lebah mengerubung", [X0, 0.9, Z + 1.6], [X0, 0.55, Z], 36, (s, t) => { taruh(kn, X0, 0, Z); kn.userData.tumbuh(1); taruh(kw, 0, 0, 0); kw.userData.update(t, { mode: "kerubung", pusat: v3(X0, 0.75, Z), r: 0.3, h: 0.12, n: 30 }); });
+  kartu("A10 bunga melon makro: jantan (serbuk) / betina (bakal buah)", [X0, 0.75, Z + 1.7], [X0, 0.3, Z], 36, (s, t) => { taruh(bj, X0 - 0.4, 0.3, Z); bj.userData.mekar(1); taruh(bb, X0 + 0.4, 0.3, Z); bb.userData.mekar(1); bb.userData.serbuk(s > 1.5 ? 1 : 0.2); });
+  kartu("A11 tangki semprot + kabut", [X0 + 0.9, 1.2, Z + 2.6], [X0 + 0.85, 1.0, Z], 38, (s, t) => { taruh(ts, X0, 1.0, Z, 0.3); ts.userData.tongkat.rotation.z = -0.9; ts.updateMatrixWorld(true); const u = ts.userData.ujung.getWorldPosition(v3()); taruh(kb, 0, 0, 0); kb.userData.update(t, { asal: u, arah: v3(1, -0.1, 0.2), kuat: 1, angin: v3(0.3, 0, 0.2), jauh: 1.2, cam: K.camera }); });
+  kartu("A12 Pak Harjo memakai tangki semprot (skala)", [X0 + 0.2, 1.3, Z + 3.2], [X0, 1.0, Z], 34, (s, t) => { diri(N.pak_harjo, X0, Z, 0.4, t, "licik"); const k = N.pak_harjo; k.root.updateMatrixWorld(true); const b = k.J.perut.localToWorld(v3(0, k.U.bahuY - 0.12, -0.2)); taruh(ts, b.x, b.y, b.z, 0.4); });
+  kartu("A13 cup puding berstiker + deretan puding", [X0, 0.95, Z + 0.7], [X0, 0.78, Z], 40, (s, t) => { taruh(meja, X0, 0.75, Z); taruh(cp, X0 - 0.4, 0.775, Z + 0.15); taruh(dp, X0 + 0.2, 0.775, Z - 0.05); });
+  kartu("A14 makro stiker DIJAGAIN TAWON", [X0, 0.95, Z + 0.12], [X0, 0.85, Z], 40, (s, t) => { taruh(meja, X0, 0.75, Z); taruh(cp, X0, 0.775, Z); });
+  kartu("A15 dapur: mangkuk melon hancur, toples madu, pisau, kaleng tabungan, tampah kue", [X0, 1.55, Z + 1.7], [X0, 0.8, Z], 36, (s, t) => { taruh(meja, X0, 0.75, Z); taruh(mh, X0 - 0.4, 0.775, Z); taruh(tp, X0 - 0.12, 0.775, Z + 0.1); taruh(ps, X0 + 0.05, 0.78, Z + 0.15, 0.6); taruh(kl, X0 + 0.2, 0.775, Z - 0.1); taruh(tk2, X0 + 0.48, 0.775, Z); });
+  kartu("A16 kartu ID karyawan / pemasok", [X0, 1.0, Z + 0.55], [X0, 0.85, Z], 40, (s, t) => { taruh(id1, X0 - 0.1, 1.05, Z); taruh(id2, X0 + 0.1, 1.05, Z); });
+  kartu("A17 tumpukan 20 kotak (lapak penjual lebah)", [X0, 1.1, Z + 3.0], [X0, 0.5, Z], 34, (s, t) => { taruh(tk, X0, 0, Z); });
+  kartu("A18 pakai ulang: pikap tengkulak, gerobak + cool box, motor", [X0, 2.2, Z + 6.5], [X0, 0.7, Z], 32, (s, t) => { taruh(pk, X0 - 1.6, 0, Z, -0.4); taruh(gc, X0 + 1.2, 0, Z + 0.5, 0.6); taruh(mt, X0 + 2.4, 0, Z - 0.4, -0.6); });
+  kartu("C1 skala: Wulan + kotak lebah + tanaman melon", [X0, 1.5, Z + 4.4], [X0, 0.7, Z], 32, (s, t) => { taruh(be, X0, 0, Z - 0.6); taruh(ta[1], X0 + 0.9, 0.2, Z - 0.6); ta[1].userData.set({ daun: 1, bunga: 1 }); taruh(kt2, X0 - 0.9, 0, Z + 0.3, 0.3); diri(N.wulan, X0 - 0.1, Z + 0.5, 0.2, t, "senang"); });
+  K.mulai({ nama: "LabLebah", DUR: KARTU.length * 3, SHOT: KARTU, BENDA: Object.values(BENDA), KATA: [], pusatZ: true, SUB: { kata: 2 }, GRADE: { cerah: { sat: 1.08, kon: 1.06, suhu: 0.05, exp: 0.74, vig: 0.16 } }, reset() {} });
+  window.LabLebah.SHOT = KARTU; window.LabLebah.K = K;
+})();

@@ -1,0 +1,236 @@
+[
+ {
+  "no": 1,
+  "pembicara": "narator",
+  "sumber": "baru",
+  "gain_db": -0.54,
+  "mulai": 0.0,
+  "akhir": 4.472,
+  "teks": "Tiap pagi, anak ini buang telur dagangannya sendiri. Padahal mulus. Belum busuk."
+ },
+ {
+  "no": 2,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 4.472,
+  "akhir": 6.917,
+  "teks": "Juragan Kusno dari lapak sebelah langsung nyamber."
+ },
+ {
+  "no": 3,
+  "pembicara": "kusno",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 7.137,
+  "akhir": 8.826,
+  "teks": "Kalau nggak mau, buat saya aja!"
+ },
+ {
+  "no": 4,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 9.046,
+  "akhir": 19.658,
+  "teks": "Bagas cuma geleng. Milihnya selalu di balik terpal. Nggak ada yang pernah lihat caranya. Yang lolos dipisah rak kiri-kanan. Yang kanan harus habis hari itu. Semuanya disusun terbalik."
+ },
+ {
+  "no": 5,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 19.658,
+  "akhir": 21.396,
+  "teks": "Pembeli geleng-geleng."
+ },
+ {
+  "no": 6,
+  "pembicara": "pembeli",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 21.616,
+  "akhir": 23.977,
+  "teks": "Ribet amat, Gas. Telur ya telur."
+ },
+ {
+  "no": 7,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 24.197,
+  "akhir": 26.013,
+  "teks": "Kusno mulai bisik-bisik ke pembeli."
+ },
+ {
+  "no": 8,
+  "pembicara": "kusno",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 26.233,
+  "akhir": 29.213,
+  "teks": "Hati-hati. Itu telur palsu. Makanya ditutupin."
+ },
+ {
+  "no": 9,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 29.433,
+  "akhir": 37.67,
+  "teks": "Pembeli pindah. Padahal itu lapak ibunya, yang lagi sakit. Kalau terus sepi, lapaknya mau dijual. Ke Kusno."
+ },
+ {
+  "no": 10,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 37.67,
+  "akhir": 43.213,
+  "teks": "Sementara gudang Kusno penuh telur sampai atap. Ditimbun, nunggu harga naik pas Lebaran."
+ },
+ {
+  "no": 11,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 43.213,
+  "akhir": 53.106,
+  "teks": "Menjelang Lebaran, Bu Ratmi, juragan kue paling laris, cari pemasok seribu butir. Tahun lalu, telur busuk nyelip, adonannya dibuang semua. Sekarang, ada uji."
+ },
+ {
+  "no": 12,
+  "pembicara": "narator",
+  "sumber": "baru",
+  "gain_db": -0.54,
+  "mulai": 53.106,
+  "akhir": 59.106,
+  "teks": "Kusno datang banting harga. Gudangnya kepenuhan. Bagas datang bawa… akuarium. Kosong."
+ },
+ {
+  "no": 13,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 59.106,
+  "akhir": 65.2,
+  "teks": "Diisi air. Telur Bagas dicemplungin pelan-pelan di sisi kiri. Semua tenggelam. Tidur di dasar."
+ },
+ {
+  "no": 14,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 65.2,
+  "akhir": 66.508,
+  "teks": "Kusno ketawa."
+ },
+ {
+  "no": 15,
+  "pembicara": "kusno",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 66.728,
+  "akhir": 69.237,
+  "teks": "Gitu aja? Telur saya juga pasti tenggelam!"
+ },
+ {
+  "no": 16,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 69.457,
+  "akhir": 71.205,
+  "teks": "Telurnya dimasukin borongan."
+ },
+ {
+  "no": 17,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 71.205,
+  "akhir": 79.355,
+  "teks": "Sebagian. Ngambang. Telur dari gudang. Kusno ambil yang ngambang, diketuk ke bibir akuarium. Baunya bikin orang sepasar mundur."
+ },
+ {
+  "no": 18,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 79.355,
+  "akhir": 85.008,
+  "teks": "Sisanya memang tenggelam. Tapi… berdiri semua. Bu Ratmi langsung nyoret nama Kusno."
+ },
+ {
+  "no": 19,
+  "pembicara": "kusno",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 85.228,
+  "akhir": 86.449,
+  "teks": "Lho, kan tenggelam!"
+ },
+ {
+  "no": 20,
+  "pembicara": "bagas",
+  "sumber": "baru",
+  "gain_db": -0.54,
+  "mulai": 86.669,
+  "akhir": 89.842,
+  "teks": "Tenggelam. Tapi berdiri, Pak. Kelamaan di gudang."
+ },
+ {
+  "no": 21,
+  "pembicara": "narator",
+  "sumber": "baru",
+  "gain_db": -0.54,
+  "mulai": 90.062,
+  "akhir": 104.48,
+  "teks": "Kulit telur berpori. Makin lama, isi nguap, rongga membesar. Segar, tidur. Agak lama, berdiri: rak kanan. Kelamaan? Ngambang. Itu yang dia buang tiap pagi, bukan buat Kusno. Disusun terbalik: rongga di atas, lebih awet."
+ },
+ {
+  "no": 22,
+  "pembicara": "narator",
+  "sumber": "baru",
+  "gain_db": -0.54,
+  "mulai": 104.48,
+  "akhir": 114.454,
+  "teks": "Yang dibilang palsu, justru yang paling segar. Pesanannya jatuh ke Bagas. Lapak ibunya nggak jadi dijual. Terpalnya? Pesan ibunya. Jangan nguji di depan pembeli, nanti dikira jelek semua."
+ },
+ {
+  "no": 23,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 114.454,
+  "akhir": 116.633,
+  "teks": "Besoknya, Kusno nyamperin lapak Bagas."
+ },
+ {
+  "no": 24,
+  "pembicara": "kusno",
+  "sumber": "baru",
+  "gain_db": -0.54,
+  "mulai": 116.853,
+  "akhir": 120.134,
+  "teks": "Gas… telur di gudang, buat kamu aja. Harga teman."
+ },
+ {
+  "no": 25,
+  "pembicara": "narator",
+  "sumber": "lama",
+  "gain_db": 0.0,
+  "mulai": 120.354,
+  "akhir": 122.179,
+  "teks": "Bagas nyodorin akuarium."
+ },
+ {
+  "no": 26,
+  "pembicara": "bagas",
+  "sumber": "baru",
+  "gain_db": -0.54,
+  "mulai": 122.399,
+  "akhir": 123.547,
+  "teks": "Cemplungin dulu, Pak."
+ }
+]

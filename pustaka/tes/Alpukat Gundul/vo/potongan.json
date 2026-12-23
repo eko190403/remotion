@@ -1,0 +1,194 @@
+[
+ {
+  "no": 1,
+  "kode": "N1",
+  "pembicara": "narator",
+  "mulai": 0.12,
+  "akhir": 4.61,
+  "teks": "Lastri jual gelang ibunya, buat gundulin sepuluh pohon alpukat warisan bapaknya."
+ },
+ {
+  "no": 2,
+  "kode": "N2",
+  "pembicara": "narator",
+  "mulai": 4.81,
+  "akhir": 6.732,
+  "teks": "Pak Dul, tetangganya, ketawa."
+ },
+ {
+  "no": 3,
+  "kode": "D1",
+  "pembicara": "dul",
+  "mulai": 6.852,
+  "akhir": 9.113,
+  "teks": "Bhapp! Jual emas, buat gundulin pohon!"
+ },
+ {
+  "no": 4,
+  "kode": "N3",
+  "pembicara": "narator",
+  "mulai": 9.513,
+  "akhir": 13.55,
+  "teks": "Masalahnya, selama ini buahnya kecil, pahit, nggak pernah laku."
+ },
+ {
+  "no": 5,
+  "kode": "N4",
+  "pembicara": "narator",
+  "mulai": 13.87,
+  "akhir": 20.646,
+  "teks": "Gelangnya laku sepuluh juta. Uangnya habis buat bayar tukang, beli pupuk, sama beli ranting alpukat unggul yang buahnya gede."
+ },
+ {
+  "no": 6,
+  "kode": "N5",
+  "pembicara": "narator",
+  "mulai": 20.926,
+  "akhir": 25.941,
+  "teks": "Rantingnya dia tempel ke batang tua, terus dibungkus plastik es lilin. Namanya, grafting."
+ },
+ {
+  "no": 7,
+  "kode": "N6",
+  "pembicara": "narator",
+  "mulai": 26.191,
+  "akhir": 28.012,
+  "teks": "Akarnya lama, buahnya baru!"
+ },
+ {
+  "no": 8,
+  "kode": "N7",
+  "pembicara": "narator",
+  "mulai": 28.462,
+  "akhir": 31.636,
+  "teks": "Tapi malamnya, hujan deras. Airnya masuk ke plastik."
+ },
+ {
+  "no": 9,
+  "kode": "N8",
+  "pembicara": "narator",
+  "mulai": 31.986,
+  "akhir": 34.212,
+  "teks": "Seminggu kemudian, separuh rantingnya busuk."
+ },
+ {
+  "no": 10,
+  "kode": "N9",
+  "pembicara": "narator",
+  "mulai": 34.512,
+  "akhir": 40.056,
+  "teks": "Yang busuk, Lastri ganti satu-satu, sampai tangannya lecet. Kali ini, plastiknya dia ikat lebih rapat."
+ },
+ {
+  "no": 11,
+  "kode": "N10",
+  "pembicara": "narator",
+  "mulai": 40.456,
+  "akhir": 43.471,
+  "teks": "Sebulan kemudian, dia buka. Tunasnya keluar!"
+ },
+ {
+  "no": 12,
+  "kode": "N11",
+  "pembicara": "narator",
+  "mulai": 43.971,
+  "akhir": 47.07,
+  "teks": "Tiga tahun kemudian, pohonnya berbuah. Gede-gede!"
+ },
+ {
+  "no": 13,
+  "kode": "N12",
+  "pembicara": "narator",
+  "mulai": 47.32,
+  "akhir": 53.525,
+  "teks": "Lastri jual semuanya, dapat enam juta. Padahal, modalnya sepuluh juta. Masih rugi empat juta."
+ },
+ {
+  "no": 14,
+  "kode": "N13",
+  "pembicara": "narator",
+  "mulai": 54.125,
+  "akhir": 58.781,
+  "teks": "Tapi, petani lain pada datang. Lihat buahnya gede, mereka pengin punya pohon yang sama."
+ },
+ {
+  "no": 15,
+  "kode": "N14",
+  "pembicara": "narator",
+  "mulai": 59.081,
+  "akhir": 62.326,
+  "teks": "Nah, Lastri dapat ide. Dia tanam biji alpukat."
+ },
+ {
+  "no": 16,
+  "kode": "N15",
+  "pembicara": "narator",
+  "mulai": 62.546,
+  "akhir": 66.532,
+  "teks": "Begitu tumbuh, dia potong ranting dari pohonnya sendiri, terus ditempelin ke situ."
+ },
+ {
+  "no": 17,
+  "kode": "N16",
+  "pembicara": "narator",
+  "mulai": 66.782,
+  "akhir": 71.084,
+  "teks": "Caranya sama kayak dulu, tapi rantingnya nggak usah beli lagi. Jadi bibit unggul!"
+ },
+ {
+  "no": 18,
+  "kode": "N17",
+  "pembicara": "narator",
+  "mulai": 71.434,
+  "akhir": 76.469,
+  "teks": "Satu bibit, dua puluh lima ribu. Setahun, laku dua ribu. Dapat lima puluh juta!"
+ },
+ {
+  "no": 19,
+  "kode": "N18",
+  "pembicara": "narator",
+  "mulai": 76.769,
+  "akhir": 80.327,
+  "teks": "Dipotong biaya, sama nutup rugi kemarin, sisanya empat puluh juta."
+ },
+ {
+  "no": 20,
+  "kode": "N19",
+  "pembicara": "narator",
+  "mulai": 80.777,
+  "akhir": 85.826,
+  "teks": "Dari uang itu, gelang ibunya dia beliin lagi. Dia pakein sendiri, ke tangan ibunya."
+ },
+ {
+  "no": 21,
+  "kode": "N20",
+  "pembicara": "narator",
+  "mulai": 86.426,
+  "akhir": 90.154,
+  "teks": "Besoknya, Pak Dul datang. Bawa gergaji, sama gelang istrinya."
+ },
+ {
+  "no": 22,
+  "kode": "D2",
+  "pembicara": "dul",
+  "mulai": 90.504,
+  "akhir": 92.715,
+  "teks": "Neng, gundulin pohon saya juga."
+ },
+ {
+  "no": 23,
+  "kode": "N21",
+  "pembicara": "narator",
+  "mulai": 93.165,
+  "akhir": 94.143,
+  "teks": "Lastri ketawa."
+ },
+ {
+  "no": 24,
+  "kode": "L1",
+  "pembicara": "lastri",
+  "mulai": 94.343,
+  "akhir": 94.646,
+  "teks": "Bhapp!"
+ }
+]

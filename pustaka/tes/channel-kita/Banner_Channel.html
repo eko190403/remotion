@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akal Si Joni — banner channel</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #222; font-family: Impact, 'Arial Black', sans-serif; }
+  /* kanvas banner 16:9 (2560x1440). Area aman semua perangkat: 1546x423 di tengah (60,4% x 29,4%) */
+  #banner { position: absolute; left: 50%; top: 50%; width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); transform: translate(-50%, -50%); overflow: hidden; container-type: inline-size; }
+  #c { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #aman { position: absolute; left: 19.8%; right: 19.8%; top: 35.3%; bottom: 35.3%; }
+  #teks { position: absolute; left: 1.5%; top: 50%; transform: translateY(-50%); width: 56%; text-align: left; }
+  #judul { font-size: 7.2cqw; line-height: .95; color: #ffd21a; -webkit-text-stroke: .1em #111; paint-order: stroke fill; text-shadow: 0 .07em 0 #111; letter-spacing: .01em; white-space: nowrap; }
+  #judul span { color: #fff; }
+  #tag { display: inline-block; margin-top: .55cqw; padding: .35cqw 1cqw; border-radius: .5cqw; background: #d8281e; color: #fff; font: 800 1.45cqw Arial, sans-serif; box-shadow: 0 .2cqw 0 rgba(0,0,0,.35); white-space: nowrap; }
+  #sub { margin-top: .6cqw; color: #fff; font: 800 1.05cqw Arial, sans-serif; text-shadow: 0 0 .4em rgba(0,0,0,.9), 0 .08em .15em rgba(0,0,0,.9); white-space: nowrap; }
+  #garis { position: absolute; inset: 0; outline: 3px dashed #0ff; display: none; pointer-events: none; }
+  body.pratinjau #garis { display: block; }
+</style>
+</head><body>
+<div id="banner"><canvas id="c"></canvas>
+  <div id="aman"><div id="garis"></div>
+    <div id="teks"><div id="judul">AKAL <span>SI</span> JONI</div>
+      <div id="tag">Diremehkan sekampung, menang pakai akal!</div>
+      <div id="sub">Akal cerdik • Analogi • Fakta "oh gitu" • Cerita seru kampung</div></div>
+  </div>
+</div>
+<script src="../three.min.js"></script>
+<script src="../sinematik.js"></script>
+<script src="../rig3d.js"></script>
+<script src="../joni3d.js"></script>
+<script src="../tokoh-seri3d.js"></script>
+<script src="../gerak3d.js"></script>
+<script src="../gerak-tambahan3d.js"></script>
+<script src="../properti3d.js"></script>
+<script src="../hewan3d.js"></script>
+<script src="../set-kampung3d.js"></script>
+<script src="../suasana3d.js"></script>
+<script src="banner.js"></script>
+</body></html>

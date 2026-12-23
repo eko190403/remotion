@@ -1,0 +1,37 @@
+/* LAB "JALAN BUNTU": node lembar.js Lab.html LabJalan _cuplik/lab.jpg 1 99 [n]  */
+(() => {
+  "use strict";
+  const K = Kerangka.buat({ sinematik: { bloom: 0.22, ambang: 1.5, ao: 0 } }), { v3, scene } = K, P = Math.PI, S = SetJalan.buat(K), GJ = GerakJalan, PJ = PropJalan, N = {};
+  ["pak_gimin", "pak_kades", "sopir_angkut", "pemotor", "calon_pembeli", "anak_sd1", "anak_sd2", "anak_sd3", "anak_sd4"].forEach((n) => (N[n] = K.tk(n)));
+  const g = N.pak_gimin, kd = N.pak_kades, C = Properti.cangkul(), KB = PJ.Kibar(scene), MC = PJ.Muncrat(scene), M = PJ.tumpukanMap(), ST = PJ.surat(), SB = PJ.suratTerbuka(), PL = PJ.palu(), KP = PJ.koper(), tr = Properti.trukPasir({ warna: "#e0a520", warnaGelap: "#a87412", bak: "#b8322a", tulisan: "ANGKUT BONGKARAN" }), mt = Properti.motorMatic({ warna: "#2a7ad8" }), tali = Properti.taliTarik();
+  [C, M, ST, SB, PL, KP, tr, mt, tali].forEach((o) => scene.add(o)); tr.userData.setTali(false);
+  const KARTU = [], kartu = (n, w, p, l, mm, a) => KARTU.push({ t: KARTU.length * 3, d: 3, n, w, m: "cerah", sisip: true, lebar: true, luncur: false, c: () => ({ p: v3(...p), l: v3(...l), mm, gg: 0 }), a });
+  const ada = (k, e) => { k.root.visible = true; if (e) k.setEkspresiLangsung(e); return k; }, diri = (k, x, z, a, t, e) => { Gerak.diam(k, t, { asal: [x, z], arah: a || 0 }); ada(k, e); };
+  let EM = [], tM = 0;
+  const trukDi = (z, sink) => { tr.visible = true; const a = S.yK(1.6, z + 2.3), b = S.yK(1.6, z - 1.8), h1 = S.hR(z + 2.3) - sink, h2 = S.hR(z - 1.8) - sink, pt = Math.atan2(h1 - h2, 4.1); tr.position.set(1.6, h2 + 1.8 * Math.sin(pt), z); tr.rotation.set(-pt, 0, 0); };
+  kartu("S1 mulut dari jalan", "siang", [-1.2, 2.2, -9], [1.8, 1.2, 4], 28, (s, t) => diri(g, 1.6, 2.6, P, t));
+  kartu("S2 tanjakan dari samping", "siang", [-9, 4.2, 2], [2, 1, 15], 26, (s, t) => { diri(g, 1.6, 12, P, t); GJ.naik(g, S.hR(12)); });
+  kartu("S3 ujung buntu", "siang", [0.4, 3.4, 19.5], [1.7, 3.2, 26], 30, (s, t) => { diri(g, 0.6, 23.6, P, t); GJ.naik(g, S.hR(23.6)); });
+  kartu("S4 turunan dari mulut", "siang", [2.2, 2.0, 3], [0.6, 3.4, -30], 35, (s, t) => { tr.visible = true; tr.position.set(1.6, S.H(1.6, -36) + 0.03, -36); tr.rotation.set(0.12, 0, 0); });
+  kartu("S5 sekolah", "siang", [-25.4, 2.0, 40], [-32, 1.6, 30], 24, (s, t) => { ["anak_sd1", "anak_sd2", "anak_sd3", "anak_sd4"].forEach((n, i) => { const k = ada(N[n], "senang"); Gerak.jalan(k, s + 1, { asal: [-31 + i * 1.1, 30.5 + (i % 2) * 0.9], arah: P / 2 }); }); });
+  kartu("S6 udara", "siang", [12, 26, -22], [-9, 0, 14], 20, () => {});
+  kartu("S7 warung", "siang", [1.6, 1.7, -3.6], [7.6, 1.2, 1], 30, (s, t) => diri(N.pemotor, 6.6, 0.8, -P / 2, t));
+  kartu("T1 Gimin", "siang", [1.6, 1.15, -3.4], [1.6, 0.92, 0], 36, (s, t) => { diri(g, 1.0, 0, P, t); diri(kd, 2.2, 0, P, t, "marah"); });
+  kartu("T2 wajah", "siang", [1.6, 1.5, -2.2], [1.6, 1.38, 0], 42, (s, t) => { diri(g, 1.3, 0, P, t); diri(kd, 1.95, 0, P, t, "marah"); kd.root.getObjectByName("suratSaku").visible = true; });
+  kartu("T3 sopir pemotor pembeli", "siang", [1.6, 1.15, -3.9], [1.6, 0.92, 0], 32, (s, t) => { diri(N.sopir_angkut, 0.8, 0, P, t); diri(N.pemotor, 1.6, 0, P, t); diri(N.calon_pembeli, 2.4, 0, P, t); });
+  kartu("T4 Gimin belakang", "siang", [1.6, 1.15, 3.2], [1.6, 0.92, 0], 40, (s, t) => { diri(g, 1.0, 0, P, t); diri(kd, 2.2, 0, P, t); });
+  kartu("G1 pincang", "pagi", [5.4, 1.1, -3.6], [1.4, 0.9, -4.2], 30, (s, t) => { GJ.pincang(ada(g), s, { asal: [1.4, -6], arah: 0 }); GJ.panggul(g, C); });
+  kartu("G2 lari kibas", "siang", [1.3, 1.1, 4], [1.5, 1.05, -3], 34, (s, t) => { GJ.pincang(ada(g, "kaget"), s, { asal: [1.5, -5], arah: 0, gaya: "lari" }); g.root.getObjectByName("selempang").visible = false; GJ.kibas(g, s + 1, KB); GJ.panggil(g, s + 1); });
+  kartu("G3 cangkul", "siang", [-1.5, 2.0, 5.2], [1.5, 1.35, 10], 30, (s, t) => { const o = { asal: [1.6, 10.2], arah: -P / 2 - 1.2 }; const r = GJ.cangkuli(ada(g), t, s + 0.5, o, C, { naik: S.hR(10.2), dalam: 0.3 }); tM = (s + 0.5) % 1.35; EM = [{ t: 0.92, p: r.mata, n: 26, kuat: 0.7, dasar: () => 0 }]; });
+  kartu("G4 sandar cangkul", "siang", [1.6, 1.2, -3.2], [1.6, 0.95, 0], 38, (s, t) => GJ.sandar(ada(g), t, { asal: [1.6, 0], arah: P }, C));
+  kartu("G5 adang motor", "siang", [-1.4, 1.25, -5.4], [1.5, 0.95, 0.4], 32, (s, t) => { GJ.adang(ada(g), t, 1, { asal: [1.6, 1.4], arah: P }); mt.visible = true; mt.position.set(1.6, 0, -0.4); mt.rotation.set(0, -P / 2, 0); mt.updateMatrixWorld(true); GerakMotor.duduk(ada(N.pemotor, "kaget"), mt, { x: -0.2, kakiMaju: 0.34, kakiY: 0.43, kakiZ: 0.21, lututZ: 0.7, tangan: "stang" }); });
+  kartu("G6 tarik motor", "senja", [-4.6, 1.8, 1.6], [1.6, 0.7, 4.8], 30, (s, t) => { mt.visible = true; mt.position.set(1.6, S.hR(7) - 0.2, 6.6); mt.rotation.set(0, -P / 2 - P, -0.06); mt.rotation.set(0, P / 2, 0); const [a, b] = GJ.tarik(ada(g, "marah"), t, s, { asal: [1.6, 3.0], arah: 0 }); tali.visible = true; tali.userData.set(b, mt.localToWorld(v3(0.62, 0.62, 0)), 0.05); });
+  kartu("G7 kades map + surat", "siang", [0.6, 1.3, -3.3], [1.6, 1.0, 0], 36, (s, t) => { diri(kd, 2.1, 0, P + 0.7, t, "marah"); GJ.pegangMap(kd, M); diri(g, 1.1, 0.1, P - 0.6, t); ST.visible = true; GJ.tanganKe(g, "R", GJ.lok(g, -0.1, 1.0, 0.42), v3(0, 1, 0), GJ.arahL(g, 0.2, 0.1, 1), 1); GerakX.pegang(g, "R", ST, { geser: [0, -0.12, 0.03], putar: [P / 2, 0, 0] }); });
+  kartu("G8 surat terbuka", "siang", [1.6, 1.55, -1.3], [1.6, 1.15, 0], 40, (s, t) => { diri(kd, 1.6, 0.1, P, t); SB.visible = true; SB.position.copy(GJ.lok(kd, 0, 1.12, 0.42)); SB.rotation.set(-0.2, P, 0); SB.userData.atur(GJ.ss(s / 1), s * 1.5); });
+  kartu("G9 truk amblas", "siang", [-5.5, 3.4, 10.4], [1.4, 1.7, 14.6], 30, (s, t) => { const z = 12 + s, d = (q) => 0.42 * GJ.ss((q - 4) / 8); S.kerikil.alur([{ x: 0.7, z0: 4, z1: z + 2.3, d, w: 0.2 }, { x: 2.5, z0: 4, z1: z + 2.3, d, w: 0.2 }], "t" + Math.round(z * 30)); trukDi(z, d(z) * 0.9); tr.userData.setJalan(z); });
+  kartu("G10 kabin sopir", "siang", [1.15, 4.75, -24.4], [1.15, 4.5, -29], 60, (s, t) => { tr.visible = true; tr.position.set(1.6, S.H(1.6, -31), -31); tr.rotation.set(0, 0, 0); tr.updateMatrixWorld(true); tr.userData.setJendela(true); const k = ada(N.sopir_angkut, "kaget"); Gerak.duduk(k, t, { kursi: [0, 0], arah: 0, dudukY: 0.54, tDuduk: -5 }); const ks = tr.userData.titik.kursiSopir; k.root.updateMatrix(); const M = new THREE.Matrix4().makeTranslation(ks.x, ks.y - 0.22, ks.z); tr.userData.badan.updateWorldMatrix(true, false); tr.userData.badan.matrixWorld.clone().multiply(M).multiply(k.root.matrix).decompose(k.root.position, k.root.quaternion, k.root.scale); k.root.updateMatrixWorld(true); GJ.pegangSetir(k, tr, { putar: 0.4 * Math.sin(t * 4) }); });
+  kartu("G11 koper", "siang", [1.2, 1.4, -2.2], [1.6, 1.0, 0], 40, (s, t) => { diri(N.calon_pembeli, 1.6, 0, P, t, "senang"); KP.visible = true; KP.position.copy(GJ.lok(N.calon_pembeli, 0, 0.95, 0.38)); KP.rotation.y = P; });
+  const BENDA = [C, M, ST, SB, PL, KP, tr, mt, tali, KB.mesh];
+  K.mulai({ nama: "LabJalan", DUR: KARTU.length * 3, SHOT: KARTU, BENDA, KATA: [], pusatZ: true, SUB: { kata: 2 }, GRADE: { cerah: { sat: 1.06, kon: 1.08, suhu: 0.05, exp: 0.65, vig: 0.38 } }, reset() { EM = []; tM = 0; S.kerikil.alur([], "rata"); g.root.getObjectByName("selempang").visible = true; kd.root.getObjectByName("suratSaku").visible = false; }, setelahAksi(t) { MC.update(tM, EM); S.update(t); } });
+  window.LabJalan.SHOT = KARTU; window.LabJalan.R = K.R; window.LabJalan.K = K;
+})();

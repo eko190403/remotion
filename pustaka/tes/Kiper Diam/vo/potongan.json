@@ -1,0 +1,234 @@
+[
+ {
+  "no": 1,
+  "kode": "N1",
+  "pembicara": "narator",
+  "mulai": 0.12,
+  "akhir": 4.931,
+  "teks": "Final adu penalti, kiper ini malah berdiri diam. Bolanya lewat gitu aja. Gol."
+ },
+ {
+  "no": 2,
+  "kode": "K1",
+  "pembicara": "kapten",
+  "mulai": 5.381,
+  "akhir": 7.622,
+  "teks": "Loncat, Jo! Dibayar berapa kamu?!"
+ },
+ {
+  "no": 3,
+  "kode": "N2",
+  "pembicara": "narator",
+  "mulai": 7.872,
+  "akhir": 13.58,
+  "teks": "Kalau Real Mandi kalah, Bejo dicap pengkhianat sekampung. Apalagi lawannya Barcelana. Musuh bebuyutan."
+ },
+ {
+  "no": 4,
+  "kode": "N3",
+  "pembicara": "narator",
+  "mulai": 13.83,
+  "akhir": 19.534,
+  "teks": "Lapangannya becek. Semua pemain belepotan lumpur. Cuma baju Bejo yang putih bersih. Penonton nyorakin."
+ },
+ {
+  "no": 5,
+  "kode": "P1",
+  "pembicara": "penonton",
+  "mulai": 19.784,
+  "akhir": 21.456,
+  "teks": "Itu kiper apa jemuran?!"
+ },
+ {
+  "no": 6,
+  "kode": "N4",
+  "pembicara": "narator",
+  "mulai": 21.706,
+  "akhir": 25.409,
+  "teks": "Tendangan kedua. Bejo diam lagi. Bolanya nabrak dadanya sendiri."
+ },
+ {
+  "no": 7,
+  "kode": "P2",
+  "pembicara": "penonton",
+  "mulai": 25.659,
+  "akhir": 26.801,
+  "teks": "Ah, hoki!"
+ },
+ {
+  "no": 8,
+  "kode": "N5",
+  "pembicara": "narator",
+  "mulai": 27.051,
+  "akhir": 32.517,
+  "teks": "Ketiga. Masih diam. Bolanya ke tengah lagi. Dipeluk. Sekarang, nggak ada yang ketawa."
+ },
+ {
+  "no": 9,
+  "kode": "N6",
+  "pembicara": "narator",
+  "mulai": 33.017,
+  "akhir": 36.779,
+  "teks": "Kiper lain buru-buru loncat, takut dibilang nggak usaha. Tengahnya malah kosong."
+ },
+ {
+  "no": 10,
+  "kode": "N7",
+  "pembicara": "narator",
+  "mulai": 37.029,
+  "akhir": 38.756,
+  "teks": "Pelatih Barcelana mulai curiga."
+ },
+ {
+  "no": 11,
+  "kode": "L1",
+  "pembicara": "pelatih",
+  "mulai": 38.906,
+  "akhir": 41.401,
+  "teks": "Dia nggak pernah loncat! Tendang ke pojok!"
+ },
+ {
+  "no": 12,
+  "kode": "N8",
+  "pembicara": "narator",
+  "mulai": 41.651,
+  "akhir": 44.75,
+  "teks": "Keempat, ke pojok. Bejo cuma ngelirik. Gol."
+ },
+ {
+  "no": 13,
+  "kode": "K2",
+  "pembicara": "kapten",
+  "mulai": 45.15,
+  "akhir": 47.107,
+  "teks": "Udah ketahuan, Jo! Loncat!"
+ },
+ {
+  "no": 14,
+  "kode": "N9",
+  "pembicara": "narator",
+  "mulai": 47.357,
+  "akhir": 51.114,
+  "teks": "Bejo malah sibuk nginjek-nginjek lumpur. Raka, andalan Barcelana, ngeledek."
+ },
+ {
+  "no": 15,
+  "kode": "R1",
+  "pembicara": "raka",
+  "mulai": 51.364,
+  "akhir": 52.516,
+  "teks": "Nyari koin, Jo?"
+ },
+ {
+  "no": 16,
+  "kode": "N10",
+  "pembicara": "narator",
+  "mulai": 52.916,
+  "akhir": 59.589,
+  "teks": "Tendangan terakhir. Raka sendiri yang maju. Nggak pernah gagal. Real Mandi unggul satu gol. Kalau ketahan, juara."
+ },
+ {
+  "no": 17,
+  "kode": "N11",
+  "pembicara": "narator",
+  "mulai": 59.939,
+  "akhir": 64.291,
+  "teks": "Raka senyum. Dia udah tahu harus ke mana. Pojok kanan. Lega banget."
+ },
+ {
+  "no": 18,
+  "kode": "K3",
+  "pembicara": "kapten",
+  "mulai": 64.691,
+  "akhir": 67.034,
+  "teks": "Jo, tolong. Loncat."
+ },
+ {
+  "no": 19,
+  "kode": "N12",
+  "pembicara": "narator",
+  "mulai": 67.534,
+  "akhir": 73.177,
+  "teks": "Peluit. Raka nendang. Keras. Pojok kanan. Dan Bejo… terbang."
+ },
+ {
+  "no": 20,
+  "kode": "N13",
+  "pembicara": "narator",
+  "mulai": 73.927,
+  "akhir": 77.846,
+  "teks": "Ketepis! Satu lapangan bengong. Terus meledak."
+ },
+ {
+  "no": 21,
+  "kode": "N14",
+  "pembicara": "narator",
+  "mulai": 78.546,
+  "akhir": 79.748,
+  "teks": "Raka masih melongo."
+ },
+ {
+  "no": 22,
+  "kode": "R2",
+  "pembicara": "raka",
+  "mulai": 79.948,
+  "akhir": 80.727,
+  "teks": "Kok dia tahu?"
+ },
+ {
+  "no": 23,
+  "kode": "N15",
+  "pembicara": "narator",
+  "mulai": 81.227,
+  "akhir": 84.75,
+  "teks": "Bejo nunjuk ke lumpur. Jejak kakinya, geser sejengkal dari tengah."
+ },
+ {
+  "no": 24,
+  "kode": "N16",
+  "pembicara": "narator",
+  "mulai": 85.25,
+  "akhir": 91.658,
+  "teks": "Diamnya selama ini, umpan. Biar semua yakin dia nggak bakal loncat. Gara-gara geser itu, sisi kanan kelihatan lega."
+ },
+ {
+  "no": 25,
+  "kode": "N17",
+  "pembicara": "narator",
+  "mulai": 92.058,
+  "akhir": 95.421,
+  "teks": "Raka kepancing. Bejo nggak perlu nebak, tinggal terbang."
+ },
+ {
+  "no": 26,
+  "kode": "N18",
+  "pembicara": "narator",
+  "mulai": 96.021,
+  "akhir": 97.134,
+  "teks": "Kaptennya nyamperin."
+ },
+ {
+  "no": 27,
+  "kode": "K4",
+  "pembicara": "kapten",
+  "mulai": 97.334,
+  "akhir": 99.205,
+  "teks": "Jo, bajumu kotor."
+ },
+ {
+  "no": 28,
+  "kode": "N19",
+  "pembicara": "narator",
+  "mulai": 99.655,
+  "akhir": 100.757,
+  "teks": "Bejo nyengir."
+ },
+ {
+  "no": 29,
+  "kode": "B1",
+  "pembicara": "bejo",
+  "mulai": 101.007,
+  "akhir": 102.331,
+  "teks": "Sekali aja cukup."
+ }
+]

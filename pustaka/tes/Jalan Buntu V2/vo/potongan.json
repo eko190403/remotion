@@ -1,0 +1,114 @@
+[
+ {
+  "no": 1,
+  "kode": "N1",
+  "pembicara": "narator",
+  "mulai": 0.12,
+  "akhir": 6.362,
+  "teks": "Drum dua ratus kilo ini digelindingin dari atas turunan. Harusnya makin kencang, tapi malah berhenti sendiri."
+ },
+ {
+  "no": 2,
+  "kode": "N2",
+  "pembicara": "narator",
+  "mulai": 6.662,
+  "akhir": 13.344,
+  "teks": "Soalnya, di pinggir turunan itu ada jalan buntu, isinya kerikil setebal lutut. Begitu masuk, drumnya ambles."
+ },
+ {
+  "no": 3,
+  "kode": "N3",
+  "pembicara": "narator",
+  "mulai": 13.744,
+  "akhir": 22.806,
+  "teks": "Yang bikin, Pak Gimin. Dulu, dia sopir truk. Remnya pernah blong di turunan itu, sampai kakinya pincang. Sekarang, dia jadi tukang tambal ban."
+ },
+ {
+  "no": 4,
+  "kode": "N4",
+  "pembicara": "narator",
+  "mulai": 23.106,
+  "akhir": 30.335,
+  "teks": "Biar nggak ada sopir lain yang celaka, tiap bulan dia beli satu truk kerikil. Dua puluh bulan, habis tiga puluh juta, jalannya jadi!"
+ },
+ {
+  "no": 5,
+  "kode": "N5",
+  "pembicara": "narator",
+  "mulai": 30.715,
+  "akhir": 42.014,
+  "teks": "Kalau ada truk yang remnya blong, tinggal belok ke situ. Rodanya ambles di kerikil, jalannya nanjak, jadi truknya cepat berhenti. Namanya, escape ramp. Jalur penyelamat! Drum tadi, percobaannya."
+ },
+ {
+  "no": 6,
+  "kode": "N6",
+  "pembicara": "narator",
+  "mulai": 42.464,
+  "akhir": 52.404,
+  "teks": "Tapi pas musim hujan, lumpur masuk ke sela-sela kerikil. Kerikilnya jadi keras, kayak jalan biasa. Pas dicoba lagi, drumnya lolos, terus nabrak kandang ayam Pak Kades!"
+ },
+ {
+  "no": 7,
+  "kode": "N7",
+  "pembicara": "narator",
+  "mulai": 52.754,
+  "akhir": 56.118,
+  "teks": "Pak Kades ngamuk. Minggu depan, jalannya mau dia bongkar!"
+ },
+ {
+  "no": 8,
+  "kode": "N8",
+  "pembicara": "narator",
+  "mulai": 56.468,
+  "akhir": 65.756,
+  "teks": "Pak Gimin langsung gali selokan, biar lumpurnya nggak masuk lagi. Terus kerikilnya dia cangkul biar empuk, sampai tangannya melepuh. Drumnya dicoba lagi. Ambles!"
+ },
+ {
+  "no": 9,
+  "kode": "N9",
+  "pembicara": "narator",
+  "mulai": 66.156,
+  "akhir": 70.323,
+  "teks": "Tapi Pak Kades skip, nggak mau lihat. Dia tetap manggil truk, buat ngangkut kerikilnya."
+ },
+ {
+  "no": 10,
+  "kode": "N10",
+  "pembicara": "narator",
+  "mulai": 70.823,
+  "akhir": 79.152,
+  "teks": "Truknya datang dari atas turunan. Tapi makin lama, makin kencang. Remnya blong! Padahal di bawah, anak-anak lagi nyebrang pulang sekolah."
+ },
+ {
+  "no": 11,
+  "kode": "N11",
+  "pembicara": "narator",
+  "mulai": 79.352,
+  "akhir": 83.189,
+  "teks": "Pak Gimin lari sambil ngibasin sarungnya, nyuruh sopirnya belok ke jalan buntu."
+ },
+ {
+  "no": 12,
+  "kode": "N12",
+  "pembicara": "narator",
+  "mulai": 83.369,
+  "akhir": 89.972,
+  "teks": "Truknya masuk. Kerikilnya muncrat, rodanya ambles, terus berhenti, dua meter dari ujung. Semua selamat!"
+ },
+ {
+  "no": 13,
+  "kode": "N13",
+  "pembicara": "narator",
+  "mulai": 90.422,
+  "akhir": 97.199,
+  "teks": "Plot twist! Truk yang mau ngebongkar jalannya, malah diselametin sama jalan itu. Aura Pak Kades, minus seribu!"
+ },
+ {
+  "no": 14,
+  "kode": "N14",
+  "pembicara": "narator",
+  "mulai": 97.799,
+  "akhir": 105.829,
+  "teks": "Besoknya, Pak Kades datang lagi. Bukan buat ngebongkar, tapi buat masang papan. Tulisannya, jalan ini buntu. Sengaja."
+ }
+]

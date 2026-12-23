@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tawar Diam — Lab Pasar</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#000}#c{position:fixed;inset:0;width:100%;height:100%}#ui{display:none}</style>
+</head><body><canvas id="c"></canvas><div id="ui"></div>
+<script src="../three.min.js"></script><script src="../sinematik.js"></script><script src="../rig3d.js"></script><script src="../joni3d.js"></script>
+<script src="../tokoh-seri3d.js"></script><script src="../gerak3d.js"></script><script src="../properti3d.js"></script><script src="../hewan3d.js"></script>
+<script src="../set-kampung3d.js"></script><script src="../keramaian3d.js"></script><script src="../suasana3d.js"></script>
+<script>
+/* LAB PASAR — kartu still: 0 wide pasar · 1 lapak panci (Pak Darto & penjual) · 2 Joni berkacamata di balik kardus · 3 close-up barang */
+(() => {
+  const T3 = THREE, V = T3.Vector3, P = Math.PI;
+  const R = new T3.WebGLRenderer({ canvas: document.getElementById("c"), antialias: false }); R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.shadowMap.enabled = true; R.shadowMap.type = T3.PCFSoftShadowMap; R.outputEncoding = T3.sRGBEncoding;
+  const scene = new T3.Scene(), camera = new T3.PerspectiveCamera(40, 9 / 16, 0.03, 700);
+  const ukur = () => { R.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }; addEventListener("resize", ukur); ukur();
+  const W = Suasana.buat(scene); const S = Sinematik(R, scene, camera, { bloom: 0.3, ambang: 1.4, ghost: 0, dof: 0, ao: 1, aoRadius: 0.08, aoKuat: 0.8, mblur: 0, vignette: 0.24, grain: 0.02, aberasi: 0, kontras: 1.05, saturasi: 1.12 });
+  const ps = SetKampung.pasar(scene, new V(0, 0, 0)); W.set("pagi", new V(0, 0, 0)); S.envDariLangit(W.sky);
+  const joni = Rig3D.buat("joni"), darto = Rig3D.buat("pak_darto"), jual = Rig3D.buat("warga_peci"); [joni, darto, jual].forEach((k) => scene.add(k.root));
+  Properti.kacamataHitam(joni);
+  const panci = Properti.panci(); scene.add(panci);
+  const ram = Keramaian.buat(scene, { pejalan: [{ tipe: "warga_caping", z: 1.2, x0: -8, x1: 8, arah: 1 }, { tipe: "warga_ibu_biru", z: 1.7, x0: -8, x1: 8, arah: -1, fase: 3 }, { tipe: "warga_sarung", z: 0.9, x0: -8, x1: 8, arah: -1, fase: 7 }, { tipe: "warga_ibu_ungu", z: 2.1, x0: -8, x1: 8, arah: 1, fase: 9 }, { tipe: "warga_topi", z: 1.5, x0: -8, x1: 8, arah: 1, fase: 13 }, { tipe: "warga_kakek", z: 2.4, x0: -8, x1: 8, arah: -1, fase: 16, gaya: "lesu" }],
+    pembeli: [{ tipe: "warga_ibu_coklat", pos: [3.0, -0.4], arah: P }, { tipe: "warga_pemuda", pos: [3.6, -0.5], arah: P - 0.3 }, { tipe: "mak_ijah", pos: [-3.4, -0.55], arah: P }, { tipe: "warga_ibu_biru", pos: [-2.8, -0.45], arah: P + 0.3 }, { tipe: "warga_peci", pos: [6.4, -0.75], arah: P }] });
+  function update(t) {
+    const i = Math.max(0, Math.min(3, Math.floor(t))), T = ps.titik;
+    Gerak.diam(darto, t, { asal: [T.lapakPanci.x + 0.15, T.lapakPanci.z + 0.25], arah: P - 0.35 }); darto.setEkspresiLangsung("licik");
+    Gerak.diam(jual, t, { asal: [T.penjualPanci.x, T.penjualPanci.z + 0.2], arah: 0.2 }); jual.setEkspresiLangsung(i === 1 ? "kaget" : "senang");
+    Gerak.diam(joni, t, { asal: [T.sembunyi.x, T.sembunyi.z - 0.45], arah: 0.5 }); joni.setEkspresiLangsung("curiga");
+    const pg = darto.posisi("tanganR"); panci.position.copy(pg).add(new V(0, -0.05, 0.1));
+    [joni, darto, jual].forEach((k) => k.update(t, 1 / 30)); ram.update(t);
+    const C = [[[1.5, 1.6, 4.5], [0, 0.9, -1.2], 28], [[1.1, 1.15, 1.25], [0.15, 1.0, -0.9], 32], [[-1.2, 0.9, 1.6], [-1.85, 0.9, -0.2], 34], [[-0.15, 1.2, -0.3], [0, 0.85, -1.3], 34]][i];
+    camera.position.fromArray(C[0]); camera.lookAt(new V().fromArray(C[1])); camera.fov = Sinematik.lensa(C[2]); camera.updateProjectionMatrix(); W.ikutiKamera(camera);
+    S.set({ fokus: 2, bukaan: 0, dof: 0, mblur: 0 }); S.render(t);
+  }
+  window.LabPasar = { update, render: update }; update(0.5);
+})();
+</script></body></html>

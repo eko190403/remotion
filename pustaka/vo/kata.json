@@ -1,0 +1,92 @@
+srt_content = """1
+00:00:00,100 --> 00:00:03,800
+Hari pertamamu resmi bekerja jadi juru tulis bajak laut.
+
+2
+00:00:04,100 --> 00:00:09,100
+Kamu kira, tugasmu cuma menghitung tumpukan emas, tapi kamu malah dikepung antrean klaim asuransi!
+
+3
+00:00:09,600 --> 00:00:14,300
+Di kapal ini, setiap bagian tubuh yang hilang saat tempur, ada tarif resminya.
+
+4
+00:00:14,700 --> 00:00:19,200
+Kehilangan satu mata diganti 100 keping perak,
+
+5
+00:00:19,400 --> 00:00:22,800
+sedangkan kaki putus, dihargai 600 keping!
+
+6
+00:00:23,300 --> 00:00:26,500
+Masalah dimulai saat kamu mengaudit pembukuan kapal.
+
+7
+00:00:26,900 --> 00:00:33,100
+Karena kas menipis akibat bayar asuransi, kamu terpaksa memotong setengah anggaran minuman rum untuk membeli mesiu.
+
+8
+00:00:33,600 --> 00:00:37,200
+Sang kapten ngamuk besar dan mau memecatmu saat itu juga!
+
+9
+00:00:37,700 --> 00:00:43,400
+Tapi di luar pertempuran, kekuasaan kapten ternyata kalah telak dibanding aturan demokrasi kapal.
+
+10
+00:00:43,900 --> 00:00:49,500
+Lewat rapat darurat, kamu menjelaskan kalau tanpa mesiu, mereka tidak bisa merampok.
+
+11
+00:00:49,800 --> 00:00:54,200
+Seluruh kru akhirnya kompak memilih memotong jatah rum,
+
+12
+00:00:54,400 --> 00:00:56,300
+dan kapten terpaksa patuh.
+
+13
+00:00:56,800 --> 00:01:00,600
+Selesai rapat, kamu turun memeriksa gudang makanan di bawah dek.
+
+14
+00:01:01,100 --> 00:01:05,000
+Begitu melihat kondisi aslinya dengan cahaya lilin,
+
+15
+00:01:05,300 --> 00:01:08,800
+kamu langsung memadamkan api dan pura-pura tidak lihat.
+
+16
+00:01:09,300 --> 00:01:13,200
+Saat berhasil mencegat kapal dagang berikutnya, kamu tidak ikut mengayunkan pedang.
+
+17
+00:01:13,600 --> 00:01:18,200
+Kamu justru naik ke dek musuh untuk menyita dokumen kargo biar rampasannya cepat dijual.
+
+18
+00:01:18,700 --> 00:01:23,900
+Gajimu memang berkali-kali lipat dari pekerja darat, dan asuransinya terjamin.
+
+19
+00:01:24,200 --> 00:01:28,400
+Tapi begitu Angkatan Laut menangkapmu, hukumannya cuma satu:
+
+20
+00:01:28,800 --> 00:01:30,800
+langsung digantung di pelabuhan!
+
+21
+00:01:31,300 --> 00:01:36,400
+Kalau kamu hidup di zaman itu, mending kerja aman jadi budak korporat di darat,
+
+22
+00:01:36,700 --> 00:01:39,300
+atau ambil risiko jadi akuntan bajak laut?"""
+
+with open("subtitle_bajak_laut.srt", "w", encoding="utf-8") as f:
+    f.write(srt_content)
+
+print("File subtitle.srt berhasil dibuat.")

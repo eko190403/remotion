@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kudis — Pembunuh Jutaan Pelaut</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: system-ui, Arial, sans-serif; }
+  #c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px; display: flex; gap: 8px; align-items: center; z-index: 50; background: linear-gradient(transparent, rgba(0,0,0,.7)); }
+  #ui button { font: 700 14px system-ui; padding: 8px 14px; border-radius: 10px; border: 0; background: #ffd400; cursor: pointer; }
+  #ui input { flex: 1; }
+  #ui span { color: #fff; font: 600 13px system-ui; min-width: 70px; text-align: right; }
+</style>
+</head><body>
+<canvas id="c"></canvas>
+<div id="ui"><button id="play" type="button">▶ Putar</button><input id="seek" type="range" min="0" max="70.69" step="0.05" value="0" aria-label="Posisi"><span id="time">0:00</span></div>
+<audio id="vo-narator" preload="auto" src="ElevenLabs_2026-11-18T13_55_25_Senandika - Young, Confident and Clear_pvc_s50_sim75_v4.mp3"></audio>
+<audio id="sfx-kudis" preload="auto" src="sfx-kudis.m4a"></audio>
+<script src="../three.min.js"></script>
+<script src="../aman-shorts.js"></script>
+<script src="../episode1-karakter-rig.js"></script>
+<script src="../karakter3d.js"></script>
+<script src="../kudis-kostum.js"></script>
+<script src="kudis.js"></script>
+</body></html>

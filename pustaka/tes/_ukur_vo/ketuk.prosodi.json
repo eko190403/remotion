@@ -1,0 +1,521 @@
+{
+ "ringkas": {
+  "nama": "ketuk",
+  "durasi": 116.9,
+  "kata": 274,
+  "kps": 2.34,
+  "nada_sd_semiton": 4.19,
+  "nada_rentang_p5_p95": 13.0,
+  "rentang_kalimat_rata": 7.7,
+  "tempo_kalimat_sd": 0.51,
+  "tempo_kalimat_min_max": [
+   1.5,
+   3.9
+  ],
+  "keras_kalimat_sd_dB": 12.87,
+  "jeda_n": 67,
+  "jeda_median": 0.24,
+  "jeda_p90": 0.44,
+  "jeda_gt_0_5": 6,
+  "akhir_turun_pct": 52.0,
+  "akhir_naik_pct": 18.0,
+  "kata_ditekan_pct": 5.5,
+  "contoh_tekan": [
+   "dia",
+   "itu",
+   "gendut.",
+   "Mau",
+   "gratis,",
+   "dia,",
+   "turun",
+   "dari",
+   "langit,",
+   "Di",
+   "dia",
+   "Dua",
+   "Itulah",
+   "bebek",
+   "Sarmin"
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Tiap sore dia ngasih makan lele pake ember biru.",
+   "dur": 3.52,
+   "kps": 2.56,
+   "rentang": 9.4,
+   "nada": -0.2,
+   "turunNaik": -3.8,
+   "dB": 69.0
+  },
+  {
+   "t": "Tapi kolamnya bukan punya dia, punya tetangga.",
+   "dur": 2.68,
+   "kps": 2.61,
+   "rentang": 7.2,
+   "nada": -0.0,
+   "turunNaik": 0.7,
+   "dB": 65.1
+  },
+  {
+   "t": "Jadi gini, di kampung itu ada aturan lama.",
+   "dur": 2.6,
+   "kps": 3.08,
+   "rentang": 10.2,
+   "nada": -0.2,
+   "turunNaik": -8.3,
+   "dB": 68.9
+  },
+  {
+   "t": "Ikan masuk kolam siapa punya yang punya kolam.",
+   "dur": 2.8,
+   "kps": 2.86,
+   "rentang": 8.2,
+   "nada": -0.1,
+   "turunNaik": -4.9,
+   "dB": 65.0
+  },
+  {
+   "t": "Hari pertama Pak Sarmin heran.",
+   "dur": 2.24,
+   "kps": 2.23,
+   "rentang": 10.3,
+   "nada": 2.1,
+   "turunNaik": -4.4,
+   "dB": 38.9
+  },
+  {
+   "t": "Lele saya kok dikasih makan orang?",
+   "dur": 2.18,
+   "kps": 2.75,
+   "rentang": 14.7,
+   "nada": -1.3,
+   "turunNaik": -4.7,
+   "dB": 49.5
+  },
+  {
+   "t": "Sebulan kemudian lelenya gendut-gendut.",
+   "dur": 2.54,
+   "kps": 1.57,
+   "rentang": 10.3,
+   "nada": -1.0,
+   "turunNaik": 7.7,
+   "dB": 68.1
+  },
+  {
+   "t": "Karung pelet Pak Sarmin awet, bebeknya ikut gendut.",
+   "dur": 2.92,
+   "kps": 2.74,
+   "rentang": 10.5,
+   "nada": 3.6,
+   "turunNaik": 2.1,
+   "dB": 66.8
+  },
+  {
+   "t": "Dan kolam dia sendiri dikuras.",
+   "dur": 2.0,
+   "kps": 2.5,
+   "rentang": 6.6,
+   "nada": -2.3,
+   "turunNaik": -0.7,
+   "dB": 67.7
+  },
+  {
+   "t": "Kosong, mau dilarang.",
+   "dur": 1.74,
+   "kps": 1.72,
+   "rentang": 6.6,
+   "nada": -0.9,
+   "turunNaik": -3.1,
+   "dB": 52.9
+  },
+  {
+   "t": "Nasi makan ikan, salahnya apa?",
+   "dur": 1.94,
+   "kps": 2.58,
+   "rentang": 10.8,
+   "nada": 7.3,
+   "turunNaik": 3.4,
+   "dB": 68.5
+  },
+  {
+   "t": "Mau diusir?",
+   "dur": 0.82,
+   "kps": 2.44,
+   "rentang": 10.2,
+   "nada": 0.0,
+   "turunNaik": -8.6,
+   "dB": 69.3
+  },
+  {
+   "t": "Pelet gratis, siapa nolak?",
+   "dur": 1.78,
+   "kps": 2.25,
+   "rentang": 7.1,
+   "nada": 11.9,
+   "turunNaik": 4.2,
+   "dB": 66.7
+  },
+  {
+   "t": "Tukang galon lewat, ngeliat kolam kosong, nahan ketawa.",
+   "dur": 3.26,
+   "kps": 2.45,
+   "rentang": 8.6,
+   "nada": 0.1,
+   "turunNaik": -5.2,
+   "dB": 66.8
+  },
+  {
+   "t": "Nunggu ikan turun dari langit, Mas.",
+   "dur": 1.66,
+   "kps": 3.61,
+   "rentang": 6.4,
+   "nada": 3.2,
+   "turunNaik": 3.2,
+   "dB": 61.6
+  },
+  {
+   "t": "Besoknya Pak Sarmin ngasih makan duluan, biar lelenya kenyang.",
+   "dur": 3.26,
+   "kps": 2.76,
+   "rentang": 9.4,
+   "nada": -0.5,
+   "turunNaik": -2.1,
+   "dB": 71.5
+  },
+  {
+   "t": "Sorenya dia ngetuk ember tiga kali.",
+   "dur": 2.08,
+   "kps": 2.88,
+   "rentang": 7.7,
+   "nada": 0.1,
+   "turunNaik": 3.4,
+   "dB": 70.5
+  },
+  {
+   "t": "Kenyang, tapi lelenya tetap datang.",
+   "dur": 2.12,
+   "kps": 2.36,
+   "rentang": 9.8,
+   "nada": 3.2,
+   "turunNaik": -4.7,
+   "dB": 65.4
+  },
+  {
+   "t": "Lama-lama dia lewat aja, lelenya ngikutin.",
+   "dur": 2.9,
+   "kps": 2.07,
+   "rentang": 10.7,
+   "nada": 2.6,
+   "turunNaik": -1.5,
+   "dB": 70.6
+  },
+  {
+   "t": "Tukang galon ketawa lagi.",
+   "dur": 1.44,
+   "kps": 2.78,
+   "rentang": 10.1,
+   "nada": -2.0,
+   "turunNaik": -7.4,
+   "dB": 63.8
+  },
+  {
+   "t": "Lelenya lebih kenal dia, Pak.",
+   "dur": 1.52,
+   "kps": 3.29,
+   "rentang": 7.5,
+   "nada": 2.7,
+   "turunNaik": 8.5,
+   "dB": 76.9
+  },
+  {
+   "t": "Suatu malam Pak Sarmin ngintip dari jendela.",
+   "dur": 2.64,
+   "kps": 2.65,
+   "rentang": 7.8,
+   "nada": -0.5,
+   "turunNaik": -3.8,
+   "dB": 71.9
+  },
+  {
+   "t": "Jam dua, ketiduran.",
+   "dur": 1.9,
+   "kps": 1.58,
+   "rentang": 8.4,
+   "nada": -2.1,
+   "turunNaik": -4.5,
+   "dB": 60.6
+  },
+  {
+   "t": "Paginya, kolam dia digali makin dalam.",
+   "dur": 2.16,
+   "kps": 2.78,
+   "rentang": 6.9,
+   "nada": -1.1,
+   "turunNaik": -2.2,
+   "dB": 72.4
+  },
+  {
+   "t": "Dan bebek Pak Sarmin tidur di pinggirnya.",
+   "dur": 2.3,
+   "kps": 3.04,
+   "rentang": 8.3,
+   "nada": -2.1,
+   "turunNaik": -3.6,
+   "dB": 66.5
+  },
+  {
+   "t": "Pak Sarmin nyerah.",
+   "dur": 1.14,
+   "kps": 2.63,
+   "rentang": 3.2,
+   "nada": -2.2,
+   "turunNaik": -0.4,
+   "dB": 17.1
+  },
+  {
+   "t": "Yaudah, cuma dikasih makan.",
+   "dur": 1.68,
+   "kps": 2.38,
+   "rentang": 4.1,
+   "nada": -3.6,
+   "turunNaik": -1.7,
+   "dB": 58.9
+  },
+  {
+   "t": "Bulan depan juga saya panen.",
+   "dur": 1.68,
+   "kps": 2.98,
+   "rentang": 8.6,
+   "nada": -3.8,
+   "turunNaik": -2.6,
+   "dB": 27.2
+  },
+  {
+   "t": "Seminggu sebelum panen, kali meluap.",
+   "dur": 2.24,
+   "kps": 2.23,
+   "rentang": 5.7,
+   "nada": 0.2,
+   "turunNaik": -4.5,
+   "dB": 72.4
+  },
+  {
+   "t": "Kayak tiap tahun.",
+   "dur": 0.8,
+   "kps": 3.75,
+   "rentang": 5.2,
+   "nada": 3.2,
+   "turunNaik": -0.7,
+   "dB": 69.4
+  },
+  {
+   "t": "Paginya, dua kolam jadi satu.",
+   "dur": 1.92,
+   "kps": 2.6,
+   "rentang": 6.4,
+   "nada": -0.3,
+   "turunNaik": -3.1,
+   "dB": 71.4
+  },
+  {
+   "t": "Pak Sarmin ngetuk ember.",
+   "dur": 1.48,
+   "kps": 2.7,
+   "rentang": 5.5,
+   "nada": -1.9,
+   "turunNaik": -1.4,
+   "dB": 60.3
+  },
+  {
+   "t": "Diem.",
+   "dur": 0.5,
+   "kps": 2.0,
+   "rentang": 2.3,
+   "nada": -3.2,
+   "turunNaik": -0.4,
+   "dB": 58.7
+  },
+  {
+   "t": "Dia ngetuk tiga kali.",
+   "dur": 1.04,
+   "kps": 3.85,
+   "rentang": 4.9,
+   "nada": 1.9,
+   "turunNaik": -0.1,
+   "dB": 73.8
+  },
+  {
+   "t": "Airnya langsung bergolak.",
+   "dur": 1.32,
+   "kps": 2.27,
+   "rentang": 7.2,
+   "nada": 1.1,
+   "turunNaik": -3.9,
+   "dB": 70.8
+  },
+  {
+   "t": "Banjir surut.",
+   "dur": 0.76,
+   "kps": 2.63,
+   "rentang": 5.7,
+   "nada": -0.8,
+   "turunNaik": -5.0,
+   "dB": 73.8
+  },
+  {
+   "t": "Kolam Pak Sarmin sepi.",
+   "dur": 1.52,
+   "kps": 2.63,
+   "rentang": 5.3,
+   "nada": -1.1,
+   "turunNaik": 4.8,
+   "dB": 68.1
+  },
+  {
+   "t": "Kolam dia penuh lele.",
+   "dur": 1.38,
+   "kps": 2.9,
+   "rentang": 7.6,
+   "nada": -2.4,
+   "turunNaik": -1.6,
+   "dB": 68.1
+  },
+  {
+   "t": "Beneran turun dari langit, Mas.",
+   "dur": 1.64,
+   "kps": 3.05,
+   "rentang": 8.2,
+   "nada": 8.4,
+   "turunNaik": 10.9,
+   "dB": 76.3
+  },
+  {
+   "t": "Dia senyum.",
+   "dur": 1.32,
+   "kps": 1.52,
+   "rentang": 7.6,
+   "nada": -2.0,
+   "turunNaik": -3.3,
+   "dB": 16.1
+  },
+  {
+   "t": "Di tangannya, ember biru.",
+   "dur": 1.64,
+   "kps": 2.44,
+   "rentang": 6.7,
+   "nada": -1.8,
+   "turunNaik": -0.5,
+   "dB": 67.2
+  },
+  {
+   "t": "Konon, ikan bisa diajari bunyi.",
+   "dur": 1.86,
+   "kps": 2.69,
+   "rentang": 6.9,
+   "nada": -1.0,
+   "turunNaik": 0.9,
+   "dB": 74.0
+  },
+  {
+   "t": "Tiap habis ketukan dikasih makan, ketukannya jadi panggilan.",
+   "dur": 2.9,
+   "kps": 2.76,
+   "rentang": 7.4,
+   "nada": 0.1,
+   "turunNaik": -1.3,
+   "dB": 72.2
+  },
+  {
+   "t": "Di Jepang, ikan laut dipanggil pulang pakai bunyi.",
+   "dur": 2.6,
+   "kps": 3.08,
+   "rentang": 7.0,
+   "nada": 0.7,
+   "turunNaik": 0.5,
+   "dB": 70.8
+  },
+  {
+   "t": "Kolam dia dikuras dan digali.",
+   "dur": 1.54,
+   "kps": 3.25,
+   "rentang": 7.7,
+   "nada": 0.2,
+   "turunNaik": -5.6,
+   "dB": 75.4
+  },
+  {
+   "t": "Biar lelenya gak balik.",
+   "dur": 1.1,
+   "kps": 3.64,
+   "rentang": 3.3,
+   "nada": -2.2,
+   "turunNaik": 1.2,
+   "dB": 72.8
+  },
+  {
+   "t": "Dua ribu lele ikut pindah.",
+   "dur": 1.46,
+   "kps": 3.42,
+   "rentang": 6.8,
+   "nada": 0.0,
+   "turunNaik": -4.1,
+   "dB": 72.3
+  },
+  {
+   "t": "Lima juta sekali banjir.",
+   "dur": 1.7,
+   "kps": 2.35,
+   "rentang": 12.8,
+   "nada": -0.9,
+   "turunNaik": -8.4,
+   "dB": 68.9
+  },
+  {
+   "t": "Modalnya segenggam pelet tiap sore.",
+   "dur": 2.1,
+   "kps": 2.38,
+   "rentang": 5.9,
+   "nada": -1.7,
+   "turunNaik": 1.8,
+   "dB": 69.6
+  },
+  {
+   "t": "Itulah kenapa dia cuma ngasih makan lele tetangga.",
+   "dur": 2.56,
+   "kps": 3.12,
+   "rentang": 8.5,
+   "nada": -1.2,
+   "turunNaik": -10.2,
+   "dB": 72.6
+  },
+  {
+   "t": "Yang dia cicil, lelenya.",
+   "dur": 1.86,
+   "kps": 2.15,
+   "rentang": 7.1,
+   "nada": -1.9,
+   "turunNaik": 0.9,
+   "dB": 62.6
+  },
+  {
+   "t": "Oh iya, bebek Pak Sarmin juga ikut pindah.",
+   "dur": 2.28,
+   "kps": 3.51,
+   "rentang": 10.2,
+   "nada": 1.6,
+   "turunNaik": -5.0,
+   "dB": 70.4
+  },
+  {
+   "t": "Bebeknya hafal tiga ketukan.",
+   "dur": 1.4,
+   "kps": 2.86,
+   "rentang": 7.4,
+   "nada": -0.9,
+   "turunNaik": -3.7,
+   "dB": 71.9
+  }
+ ],
+ "teks": "Tiap sore dia ngasih makan lele pake ember biru. Tapi kolamnya bukan punya dia, punya tetangga. Jadi gini, di kampung itu ada aturan lama. Ikan masuk kolam siapa punya yang punya kolam. Hari pertama Pak Sarmin heran. Lele saya kok dikasih makan orang? Sebulan kemudian lelenya gendut-gendut. Karung pelet Pak Sarmin awet, bebeknya ikut gendut. Dan kolam dia sendiri dikuras. Kosong, mau dilarang. Nasi makan ikan, salahnya apa? Mau diusir? Pelet gratis, siapa nolak? Tukang galon lewat, ngeliat kolam kosong, nahan ketawa. Nunggu ikan turun dari langit, Mas. Besoknya Pak Sarmin ngasih makan duluan, biar lelenya kenyang. Sorenya dia ngetuk ember tiga kali. Kenyang, tapi lelenya tetap datang. Lama-lama dia lewat aja, lelenya ngikutin. Tukang galon ketawa lagi. Lelenya lebih kenal dia, Pak. Suatu malam Pak Sarmin ngintip dari jendela. Jam dua, ketiduran. Paginya, kolam dia digali makin dalam. Dan bebek Pak Sarmin tidur di pinggirnya. Pak Sarmin nyerah. Yaudah, cuma dikasih makan. Bulan depan juga saya panen. Seminggu sebelum panen, kali meluap. Kayak tiap tahun. Paginya, dua kolam jadi satu. Pak Sarmin ngetuk ember. Diem. Dia ngetuk tiga kali. Airnya langsung bergolak. Banjir surut. Kolam Pak Sarmin sepi. Kolam dia penuh lele. Beneran turun dari langit, Mas. Dia senyum. Di tangannya, ember biru. Konon, ikan bisa diajari bunyi. Tiap habis ketukan dikasih makan, ketukannya jadi panggilan. Di Jepang, ikan laut dipanggil pulang pakai bunyi. Kolam dia dikuras dan digali. Biar lelenya gak balik. Dua ribu lele ikut pindah. Lima juta sekali banjir. Modalnya segenggam pelet tiap sore. Itulah kenapa dia cuma ngasih makan lele tetangga. Yang dia cicil, lelenya. Oh iya, bebek Pak Sarmin juga ikut pindah. Bebeknya hafal tiga ketukan."
+}

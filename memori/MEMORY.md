@@ -1,0 +1,88 @@
+- [ATURAN KONTEN BARU](aturan-konten-baru.md) — 19 Des: WAJIB baca tes/ATURAN_KONTEN.md sebelum konten apa pun; mengalahkan pedoman lama bila bentrok
+- [Bahasa Indonesia](bahasa-indonesia.md) — selalu balas dalam Bahasa Indonesia
+- [Render tunggu perintah](render-tunggu-perintah.md) — jangan render MP4 sebelum user menyuruh
+- [Gaya konten Shorts](gaya-konten-shorts.md) — nada cerah & bikin kagum (bukan kuliah), wajib aman-shorts.js
+- [Aset pakai ulang](aset-pakai-ulang.md) — pakai ulang tokoh/lingkungan/alat yang sudah ada, bangun baru hanya jika perlu
+- [Figuran kecil di adegan tinggi](figuran-ketinggian-kecil.md) — tokoh di ketinggian: warga di bawah wajib tampak kecil
+- [Struktur folder konten](struktur-folder-konten.md) — file khusus konten di foldernya, pustaka bersama di folder utama
+- [Kualitas sinematik](kualitas-sinematik.md) — konten baru wajib 3D sinematik via sinematik.js, cek still pakai cuplik.js
+- [Musik dibuat Claude](musik-dibuat-claude.md) — BGM sintetis oleh Claude; SFX unduhan CC0 via sfx-unduhan/bank-sfx.js; user hanya VO
+- [Alur matang](alur-matang.md) — gerak per karakter dulu, naskah & kamera matang, persetujuan tiap tahap
+- [Wajah penutur](kamera-wajah-bicara.md) — tokoh yang bicara wajib terlihat wajahnya, jangan dari belakang
+- [Tanpa blur](tanpa-blur.md) — default dof/mblur/aberasi 0; 7 Des: blur boleh bila memang perlu, ringan & per shot
+- [Naskah tersampaikan](naskah-tersampaikan.md) — naskah utuh, tak ada beat ke-skip; tiap pindah lokasi wajib jembatan visual (jalan/tangga/bawa barang)
+- [Suasana ikut naskah](suasana-ikut-naskah.md) — dasar cerah, tapi cahaya/warna/musik ikut mood beat: murung ya murung, sedih ya sedih
+- [Satu file render](satu-file-render.md) — 1 MP4 siap upload, standar 1080p 60 fps (bukan 2K, terlalu lama)
+- [Sudut kamera ikut emosi](sudut-kamera-emosi.md) — low-angle hanya tokoh unggul; default eye-level; high-angle tokoh kalah
+- [Channel Akal Si Joni](channel-akal-si-joni.md) — handle @AkalSiJoni, watermark otomatis di aman-shorts.js
+- [Durasi maksimal](durasi-maksimal.md) — aturan terbaru 22 Des: maksimal 2:10 (130 dtk); jangan pangkas kalimat penjelas demi angka
+- [Gaya komik](gaya-komik.md) — gaya wajib "Komik Kampung": gaya-komik.js + rincian3d.js + efek-komik.js (disetujui user)
+- [Selalu berkembang](selalu-berkembang.md) — tiap konten 1 hal baru + 1 perbaikan, catat di JURNAL_BERKEMBANG.md
+- [Sistem adegan](sistem-adegan.md) — konten baru wajib kerangka-adegan.js + cek-kamera.js sebelum cuplik
+- [Lokasi proyek](lokasi-proyek.md) — pustaka & pedoman di pedoman-video/pustaka/tes
+- [Tokoh bervariasi](tokoh-default-joni.md) — jangan melulu Joni/Mak Ijah/Darto; buat tokoh baru atau pakai tokoh lain, Joni tak wajib tampil; usulkan pemeran segar sebelum naskah
+- [Formula akal kampung](formula-akal-kampung.md) — jalur utama "Kenapa … justru …?" akal aneh tapi cerdas; bukan kewajiban mutlak
+- [Naskah minimal 9](naskah-minimal-8.md) — nilai naskah jujur x/10, produksi hanya jika ≥9 (dinaikkan dari 8 pada 7 Des)
+- [Pose tangan benar](pose-tangan-benar.md) — pegang benda pakai genggamBatang/TanganX.telapak, bukan IK polos; kaki rok di bibir rok
+- [SFX hemat](sfx-hemat.md) — satu-satunya aturan jumlah SFX: hanya aksi penting (±20–30 per 80 dtk), ±6 dB di bawah VO
+- [Mulut ikut VO](mulut-ikut-vo.md) — lipsinkron3d.js + amplop VO; ekspresi sesuai kalimat
+- [Kamera gaya siasat](kamera-gaya-siasat.md) — eye-level frontal ±50mm, medium/full, push-in pelan; pakai K.potret/K.frontal
+- [Cerita & ekspresi utuh](cerita-ekspresi-utuh.md) — cerita tak boleh terpotong/skip; ekspresi sedih/kaget, mulut & suara wajib sesuai beat
+- [Gaya naskah Jadi Gini](gaya-naskah-jadi-gini.md) — 10 Des: salah satu pola, tidak wajib lagi; tutur ala @jadi_gini_ya + visual tenang (subtitle tanpa kotak, shot lebar/rendah, push-in hemat); REFERENSI_JADI_GINI.md
+- [Hasil Lampu Botol](hasil-lampu-botol.md) — 93,7k per 16 Des, tetap nonton 87,4% (kini runner-up)
+- [Hasil Truk Amblas](hasil-truk-amblas.md) — 19 Des: 130,5 rb YT (terlaris) + 1,6 jt IG + 1,6 jt TikTok; 93,4% masih nonton di dtk 30; gelombang kedua hari ke-5–7; hook kempesin ban sendiri
+- [Ikuti referensi jutaan](ikuti-referensi-jutaan.md) — jangan karang CTA/seri/pancingan komentar; tiru pola video jutaan views
+- [Ikuti Jadi Gini total](ikuti-jadi-gini-total.md) — gaya dasar: kamera meluncur, subtitle 2 kata, ikon kecil, tanpa pil, musik ±9 dB; boleh disesuaikan bila cerita butuh
+- [Jangan ulang angle sama](jangan-ulang-angle-sama.md) — benda sama maks 1 shot per kalimat; visualkan isi kalimat; kamera referensi boleh dilonggarkan
+- [Aset unduhan CC0](aset-unduhan-cc0.md) — SFX & VFX boleh diunduh (CC0); cek tekstur-vfx.js & bank-sfx.js sebelum bikin efek dari nol
+- [Logika fisik adegan](logika-fisik-adegan.md) — pukulan wajib kena sasaran, kaca ditembus wajib pecah, kepala tak tertutup set/VFX; cek tiap shot aksi
+- [Aksi utuh, bukan montase](aksi-utuh-bukan-montase.md) — tendangan/tangkapan wajib terlihat sebab→akibat; "5 kali" = 1–2 aksi jelas + efek + teks
+- [Format baku channel](format-baku-channel.md) — 9 Des DIKUNCI: akal uang & barang, judul tanpa nama, orang biasa berganti, 1 video/2 hari; FORMAT_CHANNEL.md
+- [Video bola tanpa uang](video-bola-tanpa-uang.md) — 23 Des: konten bola/rivalitas fokus bola, uang cuma penutup (piala + hadiah); aturan akal uang hanya video bisnis
+- [Analisis penuh dulu](analisis-penuh-dulu.md) — gerbang analisis 7 langkah FORMAT_CHANNEL.md; 23 Des: teknik sudah dipakai channel lain boleh asal ori (cek duplikat buat membedakan)
+- [Variasi cerita](variasi-cerita.md) — 9–10 Des: jangan ulang kerangka/ending; mekanisme twist & bukti 5 video terakhir dilarang (bank di BEDAH_REFERENSI_LENGKAP.md); 19 Des: H11 taruhan <15 dtk tapi bentuknya wajib ganti-ganti
+- [Naskah penasaran](naskah-penasaran.md) — 10 Des: wajib 5 uji (Uji Tebak dll) di NASKAH_PENASARAN.md; pola A–E bergiliran
+- [VO ekspresi](vo-ekspresi.md) — 10 Des: tempo 2,3+ kata/dtk, minim jeda/bisikan, ujung turun; uji ukur-vo.py (VO_EKSPRESI.md)
+- [Aset & suasana](aset-suasana.md) — 10 Des: katalog aset/cahaya/dunia penjelas di ASET_KEBUTUHAN.md; ukur video via tangkap-analisis.js + bedah.py
+- [Tempo Siasat](tempo-santai-siasat.md) — 22 Des DIGANTI: ikut Siasat, potongan rata 2–3 dtk (±35–48 shot/100 dtk), shot panjang 9–16 dtk hanya saat aksi berlanjut
+- [Naskah rasa Siasat](naskah-rasa-siasat.md) — 14 Des: tak viral karena naskah; ≥2 keanehan diejek, trik disembunyikan sampai bukti visual publik, ending kalimat tokoh mengikat balik
+- [Tonton video](tonton-video.md) — nilai MP4 wajib lewat tonton.js (cuplikan rapat, gerak, suara, kata); Claude tak bisa menonton langsung
+- [Naskah sendiri user](naskah-sendiri-user.md) — naskah tulisan user dipakai apa adanya; format channel & batas nilai 9 tak berlaku
+- [Hasil Mirip Mantan](hasil-mirip-mantan.md) — 16 Des: ±3k views, cuma 25% tetap nonton; hook insert kopi + tema kantor/mantan gagal
+- [three lama localToWorld](three-lama-localtoworld.md) — updateMatrixWorld(true) dulu sebelum localToWorld; lampu SuasanaWaktu baru menyinari sejak 16 Des
+- [Aturan hook](aturan-hook.md) — 16 Des: HOOK.md H1–H10 wajib; frame 0 tokoh berbuat aneh + terang + kalimat paradoks; cek-hook.py vs Lampu Botol sebelum render
+- [Ketuk Ember](ketuk-ember.md) — 17 Des: diupload, 32 rb/13,5 jam, tetap nonton 80,7%, suka 2,3%, melandai sejak jam ke-6
+- [Aset sempurna](aset-sempurna.md) — 16 Des: tak boleh ada aset bolong/jelek walau latar; rumah pakai rapi:true; cek tiap aset dari banyak sudut
+- [Telur Ngambang](telur-ngambang.md) — 19 Des: 22,7 rb/22 jam, tetap nonton 75,2% (angka 50% dulu salah hitung), masih nonton di dtk 30 cuma 65,3%, suka 1,3%; tak dilewati ÷ penayangan ≠ tetap menonton
+- [Link file lengkap](link-file-lengkap.md) — link ke user wajib path lengkap + nama file VO unik per konten (17 Des link salah buang kuota VO)
+- [Cek tangan tembus](cek-tangan-tembus.md) — cek-kamera N=6 + cek-tembus-rapat.js (verteks tubuh vs benda) sebelum minta persetujuan; lalu lihat still besar
+- [Akal bukan licik](akal-bukan-licik.md) — 17 Des: akal tak boleh merugikan/menipu orang lain; uji 'korban merasa dicurangi?'
+- [Sistem pemeriksaan](sistem-pemeriksaan.md) — PEMERIKSAAN.md induk; 22 Des rubrik naskah B2 + cek-naskah.py disesuaikan format 10 bagian (angka ≤2 dll dihapus)
+- [Suasana/vibe](suasana-vibe.md) — 18 Des: video kurang vibe; wajib SUASANA.md + ukur-suasana.py (terang 85–110, ≥3 suasana, palet per lokasi)
+- [Target 1 jt](target-1jt.md) — 22 Des TERCAPAI di YT (Kiper Diam 1,1 jt); Siasat 8 dari 31 ≥1 jt; jangan janji hasil
+- [Bayangan mati di kerangka](bayangan-mati-kerangka.md) — 19 Des: konten baru nyalakan shadowMap sendiri + ao 0; kerangka bersama belum diubah
+- [Kiper Diam](kiper-diam.md) — 22 Des: YT 1,1 jt (pertama tembus 1 jt), judul pola "Semua X, Cuma Y yang…" sama dgn Truk Amblas; tetap nonton 85,6%
+- [Render cek cepat](render-cek-cepat.md) — 19 Des: cek = 30 fps 720p via rekam-cek.js (±2 mnt); final: `--final` (1080p60, RTX)
+- [Dinamika suara](dinamika-suara.md) — 22 Des DIGANTI: ikut Siasat, −14 LUFS, LRA 2–4 LU, VO penuh; jangan `dinamika: true` lagi
+- [Rumput depan kamera](rumput-depan-kamera.md) — 19 Des: `depan: "rumput"` ikut jalan bersama kamera; jangan di shot kamera bergerak
+- [Jalan Buntu](jalan-buntu.md) — V2 (tes/Jalan Buntu V2): 56 potongan + audio jadi, tokoh baru; render cek jadi, menunggu perintah render final
+- [Siasat Desember](siasat-desember.md) — 22 Des: sejak 6 Des 7/13 video ≥1 jt (durian 5,3 jt); rumus Gen 3 kronik modal→uang, tanpa kuliah; bedah di BEDAH_REFERENSI_LENGKAP.md
+- [Alpukat Gundul](alpukat-gundul.md) — 23 Des: IG 6,2 jt, semua platform >1 jt kecuali YT (±1,7 rb); user mau konten berikut sejenis → [[mangga-muda]]
+- [Ragam tokoh](ragam-tokoh.md) — 19 Des: 20 tokoh baru DISETUJUI (warga-baru3d.js / gaya-tokoh3d.js); tokoh jangan cuma beda warna baju + kumis
+- [Format naskah](format-naskah.md) — 23 Des PATOKAN UTAMA: semua naskah & konten wajib 10 bagian FORMAT_NASKAH.md persis; cocokkan sebelum diserahkan
+- [Format daftar adegan](format-daftar-adegan.md) — 23 Des PATOKAN UTAMA: templat FORMAT_DAFTAR_ADEGAN.md persis (kepala 3 baris, kamera per baris, ATURAN KAMERA, ±2–2,5 dtk)
+
+- [Wajah utama cantik](wajah-utama-cantik.md) — 19 Des: tokoh utama perempuan wajib cantik & simetris; opsi `ayu`, cek LabMuka.html dulu
+- [Nol Kill](nol-kill.md) — 20 Des: parodi ML (backdoor); 22 Des sudah upload, 105 rb YT
+- [Jangan Rush](jangan-rush.md) — 21 Des: gamer + telur asin; final jangan_rush_final.mp4 SELESAI (113,5 dtk); thumbnail jadi 22 Des, judul belum, belum ada kabar upload
+- [Kata viral Gen Z](kata-viral-genz.md) — 21 Des: semua naskah wajib ±4–6 kata viral Gen Z di momen pas; bukan di mulut bapak-bapak & penjelasan sains
+- [Air Hujan](air-hujan.md) — 23 Des: final dirender ulang (es/pena/buku + 27a bergerak) SELESAI, 0 statis; menunggu kabar upload
+- [Hook jangan jual barang](hook-jangan-jual-barang.md) — 22 Des: pengorbanan di hook jangan melulu menjual barang; ganti bentuk (waktu, ruang, harga diri)
+- [Bedah 3 channel](bedah-3-channel.md) — 22 Des: Katanya/Asal Mula/Anatomi, 28 video jutaan, BEDAH_3_CHANNEL_JUTAAN.md draf; transkrip menunggu blokir YouTube
+- [Got Ijo](got-ijo.md) — 23 Des: final + thumbnail + judul (JUDUL_UPLOAD.md) jadi; menunggu kabar upload
+- [Lebah Melon](lebah-melon.md) — 23 Des: final lebah_melon_final.mp4 SELESAI (139,97 dtk); judul/thumbnail belum
+- [Penalti Tarkam](penalti-tarkam.md) — 23 Des: v13 (duel Lio vs Bang Ronal, 30 jt + sapi) + efek aksi; final penalti_tarkam_final.mp4 SELESAI (109,6 dtk); judul/thumbnail belum
+- [Tembus nol toleransi](tembus-nol-toleransi.md) — 22 Des: sisa tembus "wajar" tetap diperbaiki; batas jangkau & kepala tokoh chibi
+- [Sepatu Kuning](sepatu-kuning.md) — 23 Des: naskah v5 final + aset/gerak/daftar adegan jadi; menunggu VO user, lalu kunci waktu
+- [Mangga Muda](mangga-muda.md) — 23 Des: jenis Alpukat Gundul, buang 15.000 mangga muda; audio + render cek 1 jadi; final + thumbnail + judul (JUDUL_UPLOAD.md) jadi; menunggu kabar upload
+- [Pohon Dikuliti](pohon-dikuliti.md) — 23 Des: jenis Alpukat Gundul, kelengkeng dikerat, diusir bapak; VO 128,4 dtk; daftar adegan disetujui; PLAN_STILL v1 menunggu persetujuan

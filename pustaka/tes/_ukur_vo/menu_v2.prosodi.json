@@ -1,0 +1,379 @@
+{
+ "ringkas": {
+  "nama": "menu_v2",
+  "durasi": 88.6,
+  "kata": 184,
+  "kps": 2.08,
+  "nada_sd_semiton": 4.3,
+  "nada_rentang_p5_p95": 13.6,
+  "rentang_kalimat_rata": 10.0,
+  "tempo_kalimat_sd": 0.57,
+  "tempo_kalimat_min_max": [
+   1.4,
+   4.3
+  ],
+  "keras_kalimat_sd_dB": 3.32,
+  "jeda_n": 56,
+  "jeda_median": 0.27,
+  "jeda_p90": 0.46,
+  "jeda_gt_0_5": 3,
+  "akhir_turun_pct": 46.0,
+  "akhir_naik_pct": 26.0,
+  "kata_ditekan_pct": 0.0,
+  "contoh_tekan": []
+ },
+ "kalimat": [
+  {
+   "t": "Menu ini nggak pernah dibeli siapapun.",
+   "dur": 2.4,
+   "kps": 2.5,
+   "rentang": 9.1,
+   "nada": -0.9,
+   "turunNaik": -6.6,
+   "dB": 72.8
+  },
+  {
+   "t": "Tapi tiap dihapus, gerobaknya sepi.",
+   "dur": 2.32,
+   "kps": 2.16,
+   "rentang": 9.5,
+   "nada": -1.1,
+   "turunNaik": 1.0,
+   "dB": 66.0
+  },
+  {
+   "t": "Laras bantu bapak jualan STH depan sekolah.",
+   "dur": 2.4,
+   "kps": 2.92,
+   "rentang": 8.1,
+   "nada": -1.6,
+   "turunNaik": -10.9,
+   "dB": 71.9
+  },
+  {
+   "t": "Kecil 3000, jumbo 6000.",
+   "dur": 2.04,
+   "kps": 1.96,
+   "rentang": 13.0,
+   "nada": -2.2,
+   "turunNaik": -13.6,
+   "dB": 74.7
+  },
+  {
+   "t": "Hampir semua pilih kecil.",
+   "dur": 1.54,
+   "kps": 2.6,
+   "rentang": 7.5,
+   "nada": 0.0,
+   "turunNaik": -4.3,
+   "dB": 75.1
+  },
+  {
+   "t": "Gula naik, kaleng uang makin tipis.",
+   "dur": 2.44,
+   "kps": 2.46,
+   "rentang": 7.1,
+   "nada": 2.0,
+   "turunNaik": 10.2,
+   "dB": 70.0
+  },
+  {
+   "t": "Kata bapak, kalau akhir bulan masih begini,",
+   "dur": 2.32,
+   "kps": 3.02,
+   "rentang": 9.2,
+   "nada": -2.4,
+   "turunNaik": 12.9,
+   "dB": 72.4
+  },
+  {
+   "t": "gerobaknya dijual.",
+   "dur": 0.98,
+   "kps": 2.04,
+   "rentang": 7.1,
+   "nada": -2.5,
+   "turunNaik": -0.9,
+   "dB": 75.6
+  },
+  {
+   "t": "Malamnya, Laras nambah satu baris.",
+   "dur": 2.34,
+   "kps": 2.14,
+   "rentang": 8.7,
+   "nada": -2.0,
+   "turunNaik": -1.1,
+   "dB": 71.5
+  },
+  {
+   "t": "Sedang, 5500.",
+   "dur": 1.44,
+   "kps": 1.39,
+   "rentang": 10.7,
+   "nada": -0.8,
+   "turunNaik": -0.2,
+   "dB": 76.7
+  },
+  {
+   "t": "Gelasnya cuma satu, buat pajangan.",
+   "dur": 2.12,
+   "kps": 2.36,
+   "rentang": 8.1,
+   "nada": 1.5,
+   "turunNaik": -3.2,
+   "dB": 72.2
+  },
+  {
+   "t": "Bang Ucok, penjual seberang, ngakak.",
+   "dur": 2.0,
+   "kps": 2.5,
+   "rentang": 9.0,
+   "nada": -1.5,
+   "turunNaik": -0.6,
+   "dB": 69.2
+  },
+  {
+   "t": "Beda gopek sama jumbo, siapa yang mau?",
+   "dur": 2.72,
+   "kps": 2.57,
+   "rentang": 8.1,
+   "nada": 3.0,
+   "turunNaik": 7.0,
+   "dB": 71.3
+  },
+  {
+   "t": "Besoknya jumbo laris, sedang 0.",
+   "dur": 3.18,
+   "kps": 1.57,
+   "rentang": 12.6,
+   "nada": 1.9,
+   "turunNaik": -2.5,
+   "dB": 70.6
+  },
+  {
+   "t": "Kata bapak, kebetulan lagi panas.",
+   "dur": 2.12,
+   "kps": 2.36,
+   "rentang": 8.3,
+   "nada": -2.1,
+   "turunNaik": 4.4,
+   "dB": 70.2
+  },
+  {
+   "t": "Baris tengah dihapus, semua balik beli kecil.",
+   "dur": 2.62,
+   "kps": 2.67,
+   "rentang": 12.8,
+   "nada": -0.3,
+   "turunNaik": -6.6,
+   "dB": 72.7
+  },
+  {
+   "t": "Ditulis lagi, jumbo laris lagi.",
+   "dur": 2.08,
+   "kps": 2.4,
+   "rentang": 9.7,
+   "nada": 1.7,
+   "turunNaik": 3.2,
+   "dB": 73.4
+  },
+  {
+   "t": "Tiga hari, panasnya sama.",
+   "dur": 1.66,
+   "kps": 2.41,
+   "rentang": 8.8,
+   "nada": 3.1,
+   "turunNaik": 2.5,
+   "dB": 75.7
+  },
+  {
+   "t": "Pelanggan Bang Ucok ikut nyebrang.",
+   "dur": 1.48,
+   "kps": 3.38,
+   "rentang": 8.9,
+   "nada": -0.2,
+   "turunNaik": -2.1,
+   "dB": 74.9
+  },
+  {
+   "t": "Gelasnya digedein, es ditambah, dangdut dikencengin.",
+   "dur": 3.66,
+   "kps": 1.64,
+   "rentang": 9.6,
+   "nada": 2.7,
+   "turunNaik": -2.9,
+   "dB": 72.6
+  },
+  {
+   "t": "Tetep aja nyebrang.",
+   "dur": 1.32,
+   "kps": 2.27,
+   "rentang": 15.6,
+   "nada": 6.2,
+   "turunNaik": -12.4,
+   "dB": 58.8
+  },
+  {
+   "t": "Bayangin kamu yang beli.",
+   "dur": 1.36,
+   "kps": 2.94,
+   "rentang": 9.0,
+   "nada": -0.8,
+   "turunNaik": -4.7,
+   "dB": 72.5
+  },
+  {
+   "t": "Kecil 3000, jumbo 6000.",
+   "dur": 2.12,
+   "kps": 1.89,
+   "rentang": 12.8,
+   "nada": -0.9,
+   "turunNaik": -12.9,
+   "dB": 75.9
+  },
+  {
+   "t": "Jumbo terasa mahal.",
+   "dur": 1.24,
+   "kps": 2.42,
+   "rentang": 8.6,
+   "nada": -0.9,
+   "turunNaik": -1.7,
+   "dB": 77.4
+  },
+  {
+   "t": "Sekarang ada sedang, 5500.",
+   "dur": 2.56,
+   "kps": 1.56,
+   "rentang": 9.8,
+   "nada": 0.6,
+   "turunNaik": 0.1,
+   "dB": 73.8
+  },
+  {
+   "t": "Nambah gopek, udah dapet jumbo.",
+   "dur": 1.7,
+   "kps": 2.94,
+   "rentang": 13.5,
+   "nada": 0.9,
+   "turunNaik": 9.3,
+   "dB": 71.3
+  },
+  {
+   "t": "Kok kayak untung?",
+   "dur": 0.88,
+   "kps": 3.41,
+   "rentang": 17.7,
+   "nada": 4.7,
+   "turunNaik": -0.1,
+   "dB": 74.5
+  },
+  {
+   "t": "Harga jumbo nggak berubah.",
+   "dur": 1.48,
+   "kps": 2.7,
+   "rentang": 8.5,
+   "nada": 0.2,
+   "turunNaik": -1.0,
+   "dB": 74.7
+  },
+  {
+   "t": "Yang berubah cuma pembandingnya.",
+   "dur": 1.84,
+   "kps": 2.17,
+   "rentang": 8.4,
+   "nada": -1.0,
+   "turunNaik": -3.1,
+   "dB": 75.7
+  },
+  {
+   "t": "Namanya efek umpan.",
+   "dur": 1.48,
+   "kps": 2.03,
+   "rentang": 9.2,
+   "nada": -2.7,
+   "turunNaik": -3.4,
+   "dB": 69.8
+  },
+  {
+   "t": "Pernah diuji ke 100 mahasiswa.",
+   "dur": 1.76,
+   "kps": 2.84,
+   "rentang": 9.5,
+   "nada": 2.1,
+   "turunNaik": -9.1,
+   "dB": 73.8
+  },
+  {
+   "t": "Tanpa umpan, paket mahal dipilih 32.",
+   "dur": 2.48,
+   "kps": 2.42,
+   "rentang": 9.4,
+   "nada": 0.6,
+   "turunNaik": -0.9,
+   "dB": 74.8
+  },
+  {
+   "t": "Paket umpan, 84.",
+   "dur": 1.64,
+   "kps": 1.83,
+   "rentang": 13.5,
+   "nada": -2.1,
+   "turunNaik": -0.3,
+   "dB": 73.1
+  },
+  {
+   "t": "Akhir bulan, kalengnya penuh.",
+   "dur": 1.76,
+   "kps": 2.27,
+   "rentang": 10.5,
+   "nada": -1.1,
+   "turunNaik": 6.5,
+   "dB": 73.3
+  },
+  {
+   "t": "Gerobak batal dijual.",
+   "dur": 1.36,
+   "kps": 2.21,
+   "rentang": 9.7,
+   "nada": -1.4,
+   "turunNaik": -3.9,
+   "dB": 73.0
+  },
+  {
+   "t": "Pernah sekali ada yang mau beli sedang.",
+   "dur": 1.62,
+   "kps": 4.32,
+   "rentang": 11.7,
+   "nada": 0.6,
+   "turunNaik": -11.3,
+   "dB": 75.5
+  },
+  {
+   "t": "Kata Laras, habis.",
+   "dur": 1.68,
+   "kps": 1.79,
+   "rentang": 11.2,
+   "nada": -1.0,
+   "turunNaik": 9.4,
+   "dB": 67.5
+  },
+  {
+   "t": "Sorenya, Bang Ucok nyebrang bawa papan.",
+   "dur": 2.06,
+   "kps": 2.91,
+   "rentang": 9.4,
+   "nada": -0.7,
+   "turunNaik": -4.3,
+   "dB": 74.9
+  },
+  {
+   "t": "Ras, ajarin abang nulis menu yang nggak laku.",
+   "dur": 2.74,
+   "kps": 2.92,
+   "rentang": 4.6,
+   "nada": -0.6,
+   "turunNaik": 4.5,
+   "dB": 70.7
+  }
+ ],
+ "teks": "Menu ini nggak pernah dibeli siapapun. Tapi tiap dihapus, gerobaknya sepi. Laras bantu bapak jualan STH depan sekolah. Kecil 3000, jumbo 6000. Hampir semua pilih kecil. Gula naik, kaleng uang makin tipis. Kata bapak, kalau akhir bulan masih begini, gerobaknya dijual. Malamnya, Laras nambah satu baris. Sedang, 5500. Gelasnya cuma satu, buat pajangan. Bang Ucok, penjual seberang, ngakak. Beda gopek sama jumbo, siapa yang mau? Besoknya jumbo laris, sedang 0. Kata bapak, kebetulan lagi panas. Baris tengah dihapus, semua balik beli kecil. Ditulis lagi, jumbo laris lagi. Tiga hari, panasnya sama. Pelanggan Bang Ucok ikut nyebrang. Gelasnya digedein, es ditambah, dangdut dikencengin. Tetep aja nyebrang. Bayangin kamu yang beli. Kecil 3000, jumbo 6000. Jumbo terasa mahal. Sekarang ada sedang, 5500. Nambah gopek, udah dapet jumbo. Kok kayak untung? Harga jumbo nggak berubah. Yang berubah cuma pembandingnya. Namanya efek umpan. Pernah diuji ke 100 mahasiswa. Tanpa umpan, paket mahal dipilih 32. Paket umpan, 84. Akhir bulan, kalengnya penuh. Gerobak batal dijual. Pernah sekali ada yang mau beli sedang. Kata Laras, habis. Sorenya, Bang Ucok nyebrang bawa papan. Ras, ajarin abang nulis menu yang nggak laku."
+}

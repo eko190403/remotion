@@ -1,0 +1,16 @@
+/* TOKOH "JALAN BUNTU V2" (pasang setelah warga-baru3d.js + ../Jalan Buntu/tokoh-jalan.js): gimin2 (montir tambal ban), gimin_muda, kades2 (safari biru-abu, peci hitam). */
+(() => {
+  "use strict";
+  const T3 = THREE, V = T3.Vector3, P = Math.PI, B = GayaTokoh.buat, M = GayaTokoh.MOTIF, TK = Rig3D.TOKOH;
+  B("gimin2", { bentuk: "lonjong", mata: { besar: 1.04, sayu: 0.1, jarak: 0.34 }, label: "Pak Gimin", kulit: "#a5714a", wajah: { tulangPipi: 0.9, dagu: 0.7, hidung: [1.15, 1, 1.15] }, badan: { lebar: 0.95, tinggi: 1.0 }, alis: [1.1, 1.1], alisWarna: "#8f8a80", rambut: { gaya: "rapi", warna: "#9a958b" }, kumis: "tebal", warnaJenggot: "#b9b4a8",
+    kaos: { warna: "#f0e6cf" }, luar: { warna: "#d9722a", buka: 0.3, kerah: "lipat", lengan: "gulung", kancing: "#f4ead2", saku: "dada", gelap: "#a04e16", garisJahit: "#ffd9a0", bawah: -0.14 }, celana: { jenis: "gulung", warna: "#3d5a4a" }, kaki: { jenis: "sandal", warna: "#2c211a", sol: "#8a5a34" } });
+  B("gimin_muda", { bentuk: "lonjong", mata: { besar: 1.08, sayu: 0, jarak: 0.34 }, label: "Pak Gimin muda", kulit: "#a5714a", wajah: { dagu: 0.5, hidung: [1.1, 1, 1.15] }, badan: { lebar: 0.95, tinggi: 1.02 }, alis: [1.1, 1.1], rambut: { gaya: "rapi", warna: "#1d1613" }, kumis: "tipis",
+    luar: { warna: "#2f7f6a", motif: M.garis("#2f7f6a", "#f2ead6", false, 5, 0.25), buka: 0, lengan: "pendek", gelap: "#1f5a4a", bawah: -0.14 }, celana: { warna: "#2b3b54", motif: M.denim("#2b3b54") }, kaki: { jenis: "bot", warna: "#3a2a1e" } });
+  B("kades2", { bentuk: "pir", mata: { besar: 0.96, sayu: 0.12, jarak: 0.35 }, label: "Pak Kades", tipe: "gendut", kulit: "#bb8558", wajah: { pipi: 0.9, gelambir: 1, hidung: [1.25, 1.1, 1.1] }, badan: { lebar: 1.04, tinggi: 0.98 }, alis: [1.1, 1.35], rambut: { gaya: "cepak", warna: "#1a1512" }, kumis: "melintang", topi: { jenis: "peci", warna: "#17171b" }, pernik: ["jam"], warnaPernik: { jam: "#d8a92e" },
+    luar: { warna: "#56708c", buka: 0, kerah: "lipat", lengan: "pendek", kancing: "#e8d6a0", saku: "lengkap", gelap: "#3a4f66", garisJahit: "#8fa6bd", bawah: -0.17 }, celana: { warna: "#3a4f66" }, kaki: { jenis: "pantofel", warna: "#1c1512" } });
+  // sarung merah diselempangkan (bisa disembunyikan saat dikibaskan)
+  const a0 = TK.gimin2.aksesori; TK.gimin2.aksesori = function (a) { a0.call(this, a); const D = this, Bd = D.ukuran.badan, dl = D.ukuran.dalam || 0.8, bY = D.ukuran.bahuY, g = new T3.Group(); g.name = "selempang"; a.J.perut.add(g);
+    const rB = (y) => { for (let i = 1; i < Bd.length; i++) if (y <= Bd[i][0]) { const [y0, r0] = Bd[i - 1], [y1, r1] = Bd[i]; return r0 + (r1 - r0) * (y - y0) / (y1 - y0); } return 0.06; }, q = (an, y, t) => { const r = rB(y) + (t || 0.055); return new V(Math.sin(an) * r, y, Math.cos(an) * r * dl); };
+    const L = [q(1.15, bY + 0.03, 0.03), q(0.72, bY - 0.05), q(0.38, bY - 0.12), q(0, bY - 0.2), q(-0.5, bY - 0.27), q(-1.1, bY - 0.32), q(-P / 2, bY - 0.34), q(-2.1, bY - 0.32), q(-2.7, bY - 0.26), q(P, bY - 0.19), q(2.6, bY - 0.11), q(2.2, bY - 0.04), q(1.75, bY + 0.03, 0.03)];
+    const tx = PropJalan.txSarung.clone(); tx.needsUpdate = true; tx.repeat.set(5, 0.5); a.mesh(new T3.TubeGeometry(new T3.CatmullRomCurve3(L, true), 90, 0.036, 10, true), new T3.MeshStandardMaterial({ map: tx, roughness: 0.9 }), g).name = "kainSelempang"; };
+})();

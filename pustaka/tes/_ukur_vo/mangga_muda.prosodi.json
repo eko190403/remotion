@@ -1,0 +1,666 @@
+{
+ "ringkas": {
+  "nama": "mangga_muda",
+  "durasi": 162.2,
+  "kata": 352,
+  "kps": 2.17,
+  "nada_sd_semiton": 4.03,
+  "nada_rentang_p5_p95": 12.9,
+  "rentang_kalimat_rata": 7.5,
+  "tempo_kalimat_sd": 0.55,
+  "tempo_kalimat_min_max": [
+   1.0,
+   4.2
+  ],
+  "keras_kalimat_sd_dB": 3.54,
+  "jeda_n": 96,
+  "jeda_median": 0.24,
+  "jeda_p90": 0.43,
+  "jeda_gt_0_5": 5,
+  "akhir_turun_pct": 53.0,
+  "akhir_naik_pct": 8.0,
+  "kata_ditekan_pct": 12.2,
+  "contoh_tekan": [
+   "Dua",
+   "Belum",
+   "mateng",
+   "udah",
+   "dibuang,",
+   "buat",
+   "tikus",
+   "Begitu",
+   "Buang",
+   "kecil,",
+   "tinggal",
+   "manjat",
+   "penuh",
+   "Jadi",
+   "Empat",
+   "bulan",
+   "Satu",
+   "mangga",
+   "hampir",
+   "kebunnya",
+   "geng",
+   "gelar",
+   "dua",
+   "15",
+   "Buang"
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Dua tahun lalu, Sekar buang lima belas ribu mangga mudanya sendiri ke lubang sampah.",
+   "dur": 5.16,
+   "kps": 2.71,
+   "rentang": 9.4,
+   "nada": 0.7,
+   "turunNaik": -7.1,
+   "dB": 63.0
+  },
+  {
+   "t": "Pak Bandi, tengkulak mangga, ketawa.",
+   "dur": 2.48,
+   "kps": 2.02,
+   "rentang": 4.5,
+   "nada": -2.1,
+   "turunNaik": 2.5,
+   "dB": 60.2
+  },
+  {
+   "t": "Belum mateng udah dibuang, panenmu buat tikus Sekar.",
+   "dur": 3.3,
+   "kps": 2.42,
+   "rentang": 9.4,
+   "nada": 5.2,
+   "turunNaik": -2.1,
+   "dB": 67.1
+  },
+  {
+   "t": "Masalahnya, mangga warisan bapaknya kecil-kecil, cuma dihargai Pak Bandi lima ribu se kilo.",
+   "dur": 5.16,
+   "kps": 2.52,
+   "rentang": 7.5,
+   "nada": 2.1,
+   "turunNaik": -6.1,
+   "dB": 62.7
+  },
+  {
+   "t": "Tapi Sekar punya cara biar lebih mahal.",
+   "dur": 2.52,
+   "kps": 2.78,
+   "rentang": 5.1,
+   "nada": -1.9,
+   "turunNaik": -1.1,
+   "dB": 59.7
+  },
+  {
+   "t": "Begitu manganya segede telur, tiap tangkai cuma disisain satu, sisanya dibuang.",
+   "dur": 5.32,
+   "kps": 2.07,
+   "rentang": 9.0,
+   "nada": -0.8,
+   "turunNaik": -8.3,
+   "dB": 59.6
+  },
+  {
+   "t": "Makanan pohon itu kayak sepiring nasi.",
+   "dur": 2.44,
+   "kps": 2.46,
+   "rentang": 5.0,
+   "nada": 3.8,
+   "turunNaik": -2.6,
+   "dB": 59.4
+  },
+  {
+   "t": "Dibagi 10 buah, gak ada yang kenyang.",
+   "dur": 2.0,
+   "kps": 3.5,
+   "rentang": 9.0,
+   "nada": -0.7,
+   "turunNaik": -2.6,
+   "dB": 64.6
+  },
+  {
+   "t": "Buat satu, kenyang banget.",
+   "dur": 1.8,
+   "kps": 2.22,
+   "rentang": 10.6,
+   "nada": 2.8,
+   "turunNaik": -1.8,
+   "dB": 60.1
+  },
+  {
+   "t": "Buang yang kecil, biar yang tinggal jadi raksasa.",
+   "dur": 2.76,
+   "kps": 2.9,
+   "rentang": 10.7,
+   "nada": 1.1,
+   "turunNaik": -8.1,
+   "dB": 67.1
+  },
+  {
+   "t": "Ini namanya penjarangan buah.",
+   "dur": 2.06,
+   "kps": 1.94,
+   "rentang": 5.3,
+   "nada": -1.1,
+   "turunNaik": -6.0,
+   "dB": 62.5
+  },
+  {
+   "t": "Yang tinggal dibungkus kantong kertas biar mulus.",
+   "dur": 3.06,
+   "kps": 2.29,
+   "rentang": 7.8,
+   "nada": -1.3,
+   "turunNaik": -7.0,
+   "dB": 62.2
+  },
+  {
+   "t": "Eh, pas musim hujan, lalat buah datang.",
+   "dur": 3.04,
+   "kps": 2.3,
+   "rentang": 7.0,
+   "nada": -0.9,
+   "turunNaik": -5.1,
+   "dB": 59.8
+  },
+  {
+   "t": "40 pohon, mana keburu-kebungkus semua.",
+   "dur": 2.66,
+   "kps": 1.88,
+   "rentang": 11.0,
+   "nada": 6.4,
+   "turunNaik": -9.8,
+   "dB": 67.6
+  },
+  {
+   "t": "Yang belum kebungkus, disuntik telur.",
+   "dur": 1.92,
+   "kps": 2.6,
+   "rentang": 4.3,
+   "nada": -1.2,
+   "turunNaik": 0.7,
+   "dB": 63.9
+  },
+  {
+   "t": "Dalamnya jadi ulat.",
+   "dur": 1.14,
+   "kps": 2.63,
+   "rentang": 7.6,
+   "nada": -2.5,
+   "turunNaik": 0.3,
+   "dB": 65.0
+  },
+  {
+   "t": "Sekar manjat tiap sore, ngebungkusin yang ketinggalan.",
+   "dur": 2.96,
+   "kps": 2.36,
+   "rentang": 7.9,
+   "nada": -0.4,
+   "turunNaik": -9.1,
+   "dB": 63.7
+  },
+  {
+   "t": "Sampai kakinya gemeteran.",
+   "dur": 1.76,
+   "kps": 1.7,
+   "rentang": 12.5,
+   "nada": -0.2,
+   "turunNaik": 2.0,
+   "dB": 59.3
+  },
+  {
+   "t": "Akhirnya dia bikin perangkap.",
+   "dur": 1.72,
+   "kps": 2.33,
+   "rentang": 6.2,
+   "nada": -1.1,
+   "turunNaik": -1.8,
+   "dB": 58.7
+  },
+  {
+   "t": "Botol bekas dilubangin, dikasih kapas, ditetekin cairan bau bunga.",
+   "dur": 4.22,
+   "kps": 2.13,
+   "rentang": 6.7,
+   "nada": -1.8,
+   "turunNaik": -1.7,
+   "dB": 61.1
+  },
+  {
+   "t": "Lalatnya masuk, gak bisa keluar.",
+   "dur": 1.68,
+   "kps": 2.98,
+   "rentang": 11.7,
+   "nada": 2.8,
+   "turunNaik": 10.0,
+   "dB": 64.6
+  },
+  {
+   "t": "Sehari, botolnya penuh lalat.",
+   "dur": 2.5,
+   "kps": 1.6,
+   "rentang": 12.1,
+   "nada": 3.7,
+   "turunNaik": -2.6,
+   "dB": 59.9
+  },
+  {
+   "t": "Kantong tambahan sama perangkap bikin tabungannya habis.",
+   "dur": 2.82,
+   "kps": 2.48,
+   "rentang": 4.5,
+   "nada": -1.5,
+   "turunNaik": -1.4,
+   "dB": 66.3
+  },
+  {
+   "t": "Jadi tiap malam, Sekar jaga kasir, nambah modal.",
+   "dur": 2.78,
+   "kps": 2.88,
+   "rentang": 9.6,
+   "nada": -1.8,
+   "turunNaik": -4.2,
+   "dB": 65.1
+  },
+  {
+   "t": "Empat bulan sejak dibuang-buangin, akhirnya panen.",
+   "dur": 3.04,
+   "kps": 1.97,
+   "rentang": 8.3,
+   "nada": 0.8,
+   "turunNaik": -6.5,
+   "dB": 66.7
+  },
+  {
+   "t": "Satu mangga hampir setengah kilo, kebunnya menyala.",
+   "dur": 3.2,
+   "kps": 2.19,
+   "rentang": 9.1,
+   "nada": 5.1,
+   "turunNaik": 0.7,
+   "dB": 68.0
+  },
+  {
+   "t": "Pak Bandi geng si beli.",
+   "dur": 1.9,
+   "kps": 2.63,
+   "rentang": 6.7,
+   "nada": 0.5,
+   "turunNaik": -3.1,
+   "dB": 57.5
+  },
+  {
+   "t": "Sekar gelar sendiri di pinggir jalan.",
+   "dur": 1.8,
+   "kps": 3.33,
+   "rentang": 9.4,
+   "nada": 1.0,
+   "turunNaik": -10.7,
+   "dB": 65.6
+  },
+  {
+   "t": "Yang kebungkus cepat laku.",
+   "dur": 1.28,
+   "kps": 3.12,
+   "rentang": 8.1,
+   "nada": -2.2,
+   "turunNaik": 0.4,
+   "dB": 64.7
+  },
+  {
+   "t": "Tapi dua per tiga telanjur berulat, dibuang.",
+   "dur": 3.02,
+   "kps": 2.32,
+   "rentang": 9.1,
+   "nada": -0.8,
+   "turunNaik": -9.6,
+   "dB": 59.8
+  },
+  {
+   "t": "Begitu habis, dicatat.",
+   "dur": 1.7,
+   "kps": 1.76,
+   "rentang": 7.0,
+   "nada": -2.2,
+   "turunNaik": -1.3,
+   "dB": 56.9
+  },
+  {
+   "t": "Laku 800 kilo.",
+   "dur": 1.36,
+   "kps": 2.21,
+   "rentang": 4.8,
+   "nada": -2.2,
+   "turunNaik": -1.5,
+   "dB": 60.6
+  },
+  {
+   "t": "15 ribu se kilo.",
+   "dur": 1.24,
+   "kps": 3.23,
+   "rentang": 9.8,
+   "nada": 4.1,
+   "turunNaik": -8.9,
+   "dB": 65.4
+  },
+  {
+   "t": "12 juta.",
+   "dur": 1.14,
+   "kps": 1.75,
+   "rentang": 3.1,
+   "nada": -1.3,
+   "turunNaik": -0.9,
+   "dB": 59.6
+  },
+  {
+   "t": "Padahal, modalnya 15 juta.",
+   "dur": 2.04,
+   "kps": 1.96,
+   "rentang": 5.0,
+   "nada": -2.1,
+   "turunNaik": 3.5,
+   "dB": 63.0
+  },
+  {
+   "t": "Masih rugi 3 juta.",
+   "dur": 1.18,
+   "kps": 3.39,
+   "rentang": 12.0,
+   "nada": 4.3,
+   "turunNaik": -11.3,
+   "dB": 65.5
+  },
+  {
+   "t": "Musim berikutnya, Sekar gak kapok.",
+   "dur": 2.0,
+   "kps": 2.5,
+   "rentang": 10.0,
+   "nada": -0.6,
+   "turunNaik": -3.1,
+   "dB": 60.4
+  },
+  {
+   "t": "Buang mangga muda lagi.",
+   "dur": 1.16,
+   "kps": 3.45,
+   "rentang": 12.9,
+   "nada": -0.2,
+   "turunNaik": -11.7,
+   "dB": 71.2
+  },
+  {
+   "t": "Kabarnya nyebar.",
+   "dur": 0.82,
+   "kps": 2.44,
+   "rentang": 4.7,
+   "nada": 0.7,
+   "turunNaik": 2.8,
+   "dB": 71.6
+  },
+  {
+   "t": "Ibu-ibu hamil langsung ngerubungin keranjangnya.",
+   "dur": 2.22,
+   "kps": 2.25,
+   "rentang": 10.1,
+   "nada": -0.0,
+   "turunNaik": -3.8,
+   "dB": 71.1
+  },
+  {
+   "t": "Ngidam!",
+   "dur": 0.6,
+   "kps": 1.67,
+   "rentang": 10.4,
+   "nada": 8.5,
+   "turunNaik": -8.0,
+   "dB": 72.2
+  },
+  {
+   "t": "Plot twist.",
+   "dur": 0.58,
+   "kps": 3.45,
+   "rentang": 7.6,
+   "nada": -1.2,
+   "turunNaik": -3.2,
+   "dB": 65.1
+  },
+  {
+   "t": "Mangga muda ternyata dicari.",
+   "dur": 2.06,
+   "kps": 1.94,
+   "rentang": 4.9,
+   "nada": -1.2,
+   "turunNaik": -1.5,
+   "dB": 60.1
+  },
+  {
+   "t": "Dia kupas, iris, rendam air gula, garam, cabai.",
+   "dur": 4.12,
+   "kps": 1.94,
+   "rentang": 7.6,
+   "nada": 0.8,
+   "turunNaik": -1.0,
+   "dB": 59.6
+  },
+  {
+   "t": "Asinan mangga muda.",
+   "dur": 1.14,
+   "kps": 2.63,
+   "rentang": 3.1,
+   "nada": -1.1,
+   "turunNaik": -2.7,
+   "dB": 63.1
+  },
+  {
+   "t": "Dijual pakai kap.",
+   "dur": 0.84,
+   "kps": 3.57,
+   "rentang": 9.3,
+   "nada": -0.9,
+   "turunNaik": -4.7,
+   "dB": 64.7
+  },
+  {
+   "t": "Eh, malah auto diantre.",
+   "dur": 1.9,
+   "kps": 2.11,
+   "rentang": 11.2,
+   "nada": 3.2,
+   "turunNaik": -2.9,
+   "dB": 62.3
+  },
+  {
+   "t": "Perangkap dipasang dari awal.",
+   "dur": 1.44,
+   "kps": 2.78,
+   "rentang": 10.2,
+   "nada": 0.7,
+   "turunNaik": -8.6,
+   "dB": 66.8
+  },
+  {
+   "t": "Panennya berlipat.",
+   "dur": 1.08,
+   "kps": 1.85,
+   "rentang": 2.9,
+   "nada": -1.4,
+   "turunNaik": 0.7,
+   "dB": 62.5
+  },
+  {
+   "t": "Dan gak ada lagi yang kebuang.",
+   "dur": 1.44,
+   "kps": 4.17,
+   "rentang": 6.7,
+   "nada": 2.1,
+   "turunNaik": -6.2,
+   "dB": 67.9
+  },
+  {
+   "t": "Mangganya kesohor.",
+   "dur": 1.12,
+   "kps": 1.79,
+   "rentang": 3.4,
+   "nada": -1.5,
+   "turunNaik": -0.1,
+   "dB": 64.9
+  },
+  {
+   "t": "Tengkulak kota sampai rebutan.",
+   "dur": 1.56,
+   "kps": 2.56,
+   "rentang": 5.4,
+   "nada": 4.0,
+   "turunNaik": -5.3,
+   "dB": 66.7
+  },
+  {
+   "t": "Harganya naik.",
+   "dur": 0.98,
+   "kps": 2.04,
+   "rentang": 2.7,
+   "nada": -0.4,
+   "turunNaik": 1.3,
+   "dB": 59.8
+  },
+  {
+   "t": "Mangga raksasa no debat.",
+   "dur": 2.06,
+   "kps": 1.94,
+   "rentang": 6.6,
+   "nada": 0.1,
+   "turunNaik": -1.9,
+   "dB": 60.3
+  },
+  {
+   "t": "Pas musim selesai, Sekar buka-buka catatannya lagi.",
+   "dur": 2.82,
+   "kps": 2.48,
+   "rentang": 7.4,
+   "nada": -1.8,
+   "turunNaik": -1.2,
+   "dB": 63.8
+  },
+  {
+   "t": "Mangga gede laku 2 setengah ton.",
+   "dur": 1.9,
+   "kps": 3.16,
+   "rentang": 4.6,
+   "nada": -1.4,
+   "turunNaik": -1.4,
+   "dB": 66.6
+  },
+  {
+   "t": "18 ribu se kilo.",
+   "dur": 1.28,
+   "kps": 3.12,
+   "rentang": 6.3,
+   "nada": 3.1,
+   "turunNaik": -4.6,
+   "dB": 68.7
+  },
+  {
+   "t": "45 juta.",
+   "dur": 1.94,
+   "kps": 1.03,
+   "rentang": 6.1,
+   "nada": 9.0,
+   "turunNaik": -0.5,
+   "dB": 57.4
+  },
+  {
+   "t": "Terus, mangga muda yang dulu dibuang.",
+   "dur": 2.06,
+   "kps": 2.91,
+   "rentang": 12.0,
+   "nada": 1.7,
+   "turunNaik": -1.5,
+   "dB": 62.1
+  },
+  {
+   "t": "Jadi 3000 kap asinan.",
+   "dur": 1.48,
+   "kps": 2.7,
+   "rentang": 5.2,
+   "nada": -0.7,
+   "turunNaik": -2.1,
+   "dB": 64.8
+  },
+  {
+   "t": "5000 satu kap.",
+   "dur": 1.1,
+   "kps": 2.73,
+   "rentang": 6.5,
+   "nada": 0.1,
+   "turunNaik": -1.2,
+   "dB": 64.3
+  },
+  {
+   "t": "Nambah 15 juta.",
+   "dur": 1.44,
+   "kps": 2.08,
+   "rentang": 5.2,
+   "nada": 7.7,
+   "turunNaik": 5.1,
+   "dB": 68.8
+  },
+  {
+   "t": "Dikurangi biaya 20 juta sama nutup rugi kemarin.",
+   "dur": 3.08,
+   "kps": 2.6,
+   "rentang": 3.3,
+   "nada": -1.0,
+   "turunNaik": -2.1,
+   "dB": 63.4
+  },
+  {
+   "t": "Sekar masih megang 37 juta.",
+   "dur": 2.04,
+   "kps": 2.45,
+   "rentang": 5.7,
+   "nada": -0.6,
+   "turunNaik": -3.9,
+   "dB": 64.9
+  },
+  {
+   "t": "Cuan bersih.",
+   "dur": 1.1,
+   "kps": 1.82,
+   "rentang": 6.2,
+   "nada": 9.3,
+   "turunNaik": -2.1,
+   "dB": 61.3
+  },
+  {
+   "t": "Musim depannya, Pak Bandi ikut ngejarangin kebunnya.",
+   "dur": 2.78,
+   "kps": 2.52,
+   "rentang": 7.1,
+   "nada": -1.0,
+   "turunNaik": -2.2,
+   "dB": 65.8
+  },
+  {
+   "t": "Mangga mudanya disetor ke Sekar.",
+   "dur": 1.82,
+   "kps": 2.75,
+   "rentang": 6.2,
+   "nada": -1.8,
+   "turunNaik": -0.4,
+   "dB": 64.7
+  },
+  {
+   "t": "Belum mateng, udah laku.",
+   "dur": 1.46,
+   "kps": 2.74,
+   "rentang": 10.8,
+   "nada": -1.4,
+   "turunNaik": -1.2,
+   "dB": 63.1
+  }
+ ],
+ "teks": "Dua tahun lalu, Sekar buang lima belas ribu mangga mudanya sendiri ke lubang sampah. Pak Bandi, tengkulak mangga, ketawa. Belum mateng udah dibuang, panenmu buat tikus Sekar. Masalahnya, mangga warisan bapaknya kecil-kecil, cuma dihargai Pak Bandi lima ribu se kilo. Tapi Sekar punya cara biar lebih mahal. Begitu manganya segede telur, tiap tangkai cuma disisain satu, sisanya dibuang. Makanan pohon itu kayak sepiring nasi. Dibagi 10 buah, gak ada yang kenyang. Buat satu, kenyang banget. Buang yang kecil, biar yang tinggal jadi raksasa. Ini namanya penjarangan buah. Yang tinggal dibungkus kantong kertas biar mulus. Eh, pas musim hujan, lalat buah datang. 40 pohon, mana keburu-kebungkus semua. Yang belum kebungkus, disuntik telur. Dalamnya jadi ulat. Sekar manjat tiap sore, ngebungkusin yang ketinggalan. Sampai kakinya gemeteran. Akhirnya dia bikin perangkap. Botol bekas dilubangin, dikasih kapas, ditetekin cairan bau bunga. Lalatnya masuk, gak bisa keluar. Sehari, botolnya penuh lalat. Kantong tambahan sama perangkap bikin tabungannya habis. Jadi tiap malam, Sekar jaga kasir, nambah modal. Empat bulan sejak dibuang-buangin, akhirnya panen. Satu mangga hampir setengah kilo, kebunnya menyala. Pak Bandi geng si beli. Sekar gelar sendiri di pinggir jalan. Yang kebungkus cepat laku. Tapi dua per tiga telanjur berulat, dibuang. Begitu habis, dicatat. Laku 800 kilo. 15 ribu se kilo. 12 juta. Padahal, modalnya 15 juta. Masih rugi 3 juta. Musim berikutnya, Sekar gak kapok. Buang mangga muda lagi. Kabarnya nyebar. Ibu-ibu hamil langsung ngerubungin keranjangnya. Ngidam! Plot twist. Mangga muda ternyata dicari. Dia kupas, iris, rendam air gula, garam, cabai. Asinan mangga muda. Dijual pakai kap. Eh, malah auto diantre. Perangkap dipasang dari awal. Panennya berlipat. Dan gak ada lagi yang kebuang. Mangganya kesohor. Tengkulak kota sampai rebutan. Harganya naik. Mangga raksasa no debat. Pas musim selesai, Sekar buka-buka catatannya lagi. Mangga gede laku 2 setengah ton. 18 ribu se kilo. 45 juta. Terus, mangga muda yang dulu dibuang. Jadi 3000 kap asinan. 5000 satu kap. Nambah 15 juta. Dikurangi biaya 20 juta sama nutup rugi kemarin. Sekar masih megang 37 juta. Cuan bersih. Musim depannya, Pak Bandi ikut ngejarangin kebunnya. Mangga mudanya disetor ke Sekar. Belum mateng, udah laku."
+}

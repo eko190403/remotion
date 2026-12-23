@@ -1,0 +1,23 @@
+Musik latar (BGM) untuk video — sumber: YouTube Audio Library
+https://studio.youtube.com  → menu "Audio Library" (Pustaka Audio)
+
+Cara mencari:
+1. Buka YouTube Studio > Audio Library > tab "Music" (Musik).
+2. Pakai filter "Attribution not required" (Tidak perlu atribusi) supaya tidak wajib
+   menulis nama pembuat di deskripsi. Kalau memilih lagu yang perlu atribusi, salin teks
+   atribusinya ke baris catatan di bawah.
+3. Filter "Mood" (Suasana) atau ketik kata kunci, misalnya: spooky, funny, dark, sad, calm, suspense.
+4. Pilih lagu instrumental (tanpa vokal) supaya tidak bertabrakan dengan VO.
+5. Unduh (mp3) dan simpan di folder ini.
+
+Penamaan file (supaya mudah dipakai):
+  <suasana>-<judul-singkat>.mp3
+  contoh: spooky-komedi-creepy-walk.mp3, sedih-lonely-piano.mp3, tegang-chase-drums.mp3
+
+Catatan per lagu (satu baris per file):
+nama file | judul asli | pembuat | perlu atribusi? (ya/tidak) | teks atribusi (kalau ya)
+
+spooky-drifting-memories.mp3 | Drifting Memories | The Mini Vandals | tidak (dikonfirmasi pemilik) | -
+spooky-obon-fog.mp3 | Obon Fog | The Mini Vandals | tidak (dikonfirmasi pemilik) | -
+sfx-langkah-tangga.mp3 | Efek suara langkah kaki (tangga) | YouTube Audio Library (Efek suara) | tidak (dikonfirmasi pemilik) | - | 21,5 detik; puncak -20 dB, atur volume saat pemasangan
+sfx-whoosh-kamera-pendek.mp3 | Whoosh (dipotong 1,6 detik) | YouTube Audio Library (Efek suara) | tidak (dikonfirmasi pemilik) | - | dipotong dari klip whoosh 7,9 detik; fade masuk dan keluar

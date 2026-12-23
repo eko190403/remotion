@@ -1,0 +1,550 @@
+{
+ "ringkas": {
+  "nama": "jalan_buntu",
+  "durasi": 113.6,
+  "kata": 254,
+  "kps": 2.24,
+  "nada_sd_semiton": 5.93,
+  "nada_rentang_p5_p95": 19.5,
+  "rentang_kalimat_rata": 8.1,
+  "tempo_kalimat_sd": 0.72,
+  "tempo_kalimat_min_max": [
+   1.3,
+   4.2
+  ],
+  "keras_kalimat_sd_dB": 31.41,
+  "jeda_n": 81,
+  "jeda_median": 0.26,
+  "jeda_p90": 0.56,
+  "jeda_gt_0_5": 11,
+  "akhir_turun_pct": 45.0,
+  "akhir_naik_pct": 18.0,
+  "kata_ditekan_pct": 0.0,
+  "contoh_tekan": []
+ },
+ "kalimat": [
+  {
+   "t": "Bapak ini bikin jalan, ujungnya sengaja dibuntuin.",
+   "dur": 3.04,
+   "kps": 2.3,
+   "rentang": 9.0,
+   "nada": -1.2,
+   "turunNaik": -6.9,
+   "dB": 58.6
+  },
+  {
+   "t": "Ada yang lewat, diusir.",
+   "dur": 1.3,
+   "kps": 3.08,
+   "rentang": 15.8,
+   "nada": -0.3,
+   "turunNaik": -5.3,
+   "dB": 25.3
+  },
+  {
+   "t": "Warga ngakak.",
+   "dur": 1.14,
+   "kps": 1.75,
+   "rentang": 3.5,
+   "nada": -3.0,
+   "turunNaik": -1.7,
+   "dB": 3.9
+  },
+  {
+   "t": "Hahaha, terus buat apa, Pak?",
+   "dur": 1.62,
+   "kps": 3.09,
+   "rentang": 16.7,
+   "nada": 5.3,
+   "turunNaik": -10.1,
+   "dB": 69.2
+  },
+  {
+   "t": "Pak Gimin cuma bilang,",
+   "dur": 0.96,
+   "kps": 4.17,
+   "rentang": 8.0,
+   "nada": -0.6,
+   "turunNaik": -2.5,
+   "dB": 75.2
+  },
+  {
+   "t": "Mudah-mudahan gak pernah kepake.",
+   "dur": 1.6,
+   "kps": 2.5,
+   "rentang": 7.2,
+   "nada": -0.5,
+   "turunNaik": -5.0,
+   "dB": 63.9
+  },
+  {
+   "t": "Pak Kades marah.",
+   "dur": 1.04,
+   "kps": 2.88,
+   "rentang": 2.5,
+   "nada": -3.1,
+   "turunNaik": 1.0,
+   "dB": 49.8
+  },
+  {
+   "t": "Sekali bikin masalah, saya bongkar!",
+   "dur": 1.9,
+   "kps": 2.63,
+   "rentang": 11.8,
+   "nada": 5.3,
+   "turunNaik": 5.2,
+   "dB": 68.5
+  },
+  {
+   "t": "Pak Gimin nyodorin surat, gak dibaca.",
+   "dur": 2.28,
+   "kps": 2.63,
+   "rentang": 10.0,
+   "nada": -2.6,
+   "turunNaik": -0.5,
+   "dB": -11.6
+  },
+  {
+   "t": "Padahal itu tanah terakhirnya.",
+   "dur": 1.68,
+   "kps": 2.38,
+   "rentang": 8.0,
+   "nada": 1.9,
+   "turunNaik": -2.6,
+   "dB": 64.4
+  },
+  {
+   "t": "Ditawar mahal buat warung, dia tolak.",
+   "dur": 1.9,
+   "kps": 3.16,
+   "rentang": 8.1,
+   "nada": -2.2,
+   "turunNaik": -3.7,
+   "dB": 66.8
+  },
+  {
+   "t": "Anehnya lagi, jalannya nanjak, isinya krikil, tebal.",
+   "dur": 3.56,
+   "kps": 1.97,
+   "rentang": 10.3,
+   "nada": 3.0,
+   "turunNaik": -1.5,
+   "dB": 28.3
+  },
+  {
+   "t": "Tiap subuh, sambil pincang, dia cangkulin.",
+   "dur": 2.2,
+   "kps": 2.73,
+   "rentang": 7.0,
+   "nada": -2.6,
+   "turunNaik": -1.0,
+   "dB": 66.8
+  },
+  {
+   "t": "Mau nanam batu, Pak?",
+   "dur": 0.96,
+   "kps": 4.17,
+   "rentang": 16.2,
+   "nada": 1.5,
+   "turunNaik": 21.5,
+   "dB": 75.9
+  },
+  {
+   "t": "Suatu sore, ada yang nekat lewat.",
+   "dur": 2.14,
+   "kps": 2.8,
+   "rentang": 10.8,
+   "nada": -2.4,
+   "turunNaik": -9.7,
+   "dB": 12.8
+  },
+  {
+   "t": "Sekejap, motornya amblas.",
+   "dur": 1.46,
+   "kps": 2.05,
+   "rentang": 4.8,
+   "nada": -3.6,
+   "turunNaik": 1.0,
+   "dB": 67.6
+  },
+  {
+   "t": "Tuh kan, jebakan!",
+   "dur": 1.2,
+   "kps": 2.5,
+   "rentang": 18.6,
+   "nada": 4.7,
+   "turunNaik": 9.2,
+   "dB": 68.9
+  },
+  {
+   "t": "Biar dapat ongkos narik!",
+   "dur": 1.14,
+   "kps": 3.51,
+   "rentang": 10.5,
+   "nada": 6.6,
+   "turunNaik": 8.9,
+   "dB": 24.3
+  },
+  {
+   "t": "Tapi motornya dia tarik sendiri.",
+   "dur": 1.22,
+   "kps": 4.1,
+   "rentang": 10.8,
+   "nada": 4.2,
+   "turunNaik": -4.5,
+   "dB": 74.0
+  },
+  {
+   "t": "Dikasih uang, dia geleng.",
+   "dur": 1.46,
+   "kps": 2.74,
+   "rentang": 11.7,
+   "nada": -4.3,
+   "turunNaik": -1.0,
+   "dB": 46.9
+  },
+  {
+   "t": "Malah buru-buru ngeratain trikonya lagi.",
+   "dur": 1.78,
+   "kps": 2.81,
+   "rentang": 10.3,
+   "nada": 0.0,
+   "turunNaik": -12.6,
+   "dB": 71.9
+  },
+  {
+   "t": "Pak Kades habis sabar.",
+   "dur": 1.4,
+   "kps": 2.86,
+   "rentang": 3.1,
+   "nada": -3.0,
+   "turunNaik": 1.8,
+   "dB": 39.7
+  },
+  {
+   "t": "Besoknya, truck pengangkut dipanggil.",
+   "dur": 2.06,
+   "kps": 1.94,
+   "rentang": 6.9,
+   "nada": -3.2,
+   "turunNaik": -2.2,
+   "dB": -5.8
+  },
+  {
+   "t": "Siang itu, bel sekolah bunyi.",
+   "dur": 1.68,
+   "kps": 2.98,
+   "rentang": 8.3,
+   "nada": -3.4,
+   "turunNaik": -7.8,
+   "dB": 58.4
+  },
+  {
+   "t": "Anak-anak nyebrang, dibalik tikungan.",
+   "dur": 2.06,
+   "kps": 1.94,
+   "rentang": 6.2,
+   "nada": -2.1,
+   "turunNaik": -0.6,
+   "dB": 47.1
+  },
+  {
+   "t": "Dari atas turunan, trucknya kelihatan.",
+   "dur": 1.82,
+   "kps": 2.75,
+   "rentang": 11.5,
+   "nada": 2.2,
+   "turunNaik": -6.0,
+   "dB": 45.1
+  },
+  {
+   "t": "Tapi kok, makin kencang?",
+   "dur": 1.64,
+   "kps": 2.44,
+   "rentang": 13.3,
+   "nada": 2.2,
+   "turunNaik": -2.5,
+   "dB": -12.4
+  },
+  {
+   "t": "Kelakson, panjang!",
+   "dur": 1.5,
+   "kps": 1.33,
+   "rentang": 10.0,
+   "nada": 2.6,
+   "turunNaik": 6.5,
+   "dB": 38.9
+  },
+  {
+   "t": "Remnya blong!",
+   "dur": 0.8,
+   "kps": 2.5,
+   "rentang": 8.7,
+   "nada": 17.1,
+   "turunNaik": -1.1,
+   "dB": 79.0
+  },
+  {
+   "t": "Pak Gimin lari, sekuat kaki pincangnya.",
+   "dur": 2.06,
+   "kps": 2.91,
+   "rentang": 13.0,
+   "nada": 7.1,
+   "turunNaik": -6.6,
+   "dB": 69.5
+  },
+  {
+   "t": "Sarungnya dikibahasin.",
+   "dur": 1.32,
+   "kps": 1.52,
+   "rentang": 4.4,
+   "nada": -0.4,
+   "turunNaik": -0.9,
+   "dB": 26.9
+  },
+  {
+   "t": "Lurus! Jangan belok! Masuk sini!",
+   "dur": 2.5,
+   "kps": 2.0,
+   "rentang": 4.5,
+   "nada": 16.7,
+   "turunNaik": 1.6,
+   "dB": 41.6
+  },
+  {
+   "t": "Trucknya lurus! Masuk ke jalan guntu.",
+   "dur": 2.04,
+   "kps": 2.94,
+   "rentang": 15.2,
+   "nada": 7.2,
+   "turunNaik": -13.5,
+   "dB": 42.8
+  },
+  {
+   "t": "Kerikil muncrat!",
+   "dur": 1.08,
+   "kps": 1.85,
+   "rentang": 8.4,
+   "nada": 4.4,
+   "turunNaik": 6.6,
+   "dB": -0.4
+  },
+  {
+   "t": "Rodanya tenggelam.",
+   "dur": 1.1,
+   "kps": 1.82,
+   "rentang": 5.8,
+   "nada": -0.3,
+   "turunNaik": -0.4,
+   "dB": 64.6
+  },
+  {
+   "t": "Pelan, makin pelan, berhenti.",
+   "dur": 3.12,
+   "kps": 1.28,
+   "rentang": 14.6,
+   "nada": -1.3,
+   "turunNaik": -5.8,
+   "dB": -43.2
+  },
+  {
+   "t": "Sejengkal dari ujung.",
+   "dur": 1.58,
+   "kps": 1.9,
+   "rentang": 6.7,
+   "nada": -2.5,
+   "turunNaik": -4.8,
+   "dB": 9.3
+  },
+  {
+   "t": "Truck itu, yang mau ngebongkar jalannya.",
+   "dur": 2.76,
+   "kps": 2.17,
+   "rentang": 5.0,
+   "nada": -3.2,
+   "turunNaik": -3.1,
+   "dB": 9.8
+  },
+  {
+   "t": "Dibalik tikungan, anak-anak masih nyebrang.",
+   "dur": 1.92,
+   "kps": 2.6,
+   "rentang": 9.2,
+   "nada": 0.2,
+   "turunNaik": -4.1,
+   "dB": 42.8
+  },
+  {
+   "t": "Sambil ketawa.",
+   "dur": 0.78,
+   "kps": 2.56,
+   "rentang": 3.8,
+   "nada": -4.9,
+   "turunNaik": -2.2,
+   "dB": 71.9
+  },
+  {
+   "t": "Nggak ada yang tahu.",
+   "dur": 0.78,
+   "kps": 5.13,
+   "rentang": 4.7,
+   "nada": -2.3,
+   "turunNaik": 3.6,
+   "dB": 77.9
+  },
+  {
+   "t": "Sopirnya turun, gemeteran.",
+   "dur": 1.68,
+   "kps": 1.79,
+   "rentang": 7.1,
+   "nada": -2.2,
+   "turunNaik": -0.9,
+   "dB": 68.0
+  },
+  {
+   "t": "Untung, belum dibongkar, Pak.",
+   "dur": 1.52,
+   "kps": 2.63,
+   "rentang": 6.6,
+   "nada": 12.0,
+   "turunNaik": 3.5,
+   "dB": 75.5
+  },
+  {
+   "t": "Pak Kades pucat.",
+   "dur": 0.94,
+   "kps": 3.19,
+   "rentang": 3.8,
+   "nada": -3.7,
+   "turunNaik": 1.8,
+   "dB": 73.2
+  },
+  {
+   "t": "Kenapa Pak Kades nggak bilang?",
+   "dur": 1.36,
+   "kps": 3.68,
+   "rentang": 6.1,
+   "nada": 11.3,
+   "turunNaik": 0.1,
+   "dB": 17.4
+  },
+  {
+   "t": "Udah, Pak. Di surat.",
+   "dur": 1.72,
+   "kps": 2.33,
+   "rentang": 6.9,
+   "nada": 4.2,
+   "turunNaik": 3.9,
+   "dB": 15.0
+  },
+  {
+   "t": "Suratnya baru dibuka.",
+   "dur": 1.22,
+   "kps": 2.46,
+   "rentang": 7.9,
+   "nada": 2.0,
+   "turunNaik": -6.1,
+   "dB": 54.9
+  },
+  {
+   "t": "Isinya cuma 3 kalimat.",
+   "dur": 1.52,
+   "kps": 2.63,
+   "rentang": 5.4,
+   "nada": -2.8,
+   "turunNaik": -2.7,
+   "dB": 67.7
+  },
+  {
+   "t": "Ini jalur penyelamat, kayak di jalan tol.",
+   "dur": 1.92,
+   "kps": 3.65,
+   "rentang": 5.5,
+   "nada": 4.0,
+   "turunNaik": 1.0,
+   "dB": 60.4
+  },
+  {
+   "t": "Kerikilnya harus gembur.",
+   "dur": 1.22,
+   "kps": 2.46,
+   "rentang": 5.5,
+   "nada": 1.5,
+   "turunNaik": -0.8,
+   "dB": 73.3
+  },
+  {
+   "t": "Jalannya harus kosong.",
+   "dur": 1.5,
+   "kps": 2.0,
+   "rentang": 7.6,
+   "nada": 5.9,
+   "turunNaik": -1.0,
+   "dB": -43.3
+  },
+  {
+   "t": "Pak Kades ngelirik kaki pincang itu.",
+   "dur": 1.56,
+   "kps": 3.85,
+   "rentang": 4.7,
+   "nada": -3.0,
+   "turunNaik": -2.9,
+   "dB": 45.1
+  },
+  {
+   "t": "Pak Gimin nunduk.",
+   "dur": 1.0,
+   "kps": 3.0,
+   "rentang": 1.8,
+   "nada": -4.1,
+   "turunNaik": -1.1,
+   "dB": -11.7
+  },
+  {
+   "t": "Waktu rem saya blong, Pak.",
+   "dur": 1.2,
+   "kps": 4.17,
+   "rentang": 5.6,
+   "nada": 1.3,
+   "turunNaik": -4.0,
+   "dB": 75.6
+  },
+  {
+   "t": "Jalan ini belum ada.",
+   "dur": 1.18,
+   "kps": 3.39,
+   "rentang": 4.2,
+   "nada": 2.2,
+   "turunNaik": 4.0,
+   "dB": 74.4
+  },
+  {
+   "t": "Besok subuhnya, Pak Gimin datang bawa cangkol.",
+   "dur": 2.22,
+   "kps": 3.15,
+   "rentang": 4.3,
+   "nada": -3.4,
+   "turunNaik": -0.8,
+   "dB": 71.4
+  },
+  {
+   "t": "Ternyata, Pak Kades udah nyangkul duluan.",
+   "dur": 2.12,
+   "kps": 2.83,
+   "rentang": 3.2,
+   "nada": -4.2,
+   "turunNaik": -3.6,
+   "dB": 43.4
+  },
+  {
+   "t": "Mudah-mudahan nggak kepakek lagi, Pak.",
+   "dur": 1.3,
+   "kps": 3.85,
+   "rentang": 8.3,
+   "nada": 4.4,
+   "turunNaik": 6.9,
+   "dB": 73.0
+  }
+ ],
+ "teks": "Bapak ini bikin jalan, ujungnya sengaja dibuntuin. Ada yang lewat, diusir. Warga ngakak. Hahaha, terus buat apa, Pak? Pak Gimin cuma bilang, Mudah-mudahan gak pernah kepake. Pak Kades marah. Sekali bikin masalah, saya bongkar! Pak Gimin nyodorin surat, gak dibaca. Padahal itu tanah terakhirnya. Ditawar mahal buat warung, dia tolak. Anehnya lagi, jalannya nanjak, isinya krikil, tebal. Tiap subuh, sambil pincang, dia cangkulin. Mau nanam batu, Pak? Suatu sore, ada yang nekat lewat. Sekejap, motornya amblas. Tuh kan, jebakan! Biar dapat ongkos narik! Tapi motornya dia tarik sendiri. Dikasih uang, dia geleng. Malah buru-buru ngeratain trikonya lagi. Pak Kades habis sabar. Besoknya, truck pengangkut dipanggil. Siang itu, bel sekolah bunyi. Anak-anak nyebrang, dibalik tikungan. Dari atas turunan, trucknya kelihatan. Tapi kok, makin kencang? Kelakson, panjang! Remnya blong! Pak Gimin lari, sekuat kaki pincangnya. Sarungnya dikibahasin. Lurus! Jangan belok! Masuk sini! Trucknya lurus! Masuk ke jalan guntu. Kerikil muncrat! Rodanya tenggelam. Pelan, makin pelan, berhenti. Sejengkal dari ujung. Truck itu, yang mau ngebongkar jalannya. Dibalik tikungan, anak-anak masih nyebrang. Sambil ketawa. Nggak ada yang tahu. Sopirnya turun, gemeteran. Untung, belum dibongkar, Pak. Pak Kades pucat. Kenapa Pak Kades nggak bilang? Udah, Pak. Di surat. Suratnya baru dibuka. Isinya cuma 3 kalimat. Ini jalur penyelamat, kayak di jalan tol. Kerikilnya harus gembur. Jalannya harus kosong. Pak Kades ngelirik kaki pincang itu. Pak Gimin nunduk. Waktu rem saya blong, Pak. Jalan ini belum ada. Besok subuhnya, Pak Gimin datang bawa cangkol. Ternyata, Pak Kades udah nyangkul duluan. Mudah-mudahan nggak kepakek lagi, Pak."
+}

@@ -1,0 +1,56 @@
+/* LAB "AIR HUJAN": node lembar.js Lab.html LabHujan _cek/aset.jpg 1 99 1 360 */
+(() => {
+  "use strict";
+  const K = Kerangka.buat({ sinematik: { bloom: 0.2, ambang: 1.5, ao: 0 } }), { v3, scene } = K, P = Math.PI, PH = PropHujan, S = SetHujan.buat(K), N = {};
+  ["nala", "nala_almamater", "bu_darsih"].forEach((n) => (N[n] = K.tk(n)));
+  const BENDA = {}, bd = (n, o) => { BENDA[n] = o; scene.add(o); return o; }, KARTU = [];
+  const kartu = (n, w, p, l, mm, a, ex) => KARTU.push(Object.assign({ t: KARTU.length * 3, d: 3, n, w, m: w === "malam" ? "malam" : "cerah", sisip: true, lebar: true, luncur: false, isi: w === "malam" ? 0.3 : w === "mendung" ? 0.8 : 1.35, c: () => ({ p: v3(...p), l: v3(...l), mm, gg: 0 }), a: (s, t) => { S.lampu(w === "malam" ? 1 : 0); S.atur({}); a && a(s, t); } }, ex || {}));
+  const diri = (k, x, z, a, t, e) => { Gerak.diam(k, t, { asal: [x, z], arah: a || 0 }); k.root.visible = true; k.setEkspresiLangsung(e || "kalem"); k.tangan("L", "santai"); k.tangan("R", "santai"); };
+  const taruh = (o, x, y, z, ry, rx, rz) => { o.visible = true; o.position.set(x, y, z); o.rotation.set(rx || 0, ry || 0, rz || 0); return o; };
+  const meja = bd("mejaLab", new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.05, 0.7), new THREE.MeshStandardMaterial({ color: new THREE.Color("#a87a4c").convertSRGBToLinear(), roughness: 0.8 }))); meja.receiveShadow = true;
+  const Y = 1.0, X0 = 40, Z = 4.6, mj = () => taruh(meja, X0, Y - 0.025, Z);   // studio di x 40 (jauh dari set)
+  const ff = bd("ff", PH.firstFlush()), ff2 = bd("ff2", PH.firstFlush());
+  const dr = [0, 1, 2, 3, 4].map((i) => bd("drum" + i, PH.drum()));
+  ["freezer", "esKepal", "esPecah", "coolBox", "gerobakCool", "jaketGantung", "amplopUKT", "pikap", "buku", "bukuTutup", "kuasRoll", "emberCat", "sikat", "kalender10", "hpStory"].forEach((n) => bd(n, PH[n]({})));
+  const es1 = bd("es1", PH.esBatu({ keruh: false, s: 2 })), es2 = bd("es2", PH.esBatu({ keruh: true, s: 2 })), ka1 = bd("ka1", PH.kantongEs({})), ka2 = bd("ka2", PH.kantongEs({ keruh: true })), sr1 = bd("sr1", PH.serutan({})), sr2 = bd("sr2", PH.serutan({}));
+  const cb2 = bd("cb2", PH.coolBox({ tutup: 1, isi: "keruh" })), cb3 = bd("cb3", PH.coolBox({ tutup: 1, isi: "kepal" }));
+  const fz2 = bd("fz2", PH.freezer({ isi: 0.9 }));
+  const jer = bd("jer", PropTelur.jeriken({})), panci = bd("panci", PropRush.panciRebus({})), cobek = bd("cobek", PropRush.cobek({})), flag = bd("flag", PropRush.labelGame("RED FLAG", { lebar: 0.9, warna: "#ff3a3a" }));
+  const pjD = PH.penjelasDrum(), pjD2 = PH.penjelasDrum(), pjE = PH.penjelasEs(), pjA = PH.penjelasAtap(); [pjD, pjD2, pjE, pjA].forEach((p, i) => bd("pj" + i, p.grup));
+  const sembunyi = () => Object.values(BENDA).forEach((o) => (o.visible = false));
+  const lepas = () => { sembunyi(); Object.values(N).forEach((k) => (k.root.visible = false)); };
+  const SET = (w, a) => (s, t) => { lepas(); S.grup.visible = false; a(s, t); };
+
+  kartu("A1 first flush: kosong / air naik / bola menyumbat", "siang", [X0 + 0.4, 1.3, 8.2], [X0 + 0.4, 1.05, 4], 34, SET(0, (s, t) => { taruh(ff, X0 - 0.9, 0, 4, 0).userData.air(0.4); ff.userData.potong(true); taruh(ff2, X0 + 0.7, 0, 4, 0).userData.air(1); ff2.userData.potong(true); taruh(dr[0], X0 + 1.5, 0, 4).userData.isi(0.5); }));
+  kartu("A2 first flush: keran menyembur + alir ke drum", "siang", [X0 + 1.6, 1.2, 6.3], [X0 + 0.3, 0.9, 4], 38, SET(0, (s, t) => { taruh(ff, X0, 0, 4, 0); ff.userData.potong(false); ff.userData.air(1); ff.userData.semburan(1, t); ff.userData.alir(1); taruh(dr[0], X0 + 0.8, 0, 4).userData.isi(0.6); }));
+  kartu("A3 makro bola & lubang (potong)", "siang", [X0 + 0.25, 1.15, 4.55], [X0, 1.08, 4], 40, SET(0, () => { taruh(ff, X0, 0, 4, 0); ff.userData.potong(true); ff.userData.air(1); }));
+  kartu("A4 drum: biru, hijau+lumut (buka), karung, hitam, bening", "siang", [X0, 2.2, 8.8], [X0, 0.5, 4], 36, SET(0, (s, t) => { [["bening", 0, 0, 0, 0.7], ["hijau", 1, 0, 0, 0.8], ["bening", 0, 1, 0, 0.5], ["bening", 0, 1, 1, 0.8], ["bening", 0, 0, 1, 0.9]].forEach(([a, l, kr, c, isi], i) => { const d = taruh(dr[i], X0 - 1.4 + i * 0.7, 0, 4); d.userData.air(a); d.userData.lumut(l); d.userData.karung(kr); d.userData.cat(c); d.userData.isi(isi); d.userData.tutup(i === 1 || i === 4 ? 1 : 0); }); }));
+  kartu("A5 freezer tutup/buka + panci", "siang", [X0, 1.9, 7.4], [X0, 0.6, 4], 38, SET(0, (s, t) => { taruh(BENDA.freezer, X0 - 0.6, 0, 4); BENDA.freezer.userData.tutup(0); taruh(fz2, X0 + 0.6, 0, 4); fz2.userData.tutup(1); }));
+  kartu("A6 es: bening/keruh, kantong, pecah, serutan", "siang", [X0, 1.32, 5.4], [X0, 1.05, 4.6], 45, SET(0, () => { mj(); taruh(es1, X0 - 0.45, Y + 0.13, Z); taruh(es2, X0 - 0.27, Y + 0.13, Z); taruh(ka1, X0 - 0.08, Y, Z); taruh(ka2, X0 + 0.06, Y, Z); taruh(BENDA.esPecah, X0 + 0.24, Y, Z); taruh(sr1, X0 + 0.45, Y, Z - 0.05); }));
+  kartu("A7 makro es pecah bergelembung", "siang", [X0 + 0.24, 1.14, 4.86], [X0 + 0.24, 1.04, 4.6], 40, SET(0, () => { mj(); taruh(BENDA.esPecah, X0 + 0.24, Y, Z); }));
+  kartu("A8 es kepal + serutan", "siang", [X0, 1.2, 5.05], [X0, 1.06, 4.6], 45, SET(0, () => { mj(); taruh(BENDA.esKepal, X0 - 0.08, Y, Z); taruh(sr2, X0 + 0.12, Y, Z); taruh(cobek, X0 + 0.32, Y, Z - 0.05); }));
+  kartu("A9 cool box isi campur/keruh/kepal + gerobak", "siang", [X0, 1.9, 7.0], [X0, 0.5, 4], 40, SET(0, () => { taruh(BENDA.gerobakCool, X0 - 1.2, 0, 4, 0.4); taruh(cb2, X0, 0, 4); taruh(cb3, X0 + 0.9, 0, 4); BENDA.coolBox.visible = false; }));
+  kartu("A10 jaket di paku, kalender, hp story", "siang", [X0 + 0.1, 1.45, 5.9], [X0 + 0.1, 1.35, 3.95], 36, SET(0, () => { taruh(BENDA.jaketGantung, X0 - 0.35, 1.75, 3.95); taruh(BENDA.kalender10, X0 + 0.25, 1.55, 3.95); taruh(BENDA.hpStory, X0 + 0.5, 1.3, 4.1, -0.2); }));
+  kartu("A11 amplop UKT, buku tulis, buku tutup, kuas, cat, sikat", "siang", [X0, 1.75, 5.85], [X0, 1.02, 4.6], 45, SET(0, () => { mj(); taruh(BENDA.amplopUKT, X0 - 0.5, Y, Z); const b = taruh(BENDA.buku, X0 - 0.1, Y, Z); b.userData.tulis([{ t: "Modal  Rp4.000.000" }, { t: "1.000 × Rp2.000" }, { t: "= Rp2.000.000" }, { t: "Rugi  −Rp2.000.000", merah: true }], 99, 1, 1); taruh(BENDA.bukuTutup, X0 + 0.2, Y, Z, 0.2); taruh(BENDA.kuasRoll, X0 + 0.38, Y + 0.035, Z, 0, 0, 0); taruh(BENDA.emberCat, X0 + 0.55, Y, Z - 0.1); taruh(BENDA.sikat, X0 + 0.35, Y + 0.02, Z + 0.2, 0.5); }));
+  kartu("A12 pikap + jeriken + label RED FLAG", "siang", [X0 + 3, 2.4, 9.5], [X0, 1.0, 4], 34, SET(0, () => { taruh(BENDA.pikap, X0, 0, 4, 0.2); taruh(jer, X0 + 2.6, 0, 5.2); taruh(flag, X0 - 1.2, 2.6, 5); }));
+  kartu("A13 penjelas drum: cahaya + lumut / hitam", "siang", [X0, 1.2, 9.2], [X0, 0.85, 4], 34, SET(0, () => { taruh(pjD.grup, X0 - 1.0, 0, 4); pjD.set({ cahaya: 1, lumut: 1, hitam: 0 }); taruh(pjD2.grup, X0 + 1.0, 0, 4); pjD2.set({ cahaya: 1, lumut: 0, hitam: 1 }); }));
+  kartu("A14 penjelas es membeku + atap", "siang", [X0, 1.2, 9.4], [X0, 0.9, 4], 34, SET(0, () => { taruh(pjE.grup, X0 - 1.1, 0, 4); pjE.set({ beku: 0.8 }); taruh(pjA.grup, X0 + 1.2, 0, 4, -0.5); pjA.set({ hujan: 0.6 }); }));
+  kartu("C1 pemeran + drum + ff (skala)", "siang", [X0, 1.4, 9.0], [X0, 0.95, 4], 34, SET(0, (s, t) => { taruh(ff, X0 + 0.3, 0, 3.6, 0); ff.userData.potong(false); ff.userData.air(0); ff.userData.semburan(0, t); taruh(dr[0], X0 + 1.1, 0, 3.6); dr[0].userData.tutup(0); dr[0].userData.karung(0); dr[0].userData.cat(0); diri(N.nala, X0 - 0.4, 4.3, 0.2, t, "senang"); diri(N.bu_darsih, X0 - 1.3, 4.3, 0.3, t, "licik"); }));
+  const LS = (fn) => (s, t) => { lepas(); S.grup.visible = true; fn(s, t); };
+  kartu("S1 hook: teras pagi, jaket di paku, keran menyembur", "pagi", [4.4, 0.75, 3.2], [2.7, 1.2, -0.2], 34, LS((s, t) => { S.atur({ isi: 0.3 }); S.ff.userData.air(1); S.ff.userData.semburan(1, t); diri(N.nala, 2.45, 0.35, 0.5, t, "kalem"); }));
+  kartu("S2 teras + drum + first flush (lebar)", "siang", [1.8, 2.0, 7.2], [2.3, 1.0, -1.0], 36, LS((s, t) => { S.atur({ isi: 0.7 }); diri(N.nala, 1.2, 0.6, 0.2, t, "senang"); }));
+  kartu("S3 deretan drum hitam berkarung", "mendung", [6.6, 2.0, 2.6], [4.2, 0.7, -1.4], 34, LS((s, t) => { S.atur({ karung: 1, cat: 1, isi: 0.9 }); diri(N.nala, 5.4, -0.6, -1.2, t, "senang"); }));
+  kartu("S4 rumah Bu Darsih + jeriken (dari teras)", "siang", [3.4, 1.6, 1.0], [-0.4, 1.0, 8.2], 32, LS((s, t) => { diri(N.bu_darsih, -1.5, 8.3, P, t, "licik"); diri(N.nala, 2.4, 1.2, -0.6, t); }));
+  kartu("S5 dapur: freezer + panci", "siang", [-3.4, 1.6, 1.0], [-4.6, 0.9, -3.6], 36, LS((s, t) => { S.atur({ nFreezer: 3 }); diri(N.nala, -4.0, -3.4, -0.4, t); }));
+  kartu("S6 sumur kemarau (tanah retak)", "siang", [-6.0, 1.6, 5.2], [-8, 0.7, 1.4], 34, LS((s, t) => { S.atur({ kemarau: 1 }); diri(N.bu_darsih, -7.1, 2.0, -1.2, t, "sedih"); }));
+  kartu("S7 drone: laut ke kampung", "siang", [2, 18, -30], [1, 0, -2], 40, LS((s, t) => { S.atur({}); }));
+  kartu("S8 warung es teh dekat dermaga", "siang", [26.2, 1.6, 0.6], [27.6, 1.0, -6], 36, LS((s, t) => { diri(N.nala, 26.4, -4.4, 0.6, t); }));
+  kartu("S9 pasar ikan TPI", "pagi", [-27.4, 1.7, 0.2], [-26.4, 0.9, -5.8], 38, LS((s, t) => { diri(N.nala, -24.9, -3.6, P + 0.7, t); }));
+  kartu("S10 loket kampus", "siang", [-70, 1.6, 4.2], [-70, 1.2, -1.0], 36, LS((s, t) => { diri(N.nala_almamater, -69.7, -0.3, P, t, "senang"); }));
+  kartu("S11 depan SD", "siang", [S.T.sd.x + 1, 1.7, S.T.sd.z + 6], [S.T.sd.x, 1.0, S.T.sd.z], 36, LS((s, t) => { diri(N.nala, S.T.sd.x + 0.6, S.T.sd.z + 1.5, P, t); }));
+  kartu("S12 teras malam + buku", "malam", [-0.6, 1.6, 1.3], [-1.3, 0.9, -1.0], 36, LS((s, t) => { S.lampu(1); S.buku.userData.tulis([{ t: "Modal  Rp4.000.000" }, { t: "1.000 × Rp2.000" }, { t: "= Rp2.000.000" }], 99, 1, 1); diri(N.nala, -1.3, -1.65, 0, t, "sedih"); }));
+  kartu("S13 penjelas: drum/es/atap", "siang", [0, 1.6, 127.5], [0, 0.8, 120], 40, LS(() => { S.penjelas.drum.set({ cahaya: 1, lumut: 0.8 }); S.penjelas.es.set({ beku: 0.6 }); S.penjelas.atap.set({ hujan: 0.5 }); }));
+  kartu("S14 pikap + gerobak cool box di jalan", "siang", [7.6, 2.1, 0.8], [3.6, 0.8, 4.4], 40, LS((s, t) => { S.atur({ pikap: true, gerobak: true }); diri(N.nala, 2.6, 4.2, 2.2, t); }));
+  K.mulai({ nama: "LabHujan", DUR: KARTU.length * 3, SHOT: KARTU, BENDA: Object.values(BENDA), KATA: [], pusatZ: true, SUB: { kata: 2 }, GRADE: { cerah: { sat: 1.08, kon: 1.06, suhu: 0.05, exp: 0.74, vig: 0.16 } }, reset() {} });
+  window.LabHujan.SHOT = KARTU; window.LabHujan.R = K.R; window.LabHujan.K = K;
+})();

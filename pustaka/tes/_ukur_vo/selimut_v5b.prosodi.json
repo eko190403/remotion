@@ -1,0 +1,486 @@
+{
+ "ringkas": {
+  "nama": "selimut_v5b",
+  "durasi": 101.7,
+  "kata": 195,
+  "kps": 1.92,
+  "nada_sd_semiton": 5.37,
+  "nada_rentang_p5_p95": 16.4,
+  "rentang_kalimat_rata": 11.1,
+  "tempo_kalimat_sd": 0.47,
+  "tempo_kalimat_min_max": [
+   1.2,
+   3.6
+  ],
+  "keras_kalimat_sd_dB": 8.23,
+  "jeda_n": 58,
+  "jeda_median": 0.27,
+  "jeda_p90": 0.52,
+  "jeda_gt_0_5": 8,
+  "akhir_turun_pct": 56.0,
+  "akhir_naik_pct": 20.0,
+  "kata_ditekan_pct": 3.6,
+  "contoh_tekan": [
+   "kos,",
+   "dia",
+   "Rico?",
+   "Ngebul.",
+   "Pasti",
+   "Dia",
+   "Rico,"
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Satu kos, gasnya beli sendiri-sendiri.",
+   "dur": 2.76,
+   "kps": 1.81,
+   "rentang": 11.2,
+   "nada": -1.0,
+   "turunNaik": -3.0,
+   "dB": 60.5
+  },
+  {
+   "t": "Tapi cuma tabung dia yang nggak pernah habis.",
+   "dur": 2.46,
+   "kps": 3.25,
+   "rentang": 14.1,
+   "nada": -0.8,
+   "turunNaik": -15.4,
+   "dB": 61.4
+  },
+  {
+   "t": "Tabung Rico?",
+   "dur": 0.56,
+   "kps": 3.57,
+   "rentang": 13.9,
+   "nada": -2.8,
+   "turunNaik": 5.8,
+   "dB": 71.2
+  },
+  {
+   "t": "Dua minggu. Kosong.",
+   "dur": 1.86,
+   "kps": 1.61,
+   "rentang": 7.8,
+   "nada": 2.9,
+   "turunNaik": -3.2,
+   "dB": 55.5
+  },
+  {
+   "t": "Pasti dia nyolong gasnya Rico!",
+   "dur": 1.92,
+   "kps": 2.6,
+   "rentang": 12.2,
+   "nada": 11.0,
+   "turunNaik": -13.8,
+   "dB": 65.7
+  },
+  {
+   "t": "Tuduhan pertama.",
+   "dur": 0.88,
+   "kps": 2.27,
+   "rentang": 13.5,
+   "nada": 3.3,
+   "turunNaik": -7.6,
+   "dB": 68.9
+  },
+  {
+   "t": "Dia jarang masak.",
+   "dur": 1.52,
+   "kps": 1.97,
+   "rentang": 8.3,
+   "nada": -2.1,
+   "turunNaik": -1.6,
+   "dB": 53.6
+  },
+  {
+   "t": "Salah.",
+   "dur": 0.64,
+   "kps": 1.56,
+   "rentang": 21.8,
+   "nada": -3.3,
+   "turunNaik": -1.9,
+   "dB": 43.0
+  },
+  {
+   "t": "Tiap sore dia masak nasi.",
+   "dur": 2.0,
+   "kps": 2.5,
+   "rentang": 8.2,
+   "nada": 2.1,
+   "turunNaik": -1.5,
+   "dB": 56.1
+  },
+  {
+   "t": "Tapi anehnya, kompornya cuma nyala 5 menit.",
+   "dur": 3.26,
+   "kps": 2.15,
+   "rentang": 13.6,
+   "nada": 1.4,
+   "turunNaik": -5.7,
+   "dB": 60.6
+  },
+  {
+   "t": "Pancinya dibawa masuk kamar.",
+   "dur": 1.84,
+   "kps": 2.17,
+   "rentang": 6.7,
+   "nada": -3.5,
+   "turunNaik": 0.7,
+   "dB": 64.1
+  },
+  {
+   "t": "Pintunya dikunci.",
+   "dur": 1.14,
+   "kps": 1.75,
+   "rentang": 9.5,
+   "nada": 2.8,
+   "turunNaik": -4.3,
+   "dB": 70.9
+  },
+  {
+   "t": "Sejam kemudian, nasinya keluar.",
+   "dur": 1.94,
+   "kps": 2.06,
+   "rentang": 12.9,
+   "nada": -1.2,
+   "turunNaik": 3.6,
+   "dB": 68.4
+  },
+  {
+   "t": "Mateng.",
+   "dur": 0.64,
+   "kps": 1.56,
+   "rentang": 7.4,
+   "nada": -3.6,
+   "turunNaik": -4.8,
+   "dB": 48.3
+  },
+  {
+   "t": "Ngebul.",
+   "dur": 0.56,
+   "kps": 1.79,
+   "rentang": 9.0,
+   "nada": 3.0,
+   "turunNaik": -4.2,
+   "dB": 74.6
+  },
+  {
+   "t": "Pasti ada rice cooker.",
+   "dur": 1.86,
+   "kps": 2.15,
+   "rentang": 24.1,
+   "nada": -7.6,
+   "turunNaik": -8.3,
+   "dB": 62.2
+  },
+  {
+   "t": "Kamarnya diperiksa.",
+   "dur": 1.28,
+   "kps": 1.56,
+   "rentang": 13.5,
+   "nada": 2.9,
+   "turunNaik": -7.1,
+   "dB": 59.2
+  },
+  {
+   "t": "Nggak ada rice cooker.",
+   "dur": 1.1,
+   "kps": 3.64,
+   "rentang": 10.2,
+   "nada": 0.2,
+   "turunNaik": 1.9,
+   "dB": 70.0
+  },
+  {
+   "t": "Colokannya cuma satu buat cas HP.",
+   "dur": 2.4,
+   "kps": 2.5,
+   "rentang": 9.1,
+   "nada": 1.2,
+   "turunNaik": -2.9,
+   "dB": 62.5
+  },
+  {
+   "t": "Selang dia dicek.",
+   "dur": 1.06,
+   "kps": 2.83,
+   "rentang": 9.0,
+   "nada": 2.2,
+   "turunNaik": -2.2,
+   "dB": 53.4
+  },
+  {
+   "t": "Nggak nyambung ke mana-mana.",
+   "dur": 1.68,
+   "kps": 2.38,
+   "rentang": 7.3,
+   "nada": -3.1,
+   "turunNaik": -0.4,
+   "dB": 60.1
+  },
+  {
+   "t": "Bukos kasih waktu seminggu.",
+   "dur": 1.68,
+   "kps": 2.38,
+   "rentang": 12.6,
+   "nada": -2.2,
+   "turunNaik": -12.9,
+   "dB": 59.3
+  },
+  {
+   "t": "Ketauan nyolong, angkat kaki.",
+   "dur": 1.96,
+   "kps": 2.04,
+   "rentang": 12.8,
+   "nada": -4.2,
+   "turunNaik": 0.2,
+   "dB": 57.7
+  },
+  {
+   "t": "Hari ke-6, Rico nyelonong masuk.",
+   "dur": 2.18,
+   "kps": 2.29,
+   "rentang": 10.4,
+   "nada": -1.7,
+   "turunNaik": -10.8,
+   "dB": 63.8
+  },
+  {
+   "t": "Di kasur, ada yang lagi diselimutin.",
+   "dur": 2.4,
+   "kps": 2.5,
+   "rentang": 9.8,
+   "nada": -0.7,
+   "turunNaik": 2.9,
+   "dB": 60.9
+  },
+  {
+   "t": "Lengkap sama bantal.",
+   "dur": 1.1,
+   "kps": 2.73,
+   "rentang": 12.8,
+   "nada": -2.7,
+   "turunNaik": -12.3,
+   "dB": 67.7
+  },
+  {
+   "t": "Selimutnya dibuka.",
+   "dur": 0.96,
+   "kps": 2.08,
+   "rentang": 15.9,
+   "nada": 2.0,
+   "turunNaik": -7.1,
+   "dB": 64.4
+  },
+  {
+   "t": "Isinya panci.",
+   "dur": 1.66,
+   "kps": 1.2,
+   "rentang": 12.0,
+   "nada": 8.0,
+   "turunNaik": 3.9,
+   "dB": 54.7
+  },
+  {
+   "t": "Nasinya masih panas.",
+   "dur": 1.56,
+   "kps": 1.92,
+   "rentang": 7.0,
+   "nada": 9.3,
+   "turunNaik": 17.9,
+   "dB": 58.1
+  },
+  {
+   "t": "Ternyata panas yang udah masuk susah keluar.",
+   "dur": 3.14,
+   "kps": 2.23,
+   "rentang": 14.1,
+   "nada": -2.4,
+   "turunNaik": -2.7,
+   "dB": 60.8
+  },
+  {
+   "t": "Ketahan selimut.",
+   "dur": 1.14,
+   "kps": 1.75,
+   "rentang": 13.5,
+   "nada": 2.4,
+   "turunNaik": -10.4,
+   "dB": 51.5
+  },
+  {
+   "t": "Nasinya mateng sendiri, tanpa api.",
+   "dur": 2.78,
+   "kps": 1.8,
+   "rentang": 8.4,
+   "nada": 3.2,
+   "turunNaik": -0.6,
+   "dB": 56.4
+  },
+  {
+   "t": "Zaman perang, pemerintah Inggris nyuruh warganya masak begini.",
+   "dur": 3.7,
+   "kps": 2.16,
+   "rentang": 8.6,
+   "nada": -0.6,
+   "turunNaik": -6.1,
+   "dB": 66.2
+  },
+  {
+   "t": "Bahan bakarnya dijatah.",
+   "dur": 1.48,
+   "kps": 2.03,
+   "rentang": 7.4,
+   "nada": -3.4,
+   "turunNaik": 5.3,
+   "dB": 62.5
+  },
+  {
+   "t": "Pancinya dimasukin kotak isi jerami.",
+   "dur": 2.22,
+   "kps": 2.25,
+   "rentang": 9.3,
+   "nada": -0.2,
+   "turunNaik": -3.4,
+   "dB": 68.5
+  },
+  {
+   "t": "Gas dia awet.",
+   "dur": 1.18,
+   "kps": 2.54,
+   "rentang": 9.6,
+   "nada": 1.2,
+   "turunNaik": 8.9,
+   "dB": 57.9
+  },
+  {
+   "t": "Dia nggak nyolong.",
+   "dur": 1.1,
+   "kps": 2.73,
+   "rentang": 11.1,
+   "nada": 3.8,
+   "turunNaik": 0.5,
+   "dB": 62.3
+  },
+  {
+   "t": "Tapi tunggu, Rico ikut nyelimutin pancinya.",
+   "dur": 3.02,
+   "kps": 1.99,
+   "rentang": 13.0,
+   "nada": 1.1,
+   "turunNaik": -10.8,
+   "dB": 58.2
+  },
+  {
+   "t": "Harusnya awet juga.",
+   "dur": 1.02,
+   "kps": 2.94,
+   "rentang": 17.9,
+   "nada": 1.0,
+   "turunNaik": 7.1,
+   "dB": 64.4
+  },
+  {
+   "t": "Seminggu, tabungnya kosong lagi.",
+   "dur": 2.1,
+   "kps": 1.9,
+   "rentang": 13.7,
+   "nada": 2.1,
+   "turunNaik": -9.7,
+   "dB": 65.5
+  },
+  {
+   "t": "Selangnya ditelusuri.",
+   "dur": 1.08,
+   "kps": 1.85,
+   "rentang": 8.3,
+   "nada": -1.8,
+   "turunNaik": 3.4,
+   "dB": 66.4
+  },
+  {
+   "t": "Dari tabung Rico ke belakang lemari.",
+   "dur": 2.24,
+   "kps": 2.68,
+   "rentang": 12.7,
+   "nada": -1.4,
+   "turunNaik": -6.4,
+   "dB": 65.3
+  },
+  {
+   "t": "Nembus tembok.",
+   "dur": 1.42,
+   "kps": 1.41,
+   "rentang": 3.8,
+   "nada": 5.6,
+   "turunNaik": 1.8,
+   "dB": 48.5
+  },
+  {
+   "t": "Ujungnya dikompor warung nasi bukos.",
+   "dur": 2.52,
+   "kps": 1.98,
+   "rentang": 11.2,
+   "nada": -2.2,
+   "turunNaik": 0.8,
+   "dB": 65.6
+  },
+  {
+   "t": "Itu...",
+   "dur": 0.14,
+   "kps": 7.14,
+   "rentang": 0.0,
+   "nada": 0.0,
+   "turunNaik": 0.0,
+   "dB": 24.1
+  },
+  {
+   "t": "selang lama.",
+   "dur": 0.82,
+   "kps": 2.44,
+   "rentang": 6.6,
+   "nada": 11.8,
+   "turunNaik": 5.2,
+   "dB": 70.9
+  },
+  {
+   "t": "Pantes nuduhnya paling kenceng.",
+   "dur": 2.1,
+   "kps": 1.9,
+   "rentang": 7.0,
+   "nada": -1.2,
+   "turunNaik": -0.8,
+   "dB": 59.3
+  },
+  {
+   "t": "Hari ketujuh, yang angkat kaki bukan dia,",
+   "dur": 2.38,
+   "kps": 2.94,
+   "rentang": 12.0,
+   "nada": -2.0,
+   "turunNaik": -8.2,
+   "dB": 65.1
+  },
+  {
+   "t": "tapi selang cabangnya.",
+   "dur": 1.26,
+   "kps": 2.38,
+   "rentang": 8.8,
+   "nada": -2.8,
+   "turunNaik": -8.2,
+   "dB": 66.5
+  },
+  {
+   "t": "Tabung Rico, sekarang bukos yang beliin.",
+   "dur": 2.56,
+   "kps": 2.34,
+   "rentang": 8.6,
+   "nada": -2.7,
+   "turunNaik": -3.8,
+   "dB": 59.4
+  }
+ ],
+ "teks": "Satu kos, gasnya beli sendiri-sendiri. Tapi cuma tabung dia yang nggak pernah habis. Tabung Rico? Dua minggu. Kosong. Pasti dia nyolong gasnya Rico! Tuduhan pertama. Dia jarang masak. Salah. Tiap sore dia masak nasi. Tapi anehnya, kompornya cuma nyala 5 menit. Pancinya dibawa masuk kamar. Pintunya dikunci. Sejam kemudian, nasinya keluar. Mateng. Ngebul. Pasti ada rice cooker. Kamarnya diperiksa. Nggak ada rice cooker. Colokannya cuma satu buat cas HP. Selang dia dicek. Nggak nyambung ke mana-mana. Bukos kasih waktu seminggu. Ketauan nyolong, angkat kaki. Hari ke-6, Rico nyelonong masuk. Di kasur, ada yang lagi diselimutin. Lengkap sama bantal. Selimutnya dibuka. Isinya panci. Nasinya masih panas. Ternyata panas yang udah masuk susah keluar. Ketahan selimut. Nasinya mateng sendiri, tanpa api. Zaman perang, pemerintah Inggris nyuruh warganya masak begini. Bahan bakarnya dijatah. Pancinya dimasukin kotak isi jerami. Gas dia awet. Dia nggak nyolong. Tapi tunggu, Rico ikut nyelimutin pancinya. Harusnya awet juga. Seminggu, tabungnya kosong lagi. Selangnya ditelusuri. Dari tabung Rico ke belakang lemari. Nembus tembok. Ujungnya dikompor warung nasi bukos. Itu... selang lama. Pantes nuduhnya paling kenceng. Hari ketujuh, yang angkat kaki bukan dia, tapi selang cabangnya. Tabung Rico, sekarang bukos yang beliin."
+}

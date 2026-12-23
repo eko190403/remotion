@@ -1,0 +1,225 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Impact,78,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,70,70,192,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.10,0:00:00.30,Default,,0,0,0,,{\c&H0000FFFF&\b1}HARI{\rDefault} PERTAMAMU
+Dialogue: 0,0:00:00.30,0:00:00.80,Default,,0,0,0,,HARI {\c&H0000FFFF&\b1}PERTAMAMU{\rDefault}
+Dialogue: 0,0:00:00.80,0:00:01.10,Default,,0,0,0,,{\c&H0000FFFF&\b1}RESMI{\rDefault} BEKERJA
+Dialogue: 0,0:00:01.10,0:00:01.50,Default,,0,0,0,,RESMI {\c&H0000FFFF&\b1}BEKERJA{\rDefault}
+Dialogue: 0,0:00:01.50,0:00:01.70,Default,,0,0,0,,{\c&H0000FFFF&\b1}JADI{\rDefault} JURU
+Dialogue: 0,0:00:01.70,0:00:02.00,Default,,0,0,0,,JADI {\c&H0000FFFF&\b1}JURU{\rDefault}
+Dialogue: 0,0:00:02.00,0:00:02.30,Default,,0,0,0,,{\c&H0000FFFF&\b1}TULIS{\rDefault} BAJAK
+Dialogue: 0,0:00:02.30,0:00:02.60,Default,,0,0,0,,TULIS {\c&H0000FFFF&\b1}BAJAK{\rDefault}
+Dialogue: 0,0:00:02.60,0:00:03.20,Default,,0,0,0,,{\c&H0000FFFF&\b1}LAUT.{\rDefault}
+Dialogue: 0,0:00:04.10,0:00:04.40,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAMU{\rDefault} KIRA,
+Dialogue: 0,0:00:04.40,0:00:04.80,Default,,0,0,0,,KAMU {\c&H0000FFFF&\b1}KIRA,{\rDefault}
+Dialogue: 0,0:00:05.10,0:00:05.50,Default,,0,0,0,,{\c&H0000FFFF&\b1}TUGASMU{\rDefault} CUMA
+Dialogue: 0,0:00:05.50,0:00:05.80,Default,,0,0,0,,TUGASMU {\c&H0000FFFF&\b1}CUMA{\rDefault}
+Dialogue: 0,0:00:05.80,0:00:06.30,Default,,0,0,0,,{\c&H0000FFFF&\b1}MENGHITUNG{\rDefault} TUMPUKAN
+Dialogue: 0,0:00:06.30,0:00:06.70,Default,,0,0,0,,MENGHITUNG {\c&H0000FFFF&\b1}TUMPUKAN{\rDefault}
+Dialogue: 0,0:00:06.70,0:00:07.20,Default,,0,0,0,,{\c&H0000FFFF&\b1}EMAS,{\rDefault} TAPI
+Dialogue: 0,0:00:07.20,0:00:07.50,Default,,0,0,0,,EMAS, {\c&H0000FFFF&\b1}TAPI{\rDefault}
+Dialogue: 0,0:00:07.50,0:00:07.70,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAMU{\rDefault} MALAH
+Dialogue: 0,0:00:07.70,0:00:08.00,Default,,0,0,0,,KAMU {\c&H0000FFFF&\b1}MALAH{\rDefault}
+Dialogue: 0,0:00:08.00,0:00:08.40,Default,,0,0,0,,{\c&H0000FFFF&\b1}DIKEPUNG{\rDefault} ANTREAN
+Dialogue: 0,0:00:08.40,0:00:08.80,Default,,0,0,0,,DIKEPUNG {\c&H0000FFFF&\b1}ANTREAN{\rDefault}
+Dialogue: 0,0:00:08.80,0:00:09.10,Default,,0,0,0,,{\c&H0000FFFF&\b1}KLAIM{\rDefault} ASURANSI!
+Dialogue: 0,0:00:09.10,0:00:09.68,Default,,0,0,0,,KLAIM {\c&H0000FFFF&\b1}ASURANSI!{\rDefault}
+Dialogue: 0,0:00:09.73,0:00:09.92,Default,,0,0,0,,{\c&H0000FFFF&\b1}DI{\rDefault} KAPAL
+Dialogue: 0,0:00:09.92,0:00:10.30,Default,,0,0,0,,DI {\c&H0000FFFF&\b1}KAPAL{\rDefault}
+Dialogue: 0,0:00:10.30,0:00:10.78,Default,,0,0,0,,{\c&H0000FFFF&\b1}INI,{\rDefault} SETIAP
+Dialogue: 0,0:00:10.78,0:00:11.16,Default,,0,0,0,,INI, {\c&H0000FFFF&\b1}SETIAP{\rDefault}
+Dialogue: 0,0:00:11.16,0:00:11.54,Default,,0,0,0,,{\c&H0000FFFF&\b1}BAGIAN{\rDefault} TUBUH
+Dialogue: 0,0:00:11.54,0:00:11.92,Default,,0,0,0,,BAGIAN {\c&H0000FFFF&\b1}TUBUH{\rDefault}
+Dialogue: 0,0:00:11.92,0:00:12.11,Default,,0,0,0,,{\c&H0000FFFF&\b1}YANG{\rDefault} HILANG
+Dialogue: 0,0:00:12.11,0:00:12.49,Default,,0,0,0,,YANG {\c&H0000FFFF&\b1}HILANG{\rDefault}
+Dialogue: 0,0:00:12.49,0:00:12.68,Default,,0,0,0,,{\c&H0000FFFF&\b1}SAAT{\rDefault} TEMPUR,
+Dialogue: 0,0:00:12.68,0:00:13.06,Default,,0,0,0,,SAAT {\c&H0000FFFF&\b1}TEMPUR,{\rDefault}
+Dialogue: 0,0:00:13.15,0:00:13.53,Default,,0,0,0,,{\c&H0000FFFF&\b1}ADA{\rDefault} TARIF
+Dialogue: 0,0:00:13.53,0:00:13.91,Default,,0,0,0,,ADA {\c&H0000FFFF&\b1}TARIF{\rDefault}
+Dialogue: 0,0:00:13.91,0:00:14.64,Default,,0,0,0,,{\c&H0000FFFF&\b1}RESMINYA.{\rDefault}
+Dialogue: 0,0:00:14.69,0:00:15.65,Default,,0,0,0,,{\c&H0000FFFF&\b1}KEHILANGAN{\rDefault} SATU
+Dialogue: 0,0:00:15.65,0:00:16.12,Default,,0,0,0,,KEHILANGAN {\c&H0000FFFF&\b1}SATU{\rDefault}
+Dialogue: 0,0:00:16.12,0:00:16.60,Default,,0,0,0,,{\c&H0000FFFF&\b1}MATA{\rDefault} DIGANTI
+Dialogue: 0,0:00:16.60,0:00:17.32,Default,,0,0,0,,MATA {\c&H0000FFFF&\b1}DIGANTI{\rDefault}
+Dialogue: 0,0:00:17.32,0:00:17.56,Default,,0,0,0,,{\c&H0000FFFF&\b1}100{\rDefault} KEPING
+Dialogue: 0,0:00:17.56,0:00:18.04,Default,,0,0,0,,100 {\c&H0000FFFF&\b1}KEPING{\rDefault}
+Dialogue: 0,0:00:18.04,0:00:18.61,Default,,0,0,0,,{\c&H0000FFFF&\b1}PERAK,{\rDefault}
+Dialogue: 0,0:00:18.66,0:00:19.12,Default,,0,0,0,,{\c&H0000FFFF&\b1}SEDANGKAN{\rDefault} KAKI
+Dialogue: 0,0:00:19.12,0:00:19.43,Default,,0,0,0,,SEDANGKAN {\c&H0000FFFF&\b1}KAKI{\rDefault}
+Dialogue: 0,0:00:19.43,0:00:19.82,Default,,0,0,0,,{\c&H0000FFFF&\b1}PUTUS,{\rDefault} DIHARGAI
+Dialogue: 0,0:00:19.82,0:00:20.29,Default,,0,0,0,,PUTUS, {\c&H0000FFFF&\b1}DIHARGAI{\rDefault}
+Dialogue: 0,0:00:20.29,0:00:20.44,Default,,0,0,0,,{\c&H0000FFFF&\b1}600{\rDefault} KEPING!
+Dialogue: 0,0:00:20.44,0:00:20.91,Default,,0,0,0,,600 {\c&H0000FFFF&\b1}KEPING!{\rDefault}
+Dialogue: 0,0:00:20.96,0:00:21.57,Default,,0,0,0,,{\c&H0000FFFF&\b1}MASALAH{\rDefault} DIMULAI
+Dialogue: 0,0:00:21.57,0:00:22.18,Default,,0,0,0,,MASALAH {\c&H0000FFFF&\b1}DIMULAI{\rDefault}
+Dialogue: 0,0:00:22.18,0:00:22.38,Default,,0,0,0,,{\c&H0000FFFF&\b1}SAAT{\rDefault} KAMU
+Dialogue: 0,0:00:22.38,0:00:22.79,Default,,0,0,0,,SAAT {\c&H0000FFFF&\b1}KAMU{\rDefault}
+Dialogue: 0,0:00:22.79,0:00:23.40,Default,,0,0,0,,{\c&H0000FFFF&\b1}MENGAUDIT{\rDefault} PEMBUKUAN
+Dialogue: 0,0:00:23.40,0:00:24.01,Default,,0,0,0,,MENGAUDIT {\c&H0000FFFF&\b1}PEMBUKUAN{\rDefault}
+Dialogue: 0,0:00:24.01,0:00:24.58,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAPAL.{\rDefault}
+Dialogue: 0,0:00:24.63,0:00:25.13,Default,,0,0,0,,{\c&H0000FFFF&\b1}KARENA{\rDefault} KAS
+Dialogue: 0,0:00:25.13,0:00:25.30,Default,,0,0,0,,KARENA {\c&H0000FFFF&\b1}KAS{\rDefault}
+Dialogue: 0,0:00:25.30,0:00:25.79,Default,,0,0,0,,{\c&H0000FFFF&\b1}MENIPIS{\rDefault} AKIBAT
+Dialogue: 0,0:00:25.79,0:00:26.29,Default,,0,0,0,,MENIPIS {\c&H0000FFFF&\b1}AKIBAT{\rDefault}
+Dialogue: 0,0:00:26.29,0:00:26.63,Default,,0,0,0,,{\c&H0000FFFF&\b1}BAYAR{\rDefault} ASURANSI,
+Dialogue: 0,0:00:26.63,0:00:27.29,Default,,0,0,0,,BAYAR {\c&H0000FFFF&\b1}ASURANSI,{\rDefault}
+Dialogue: 0,0:00:27.38,0:00:27.72,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAMU{\rDefault} TERPAKSA
+Dialogue: 0,0:00:27.72,0:00:28.22,Default,,0,0,0,,KAMU {\c&H0000FFFF&\b1}TERPAKSA{\rDefault}
+Dialogue: 0,0:00:28.22,0:00:28.72,Default,,0,0,0,,{\c&H0000FFFF&\b1}MEMOTONG{\rDefault} SETENGAH
+Dialogue: 0,0:00:28.72,0:00:29.22,Default,,0,0,0,,MEMOTONG {\c&H0000FFFF&\b1}SETENGAH{\rDefault}
+Dialogue: 0,0:00:29.22,0:00:29.72,Default,,0,0,0,,{\c&H0000FFFF&\b1}ANGGARAN{\rDefault} MINUMAN
+Dialogue: 0,0:00:29.72,0:00:30.21,Default,,0,0,0,,ANGGARAN {\c&H0000FFFF&\b1}MINUMAN{\rDefault}
+Dialogue: 0,0:00:30.21,0:00:30.38,Default,,0,0,0,,{\c&H0000FFFF&\b1}RUM{\rDefault} UNTUK
+Dialogue: 0,0:00:30.38,0:00:30.71,Default,,0,0,0,,RUM {\c&H0000FFFF&\b1}UNTUK{\rDefault}
+Dialogue: 0,0:00:30.71,0:00:31.21,Default,,0,0,0,,{\c&H0000FFFF&\b1}MEMBELI{\rDefault} MESIU.
+Dialogue: 0,0:00:31.21,0:00:31.71,Default,,0,0,0,,MEMBELI {\c&H0000FFFF&\b1}MESIU.{\rDefault}
+Dialogue: 0,0:00:31.76,0:00:31.96,Default,,0,0,0,,{\c&H0000FFFF&\b1}SANG{\rDefault} KAPTEN
+Dialogue: 0,0:00:31.96,0:00:32.35,Default,,0,0,0,,SANG {\c&H0000FFFF&\b1}KAPTEN{\rDefault}
+Dialogue: 0,0:00:32.35,0:00:32.75,Default,,0,0,0,,{\c&H0000FFFF&\b1}NGAMUK{\rDefault} BESAR
+Dialogue: 0,0:00:32.75,0:00:33.15,Default,,0,0,0,,NGAMUK {\c&H0000FFFF&\b1}BESAR{\rDefault}
+Dialogue: 0,0:00:33.15,0:00:33.35,Default,,0,0,0,,{\c&H0000FFFF&\b1}DAN{\rDefault} MAU
+Dialogue: 0,0:00:33.35,0:00:33.55,Default,,0,0,0,,DAN {\c&H0000FFFF&\b1}MAU{\rDefault}
+Dialogue: 0,0:00:33.55,0:00:34.35,Default,,0,0,0,,{\c&H0000FFFF&\b1}MEMECATMU{\rDefault} SAAT
+Dialogue: 0,0:00:34.35,0:00:34.54,Default,,0,0,0,,MEMECATMU {\c&H0000FFFF&\b1}SAAT{\rDefault}
+Dialogue: 0,0:00:34.54,0:00:34.94,Default,,0,0,0,,{\c&H0000FFFF&\b1}ITU{\rDefault} JUGA!
+Dialogue: 0,0:00:34.94,0:00:35.50,Default,,0,0,0,,ITU {\c&H0000FFFF&\b1}JUGA!{\rDefault}
+Dialogue: 0,0:00:35.55,0:00:35.90,Default,,0,0,0,,{\c&H0000FFFF&\b1}TAPI{\rDefault} DI
+Dialogue: 0,0:00:35.90,0:00:36.08,Default,,0,0,0,,TAPI {\c&H0000FFFF&\b1}DI{\rDefault}
+Dialogue: 0,0:00:36.08,0:00:36.26,Default,,0,0,0,,{\c&H0000FFFF&\b1}LUAR{\rDefault} PERTEMPURAN,
+Dialogue: 0,0:00:36.26,0:00:36.96,Default,,0,0,0,,LUAR {\c&H0000FFFF&\b1}PERTEMPURAN,{\rDefault}
+Dialogue: 0,0:00:37.05,0:00:37.58,Default,,0,0,0,,{\c&H0000FFFF&\b1}KEKUASAAN{\rDefault} KAPTEN
+Dialogue: 0,0:00:37.58,0:00:37.93,Default,,0,0,0,,KEKUASAAN {\c&H0000FFFF&\b1}KAPTEN{\rDefault}
+Dialogue: 0,0:00:37.93,0:00:38.46,Default,,0,0,0,,{\c&H0000FFFF&\b1}TERNYATA{\rDefault} KALAH
+Dialogue: 0,0:00:38.46,0:00:38.81,Default,,0,0,0,,TERNYATA {\c&H0000FFFF&\b1}KALAH{\rDefault}
+Dialogue: 0,0:00:38.81,0:00:39.16,Default,,0,0,0,,{\c&H0000FFFF&\b1}TELAK{\rDefault} DIBANDING
+Dialogue: 0,0:00:39.16,0:00:39.69,Default,,0,0,0,,TELAK {\c&H0000FFFF&\b1}DIBANDING{\rDefault}
+Dialogue: 0,0:00:39.69,0:00:40.22,Default,,0,0,0,,{\c&H0000FFFF&\b1}ATURAN{\rDefault} DEMOKRASI
+Dialogue: 0,0:00:40.22,0:00:40.92,Default,,0,0,0,,ATURAN {\c&H0000FFFF&\b1}DEMOKRASI{\rDefault}
+Dialogue: 0,0:00:40.92,0:00:41.44,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAPAL.{\rDefault}
+Dialogue: 0,0:00:41.49,0:00:41.84,Default,,0,0,0,,{\c&H0000FFFF&\b1}LEWAT{\rDefault} RAPAT
+Dialogue: 0,0:00:41.84,0:00:42.20,Default,,0,0,0,,LEWAT {\c&H0000FFFF&\b1}RAPAT{\rDefault}
+Dialogue: 0,0:00:42.20,0:00:42.82,Default,,0,0,0,,{\c&H0000FFFF&\b1}DARURAT,{\rDefault} KAMU
+Dialogue: 0,0:00:42.82,0:00:43.17,Default,,0,0,0,,DARURAT, {\c&H0000FFFF&\b1}KAMU{\rDefault}
+Dialogue: 0,0:00:43.17,0:00:43.88,Default,,0,0,0,,{\c&H0000FFFF&\b1}MENJELASKAN{\rDefault} KALAU
+Dialogue: 0,0:00:43.88,0:00:44.24,Default,,0,0,0,,MENJELASKAN {\c&H0000FFFF&\b1}KALAU{\rDefault}
+Dialogue: 0,0:00:44.24,0:00:44.59,Default,,0,0,0,,{\c&H0000FFFF&\b1}TANPA{\rDefault} MESIU,
+Dialogue: 0,0:00:44.59,0:00:44.95,Default,,0,0,0,,TANPA {\c&H0000FFFF&\b1}MESIU,{\rDefault}
+Dialogue: 0,0:00:45.04,0:00:45.57,Default,,0,0,0,,{\c&H0000FFFF&\b1}MEREKA{\rDefault} TIDAK
+Dialogue: 0,0:00:45.57,0:00:45.92,Default,,0,0,0,,MEREKA {\c&H0000FFFF&\b1}TIDAK{\rDefault}
+Dialogue: 0,0:00:45.92,0:00:46.28,Default,,0,0,0,,{\c&H0000FFFF&\b1}BISA{\rDefault} MERAMPOK.
+Dialogue: 0,0:00:46.28,0:00:46.97,Default,,0,0,0,,BISA {\c&H0000FFFF&\b1}MERAMPOK.{\rDefault}
+Dialogue: 0,0:00:47.02,0:00:47.62,Default,,0,0,0,,{\c&H0000FFFF&\b1}SELURUH{\rDefault} KRU
+Dialogue: 0,0:00:47.62,0:00:47.82,Default,,0,0,0,,SELURUH {\c&H0000FFFF&\b1}KRU{\rDefault}
+Dialogue: 0,0:00:47.82,0:00:48.42,Default,,0,0,0,,{\c&H0000FFFF&\b1}AKHIRNYA{\rDefault} KOMPAK
+Dialogue: 0,0:00:48.42,0:00:48.82,Default,,0,0,0,,AKHIRNYA {\c&H0000FFFF&\b1}KOMPAK{\rDefault}
+Dialogue: 0,0:00:48.82,0:00:49.42,Default,,0,0,0,,{\c&H0000FFFF&\b1}MEMILIH{\rDefault} MEMOTONG
+Dialogue: 0,0:00:49.42,0:00:50.02,Default,,0,0,0,,MEMILIH {\c&H0000FFFF&\b1}MEMOTONG{\rDefault}
+Dialogue: 0,0:00:50.02,0:00:50.43,Default,,0,0,0,,{\c&H0000FFFF&\b1}JATAH{\rDefault} RUM,
+Dialogue: 0,0:00:50.43,0:00:50.72,Default,,0,0,0,,JATAH {\c&H0000FFFF&\b1}RUM,{\rDefault}
+Dialogue: 0,0:00:50.77,0:00:50.95,Default,,0,0,0,,{\c&H0000FFFF&\b1}DAN{\rDefault} KAPTEN
+Dialogue: 0,0:00:50.95,0:00:51.32,Default,,0,0,0,,DAN {\c&H0000FFFF&\b1}KAPTEN{\rDefault}
+Dialogue: 0,0:00:51.32,0:00:51.87,Default,,0,0,0,,{\c&H0000FFFF&\b1}TERPAKSA{\rDefault} PATUH.
+Dialogue: 0,0:00:51.87,0:00:52.40,Default,,0,0,0,,TERPAKSA {\c&H0000FFFF&\b1}PATUH.{\rDefault}
+Dialogue: 0,0:00:52.45,0:00:53.09,Default,,0,0,0,,{\c&H0000FFFF&\b1}SELESAI{\rDefault} RAPAT,
+Dialogue: 0,0:00:53.09,0:00:53.51,Default,,0,0,0,,SELESAI {\c&H0000FFFF&\b1}RAPAT,{\rDefault}
+Dialogue: 0,0:00:53.60,0:00:54.03,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAMU{\rDefault} TURUN
+Dialogue: 0,0:00:54.03,0:00:54.45,Default,,0,0,0,,KAMU {\c&H0000FFFF&\b1}TURUN{\rDefault}
+Dialogue: 0,0:00:54.45,0:00:55.30,Default,,0,0,0,,{\c&H0000FFFF&\b1}MEMERIKSA{\rDefault} GUDANG
+Dialogue: 0,0:00:55.30,0:00:55.73,Default,,0,0,0,,MEMERIKSA {\c&H0000FFFF&\b1}GUDANG{\rDefault}
+Dialogue: 0,0:00:55.73,0:00:56.37,Default,,0,0,0,,{\c&H0000FFFF&\b1}MAKANAN{\rDefault} DI
+Dialogue: 0,0:00:56.37,0:00:56.58,Default,,0,0,0,,MAKANAN {\c&H0000FFFF&\b1}DI{\rDefault}
+Dialogue: 0,0:00:56.58,0:00:57.00,Default,,0,0,0,,{\c&H0000FFFF&\b1}BAWAH{\rDefault} DEK.
+Dialogue: 0,0:00:57.00,0:00:57.38,Default,,0,0,0,,BAWAH {\c&H0000FFFF&\b1}DEK.{\rDefault}
+Dialogue: 0,0:00:57.43,0:00:58.07,Default,,0,0,0,,{\c&H0000FFFF&\b1}BEGITU{\rDefault} MELIHAT
+Dialogue: 0,0:00:58.07,0:00:58.72,Default,,0,0,0,,BEGITU {\c&H0000FFFF&\b1}MELIHAT{\rDefault}
+Dialogue: 0,0:00:58.72,0:00:59.37,Default,,0,0,0,,{\c&H0000FFFF&\b1}KONDISI{\rDefault} ASLINYA
+Dialogue: 0,0:00:59.37,0:01:00.02,Default,,0,0,0,,KONDISI {\c&H0000FFFF&\b1}ASLINYA{\rDefault}
+Dialogue: 0,0:01:00.02,0:01:00.45,Default,,0,0,0,,{\c&H0000FFFF&\b1}DENGAN{\rDefault} CAHAYA
+Dialogue: 0,0:01:00.45,0:01:01.10,Default,,0,0,0,,DENGAN {\c&H0000FFFF&\b1}CAHAYA{\rDefault}
+Dialogue: 0,0:01:01.10,0:01:01.62,Default,,0,0,0,,{\c&H0000FFFF&\b1}LILIN,{\rDefault}
+Dialogue: 0,0:01:01.67,0:01:02.03,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAMU{\rDefault} LANGSUNG
+Dialogue: 0,0:01:02.03,0:01:02.39,Default,,0,0,0,,KAMU {\c&H0000FFFF&\b1}LANGSUNG{\rDefault}
+Dialogue: 0,0:01:02.39,0:01:03.10,Default,,0,0,0,,{\c&H0000FFFF&\b1}MEMADAMKAN{\rDefault} API
+Dialogue: 0,0:01:03.10,0:01:03.46,Default,,0,0,0,,MEMADAMKAN {\c&H0000FFFF&\b1}API{\rDefault}
+Dialogue: 0,0:01:03.46,0:01:03.64,Default,,0,0,0,,{\c&H0000FFFF&\b1}DAN{\rDefault} PURA-PURA
+Dialogue: 0,0:01:03.64,0:01:04.35,Default,,0,0,0,,DAN {\c&H0000FFFF&\b1}PURA-PURA{\rDefault}
+Dialogue: 0,0:01:04.35,0:01:04.71,Default,,0,0,0,,{\c&H0000FFFF&\b1}TIDAK{\rDefault} LIHAT.
+Dialogue: 0,0:01:04.71,0:01:05.23,Default,,0,0,0,,TIDAK {\c&H0000FFFF&\b1}LIHAT.{\rDefault}
+Dialogue: 0,0:01:05.28,0:01:05.45,Default,,0,0,0,,{\c&H0000FFFF&\b1}SAAT{\rDefault} BERHASIL
+Dialogue: 0,0:01:05.45,0:01:05.98,Default,,0,0,0,,SAAT {\c&H0000FFFF&\b1}BERHASIL{\rDefault}
+Dialogue: 0,0:01:05.98,0:01:06.50,Default,,0,0,0,,{\c&H0000FFFF&\b1}MENCEGAT{\rDefault} KAPAL
+Dialogue: 0,0:01:06.50,0:01:06.85,Default,,0,0,0,,MENCEGAT {\c&H0000FFFF&\b1}KAPAL{\rDefault}
+Dialogue: 0,0:01:06.85,0:01:07.19,Default,,0,0,0,,{\c&H0000FFFF&\b1}DAGANG{\rDefault} BERIKUTNYA,
+Dialogue: 0,0:01:07.19,0:01:07.89,Default,,0,0,0,,DAGANG {\c&H0000FFFF&\b1}BERIKUTNYA,{\rDefault}
+Dialogue: 0,0:01:07.98,0:01:08.33,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAMU{\rDefault} TIDAK
+Dialogue: 0,0:01:08.33,0:01:08.68,Default,,0,0,0,,KAMU {\c&H0000FFFF&\b1}TIDAK{\rDefault}
+Dialogue: 0,0:01:08.68,0:01:09.03,Default,,0,0,0,,{\c&H0000FFFF&\b1}IKUT{\rDefault} MENGAYUNKAN
+Dialogue: 0,0:01:09.03,0:01:09.72,Default,,0,0,0,,IKUT {\c&H0000FFFF&\b1}MENGAYUNKAN{\rDefault}
+Dialogue: 0,0:01:09.72,0:01:10.23,Default,,0,0,0,,{\c&H0000FFFF&\b1}PEDANG.{\rDefault}
+Dialogue: 0,0:01:10.28,0:01:10.68,Default,,0,0,0,,{\c&H0000FFFF&\b1}KAMU{\rDefault} JUSTRU
+Dialogue: 0,0:01:10.68,0:01:11.09,Default,,0,0,0,,KAMU {\c&H0000FFFF&\b1}JUSTRU{\rDefault}
+Dialogue: 0,0:01:11.09,0:01:11.29,Default,,0,0,0,,{\c&H0000FFFF&\b1}NAIK{\rDefault} KE
+Dialogue: 0,0:01:11.29,0:01:11.49,Default,,0,0,0,,NAIK {\c&H0000FFFF&\b1}KE{\rDefault}
+Dialogue: 0,0:01:11.49,0:01:11.69,Default,,0,0,0,,{\c&H0000FFFF&\b1}DEK{\rDefault} MUSUH
+Dialogue: 0,0:01:11.69,0:01:12.10,Default,,0,0,0,,DEK {\c&H0000FFFF&\b1}MUSUH{\rDefault}
+Dialogue: 0,0:01:12.10,0:01:12.50,Default,,0,0,0,,{\c&H0000FFFF&\b1}UNTUK{\rDefault} MENYITA
+Dialogue: 0,0:01:12.50,0:01:13.10,Default,,0,0,0,,UNTUK {\c&H0000FFFF&\b1}MENYITA{\rDefault}
+Dialogue: 0,0:01:13.10,0:01:13.71,Default,,0,0,0,,{\c&H0000FFFF&\b1}DOKUMEN{\rDefault} KARGO
+Dialogue: 0,0:01:13.71,0:01:14.11,Default,,0,0,0,,DOKUMEN {\c&H0000FFFF&\b1}KARGO{\rDefault}
+Dialogue: 0,0:01:14.11,0:01:14.31,Default,,0,0,0,,{\c&H0000FFFF&\b1}BIAR{\rDefault} RAMPASANNYA
+Dialogue: 0,0:01:14.31,0:01:15.12,Default,,0,0,0,,BIAR {\c&H0000FFFF&\b1}RAMPASANNYA{\rDefault}
+Dialogue: 0,0:01:15.12,0:01:15.52,Default,,0,0,0,,{\c&H0000FFFF&\b1}CEPAT{\rDefault} DIJUAL.
+Dialogue: 0,0:01:15.52,0:01:16.09,Default,,0,0,0,,CEPAT {\c&H0000FFFF&\b1}DIJUAL.{\rDefault}
+Dialogue: 0,0:01:16.14,0:01:16.64,Default,,0,0,0,,{\c&H0000FFFF&\b1}GAJIMU{\rDefault} MEMANG
+Dialogue: 0,0:01:16.64,0:01:16.97,Default,,0,0,0,,GAJIMU {\c&H0000FFFF&\b1}MEMANG{\rDefault}
+Dialogue: 0,0:01:16.97,0:01:17.80,Default,,0,0,0,,{\c&H0000FFFF&\b1}BERKALI-KALI{\rDefault} LIPAT
+Dialogue: 0,0:01:17.80,0:01:18.13,Default,,0,0,0,,BERKALI-KALI {\c&H0000FFFF&\b1}LIPAT{\rDefault}
+Dialogue: 0,0:01:18.13,0:01:18.46,Default,,0,0,0,,{\c&H0000FFFF&\b1}DARI{\rDefault} PEKERJA
+Dialogue: 0,0:01:18.46,0:01:18.96,Default,,0,0,0,,DARI {\c&H0000FFFF&\b1}PEKERJA{\rDefault}
+Dialogue: 0,0:01:18.96,0:01:19.39,Default,,0,0,0,,{\c&H0000FFFF&\b1}DARAT,{\rDefault} DAN
+Dialogue: 0,0:01:19.39,0:01:19.55,Default,,0,0,0,,DARAT, {\c&H0000FFFF&\b1}DAN{\rDefault}
+Dialogue: 0,0:01:19.55,0:01:20.38,Default,,0,0,0,,{\c&H0000FFFF&\b1}ASURANSINYA{\rDefault} TERJAMIN.
+Dialogue: 0,0:01:20.38,0:01:21.04,Default,,0,0,0,,ASURANSINYA {\c&H0000FFFF&\b1}TERJAMIN.{\rDefault}
+Dialogue: 0,0:01:21.09,0:01:21.52,Default,,0,0,0,,{\c&H0000FFFF&\b1}TAPI{\rDefault} BEGITU
+Dialogue: 0,0:01:21.52,0:01:22.16,Default,,0,0,0,,TAPI {\c&H0000FFFF&\b1}BEGITU{\rDefault}
+Dialogue: 0,0:01:22.16,0:01:22.79,Default,,0,0,0,,{\c&H0000FFFF&\b1}ANGKATAN{\rDefault} LAUT
+Dialogue: 0,0:01:22.79,0:01:23.01,Default,,0,0,0,,ANGKATAN {\c&H0000FFFF&\b1}LAUT{\rDefault}
+Dialogue: 0,0:01:23.01,0:01:23.95,Default,,0,0,0,,{\c&H0000FFFF&\b1}MENANGKAPMU,{\rDefault} HUKUMANNYA
+Dialogue: 0,0:01:23.95,0:01:24.80,Default,,0,0,0,,MENANGKAPMU, {\c&H0000FFFF&\b1}HUKUMANNYA{\rDefault}
+Dialogue: 0,0:01:24.80,0:01:25.22,Default,,0,0,0,,{\c&H0000FFFF&\b1}CUMA{\rDefault} SATU:
+Dialogue: 0,0:01:25.22,0:01:25.74,Default,,0,0,0,,CUMA {\c&H0000FFFF&\b1}SATU:{\rDefault}
+Dialogue: 0,0:01:25.79,0:01:26.20,Default,,0,0,0,,{\c&H0000FFFF&\b1}LANGSUNG{\rDefault} DIGANTUNG
+Dialogue: 0,0:01:26.20,0:01:26.81,Default,,0,0,0,,LANGSUNG {\c&H0000FFFF&\b1}DIGANTUNG{\rDefault}
+Dialogue: 0,0:01:26.81,0:01:27.01,Default,,0,0,0,,{\c&H0000FFFF&\b1}DI{\rDefault} PELABUHAN!
+Dialogue: 0,0:01:27.01,0:01:27.99,Default,,0,0,0,,DI {\c&H0000FFFF&\b1}PELABUHAN!{\rDefault}
+Dialogue: 0,0:01:28.04,0:01:28.38,Default,,0,0,0,,{\c&H0000FFFF&\b1}KALAU{\rDefault} KAMU
+Dialogue: 0,0:01:28.38,0:01:28.72,Default,,0,0,0,,KALAU {\c&H0000FFFF&\b1}KAMU{\rDefault}
+Dialogue: 0,0:01:28.72,0:01:29.06,Default,,0,0,0,,{\c&H0000FFFF&\b1}HIDUP{\rDefault} DI
+Dialogue: 0,0:01:29.06,0:01:29.23,Default,,0,0,0,,HIDUP {\c&H0000FFFF&\b1}DI{\rDefault}
+Dialogue: 0,0:01:29.23,0:01:29.57,Default,,0,0,0,,{\c&H0000FFFF&\b1}ZAMAN{\rDefault} ITU,
+Dialogue: 0,0:01:29.57,0:01:29.91,Default,,0,0,0,,ZAMAN {\c&H0000FFFF&\b1}ITU,{\rDefault}
+Dialogue: 0,0:01:30.00,0:01:30.34,Default,,0,0,0,,{\c&H0000FFFF&\b1}MENDING{\rDefault} KERJA
+Dialogue: 0,0:01:30.34,0:01:30.68,Default,,0,0,0,,MENDING {\c&H0000FFFF&\b1}KERJA{\rDefault}
+Dialogue: 0,0:01:30.68,0:01:31.02,Default,,0,0,0,,{\c&H0000FFFF&\b1}AMAN{\rDefault} JADI
+Dialogue: 0,0:01:31.02,0:01:31.36,Default,,0,0,0,,AMAN {\c&H0000FFFF&\b1}JADI{\rDefault}
+Dialogue: 0,0:01:31.36,0:01:31.70,Default,,0,0,0,,{\c&H0000FFFF&\b1}BUDAK{\rDefault} KORPORAT
+Dialogue: 0,0:01:31.70,0:01:32.21,Default,,0,0,0,,BUDAK {\c&H0000FFFF&\b1}KORPORAT{\rDefault}
+Dialogue: 0,0:01:32.21,0:01:32.38,Default,,0,0,0,,{\c&H0000FFFF&\b1}DI{\rDefault} DARAT,
+Dialogue: 0,0:01:32.38,0:01:32.82,Default,,0,0,0,,DI {\c&H0000FFFF&\b1}DARAT,{\rDefault}
+Dialogue: 0,0:01:32.87,0:01:33.23,Default,,0,0,0,,{\c&H0000FFFF&\b1}ATAU{\rDefault} AMBIL
+Dialogue: 0,0:01:33.23,0:01:33.59,Default,,0,0,0,,ATAU {\c&H0000FFFF&\b1}AMBIL{\rDefault}
+Dialogue: 0,0:01:33.59,0:01:34.13,Default,,0,0,0,,{\c&H0000FFFF&\b1}RISIKO{\rDefault} JADI
+Dialogue: 0,0:01:34.13,0:01:34.49,Default,,0,0,0,,RISIKO {\c&H0000FFFF&\b1}JADI{\rDefault}
+Dialogue: 0,0:01:34.49,0:01:35.04,Default,,0,0,0,,{\c&H0000FFFF&\b1}AKUNTAN{\rDefault} BAJAK
+Dialogue: 0,0:01:35.04,0:01:35.40,Default,,0,0,0,,AKUNTAN {\c&H0000FFFF&\b1}BAJAK{\rDefault}
+Dialogue: 0,0:01:35.40,0:01:35.74,Default,,0,0,0,,{\c&H0000FFFF&\b1}LAUT?{\rDefault}

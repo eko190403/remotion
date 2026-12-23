@@ -1,0 +1,39 @@
+---
+name: air-hujan
+description: "22 Des 2026: konten Air Hujan (modif Siasat 3,4 jt + judul Semua…Cuma…); naskah v8b cuti kuliah, VO jadi, daftar adegan + tokoh + aset dibangun, menunggu persetujuan aset"
+metadata:
+  type: project
+---
+User minta: cek video terlaris kita + referensi viral, ambil 1, modifikasi. Dipilih Air Hujan (Siasat 3,4 jt, belum dipakai). Folder tes/Air Hujan. Tokoh usulan: Nala (mahasiswi, `ayu`), Bu Darsih (juragan air jeriken). Cerita: jual laptop → first flush → lumut di drum biru → es batu tawar → es keruh ditolak → es kepal.
+
+Revisi dari user di sesi ini: cek nyambung (v3–v5), jangan ulang frasa naskah lama ("sampai tangannya lecet" → "bajunya ijo"), cek hal tak masuk akal (v6: air jeriken mahal, keruh = beku kecepetan, dijual ke penjual es teh bukan nelayan), belokan di penjelasan + penutup 2 kalimat (v7).
+
+**Why:** gabungan kerangka yang laku di IG (Alpukat 5,3 jt) dan pola judul yang laku di YT ([[kiper-diam]]).
+**How to apply:** teks VO: tes/Air Hujan/VO_AIR_HUJAN_elevenlabs.txt; rekaman masuk tes/Air Hujan/vo/. Lanjut ke daftar adegan setelah VO ada ([[format-daftar-adegan]]). Durasi ±120 dtk, mepet batas.
+
+22 Des: v8, pengorbanan diganti cuti kuliah (uang semester 4 jt jadi modal), cerita 1 tahun, tambah 2 freezer; ending daftar kuliah lagi. Arsip v7: NASKAH_v7_arsip.md.
+
+22 Des: VO direkam user (134,5 dtk) → vo/susun.py tempo 1,12 → vo_susun.wav 117,9 dtk, kata.json, kata-hujan.js. DAFTAR_ADEGAN.md v1 (52 adegan, 64 potongan) diajukan, menunggu persetujuan; berikutnya plan still + cek wajah Nala/Bu Darsih.
+
+22 Des: tokoh-hujan.js (nala, nala_almamater, bu_darsih), LEMBAR_TOKOH.jpg, PEMERAN.md, PLAN_STILL.md (64 potongan) diajukan; menunggu persetujuan wajah + plan still.
+
+22 Des: aset dibangun (user "gas bangun asetnya", sekaligus menyetujui wajah + plan still): properti-hujan.js (PropHujan), set-hujan.js (SetHujan: kampung pesisir, teras+first flush+10 drum, dapur 3 freezer, rumah Bu Darsih, sumur kemarau, warung es teh+dermaga x 28, TPI x -26, SD x 80, loket kampus x -70, penjelas z 120). Lembar: LEMBAR_ASET_PROPERTI.jpg, LEMBAR_ASET_SET.jpg; menunggu persetujuan → lab gerak → adegan. Catatan teknis: kartu lab malam butuh isi 0,3 + m "malam" (isi 1,35 bikin malam tampak siang).
+
+22 Des: lab gerak (user "gas lanjut lab gerak", aset disetujui): gerak-hujan.js (GerakHujan.buat(K), 23 gerak), LabGerak.html + lab-gerak.js, LEMBAR_GERAK.jpg; cek-tembus sisa 3 positif palsu (jari menggenggam tutup/ulekan/gagang jeriken). Perubahan set: paku jaket pindah ke tiang teras KIRI (x -2,85, y 1,62), meja teras 0,55 + kursi 0,31 (chibi), Bu Darsih di teras panggung y 0,36, pipa luapan di celah antar baris drum (x 4,2, y 0,8). Adegan masuk drum pakai drum[2] (drum[0] kena pipa cabang first flush). Tokoh di teras wajib naik 0,18, loket 0,15. Menunggu persetujuan → bangun adegan.
+
+22 Des: adegan dibangun (adegan_hujan.js, Air_Hujan.html, 64 potongan). Kamera tokoh pakai K.potret (sudut relatif rig) karena kamera manual sering salah sisi; tiang teras/motor toko/dinding loket sering menghalangi. Tembok loket diberi lubang jendela. cek-kamera & cek-tembus: sisa hanya jari menggenggam + pembeli kecil di shot lebar 45. LEMBAR_STILL_1.jpg & _2.jpg menunggu persetujuan; audio (BGM/SFX/audio-hujan.m4a) belum dibuat.
+22 Des (lanjutan): user minta sempurnakan 01/02/05/23/27b/51a (Nala dari samping/belakang). Pelajaran: tokoh yang menghadap benda kerja (paku/keran/paralon/drum) selalu tertutup benda itu dari kamera depan → atur ulang blocking (tokoh serong/menghadap halaman, tangan meraih ke samping; gantungJaket kini punya opsi s:"L"; paku dinaikkan ke y 1,82). Semua 6 potongan kini wajah terlihat.
+22 Des: audio jadi — buat-musik-hujan.js (motif TETES denting air = hal baru) + buat-audio-hujan.py -> audio-hujan.m4a (-15,1 LUFS, LRA 4,1, 44 SFX, musik putus di KRAK 79,87 s/d plot twist 81,08). Air_Hujan.html sudah pakai audio-hujan.m4a.
+22 Des: render final selesai -> Air Hujan/air_hujan_final.mp4 (1080p60, 117,9 dtk, -14,1 LUFS, 0 momen statis setelah perbaikan shot 15 & 33). Thumbnail & judul upload belum dibuat.
+22 Des (revisi user dari nonton final): 10b merakit paralon disisipkan (jembatan beli→hujan); perbaikan es melayang 07b (gelas via tempelGagang + pembeli keluar dari balik tiang), pena 08 (ujung di kertas lewat genggaman, updateMatrixWorld dulu), tangan ke belakang 16, penjelas drum dibangun ulang (matahari+berkas+lumut menjalar), tangan 29, motor merosot 31 dihapus, ulekan 37 (es didekatkan ES_T(0.1,-0.16), hantaman pas KRAK). Pelajaran: menyisipkan potongan menggeser indeks Tm[] → cek EFEK (PLOK/KRAK) yg pakai Tm[n]; render di background jangan disalurkan ke tail saja — pastikan baris "Selesai". File final masih versi LAMA, render ulang menunggu perintah user ("nanti rendernya").
+
+22 Des (siang): render final ULANG selesai (air_hujan_final.mp4, 117,9 dtk, 1080p60, -14,1 LUFS, LRA 4) memuat 10b + 7 perbaikan; tonton OK (0 statis, 0 hening). Thumbnail jadi: Air Hujan/thumbnail_air_hujan_1080x1920.png (Nala jongkok buka keran, air cokelat ke genangan, Bu Darsih menunjuk; teks CUTI KULIAH / BUAT BUANG AIR HUJAN?!), dibuat via _thumb/render-thumb.js pose_final.json + buat_thumb.py. Judul di JUDUL_UPLOAD.md (utama: "Semua Nampung Air Hujan, Cuma Dia yang Buang Air Pertamanya"). Menunggu kabar upload.
+22 Des (sore): user minta rapikan tiang tutup wajah (shot 21, dtk 46) + jaket tiba-tiba muncul. Diperbaiki di kode: gantungJaket kini updateMatrixWorld sesudah tg (dulu jaket ikut posisi tangan lama di bawah); 51a lepas jaket s*2.3 (jaket turun ke tangan dulu); shot 21 kamera K.potret sudut -0.15 naik 0.6 (sudut -0.7 = tiang menutup total). air_hujan_final.mp4 BELUM dirender ulang — menunggu perintah.
+22 Des 11:59: render final ulang ke-2 SELESAI (perbaikan tiang 21 + jaket masuk). Menunggu kabar upload.
+22 Des (malam): VO tambahan 'Tiap hujan turun, air pertamanya malah dia buang. Kenapa?' disisip (vo/sisip.py, geser-hujan.json c0 24.127 delta 1.977; skrip audio/musik pakai G(t)); shot 11a/11b; final dirender ulang 119,88 dtk SELESAI. Cadangan *_lama. Menunggu kabar upload.
+22 Des (malam): tulisan buku catatan lewat lipatan ke halaman kanan -> BK disingkat (Rp6 juta, 2rb, 5rb) + buku() kecilkan font otomatis bila baris > lebar halaman. Render ulang MENUNGGU perintah.
+22 Des: render final dgn perbaikan buku catatan SELESAI (119,88 dtk). Menunggu kabar upload.
+23 Des: revisi user (es tak terlihat, pena salah pegang, tulisan terbalik) DIPERBAIKI di kode, render final MENUNGGU perintah. Shot 29 kamera samping-atas (dulu dari balik freezer, tutup menghalangi) + freezer properti kini berongga (dulu balok padat, isi tak pernah terlihat); shot 30 "sedang" + angkatEs opsi x:0 (es di depan dada). Buku: set-hujan buku diputar 180° + digeser (-0,1; -0,165) dekat tangan kanan; tulis() opsi buku: ujung pena = akhir tulisan (buku.userData.ujung), pegangan tripod via genggamBatang, badan condong 0,34; close-up buku = POV dari sisi Nala dgn kepala Nala disembunyikan (reset mengembalikan). Pelajaran: lengan chibi ±0,45 m — titik tulis >0,45 dari bahu = tangan tak sampai, pena melayang; ukur jarak dulu. Cadangan: Air Hujan/_cek/*.sebelum-pena.js.
+23 Des 08:38: render final ULANG SELESAI (air_hujan_final.mp4 119,88 dtk 1080p60, -14,1 LUFS) memuat perbaikan es/pena/buku; cadangan air_hujan_final_lama.mp4. tonton: 1 momen statis 58,9–60,7 (shot 27a jualan ikan, tak diubah). Menunggu kabar upload.
+23 Des: shot 27a diberi gerak utuh (timbang: angkat->taruh, piring turun->serahkan ke pembeli jk di ujung meja; ibu mengangguk; kamera push-in dari sisi pembeli) + timbangan dipindah ke atas meja (tpi x 0,62 z 0,72; dulu melayang di celah antar-meja). Final BELUM dirender ulang — menunggu perintah.
+23 Des (siang): render final ulang ke-2 SELESAI (memuat 27a bergerak) — tonton: 0 statis, 0 hening, -14,1 LUFS. Menunggu kabar upload.

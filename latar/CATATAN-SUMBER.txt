@@ -1,0 +1,8 @@
+Taruh gambar referensi latar di folder ini (atau kirim langsung di chat).
+Gambar ini hanya acuan. Latarnya akan dibuat ulang dalam gaya channel, bukan dipakai langsung.
+
+Kalau sempat, tulis satu baris per gambar:
+nama file | untuk adegan apa | link asal (kalau ada)
+
+Contoh:
+aula-lawang-sewu.jpg | adegan kejar-kejaran | https://...

@@ -1,0 +1,48 @@
+# Versi ringan untuk Claude Code cloud: hanya kode, pedoman, SFX/VFX dan audio proyek aktif.
+# Hasil render, cuplikan cek, referensi unduhan dan audio lama TIDAK ikut (tetap aman di PC).
+node_modules/
+__pycache__/
+*.pyc
+
+# video & gambar (semua bisa dibuat ulang dari kode)
+*.mp4
+*.webm
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.xcf
+*.blend
+*.zip
+*.log
+*.err
+*.bak
+
+# audio: default tidak ikut ...
+*.wav
+*.m4a
+*.mp3
+*.flac
+# ... kecuali VO bersama, bank SFX, dan proyek yang masih berjalan
+!pustaka/vo/*.mp3
+!pustaka/tes/Pohon Dikuliti/vo/*.wav
+!pustaka/tes/Pohon Dikuliti/vo/*.mp3
+!pustaka/tes/Sepatu Kuning/**/*.mp3
+!pustaka/tes/Sepatu Kuning/**/*.wav
+!vo-masuk/**
+
+# folder kerja / unduhan besar
+_cek/
+_cek_*/
+_cuplik/
+_tonton/
+_thumb/
+pustaka/vfx-unduhan/_mentah/
+pustaka/tes/referensi/
+pustaka/tes/_tonton/
+pustaka/tes/_build/
+
+# hasil yang mau ditunjukkan ke user (still, MP4 final, thumbnail) & VO kiriman user
+!kirim/**

@@ -1,0 +1,453 @@
+{
+ "ringkas": {
+  "nama": "Air Hujan",
+  "durasi": 117.8,
+  "kata": 333,
+  "kps": 2.83,
+  "nada_sd_semiton": 4.55,
+  "nada_rentang_p5_p95": 14.0,
+  "rentang_kalimat_rata": 9.5,
+  "tempo_kalimat_sd": 0.47,
+  "tempo_kalimat_min_max": [
+   2.5,
+   4.3
+  ],
+  "keras_kalimat_sd_dB": 2.37,
+  "jeda_n": 81,
+  "jeda_median": 0.18,
+  "jeda_p90": 0.26,
+  "jeda_gt_0_5": 0,
+  "akhir_turun_pct": 43.0,
+  "akhir_naik_pct": 39.0,
+  "kata_ditekan_pct": 0.3,
+  "contoh_tekan": [
+   "flag!"
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Tahun lalu, Nala cuti kuliah. Cuma buat ngebuang air hujan pertama.",
+   "dur": 3.64,
+   "kps": 3.02,
+   "rentang": 10.7,
+   "nada": -1.9,
+   "turunNaik": -2.2,
+   "dB": 67.6
+  },
+  {
+   "t": "Budar sih, juragan air jeriken ketawa.",
+   "dur": 2.4,
+   "kps": 2.5,
+   "rentang": 8.0,
+   "nada": -3.3,
+   "turunNaik": 3.5,
+   "dB": 70.8
+  },
+  {
+   "t": "Kuliah aja berhenti. Air gratis malah dibuang.",
+   "dur": 2.84,
+   "kps": 2.46,
+   "rentang": 12.5,
+   "nada": 3.3,
+   "turunNaik": 0.8,
+   "dB": 76.6
+  },
+  {
+   "t": "Tapi Nala punya rencana.",
+   "dur": 1.48,
+   "kps": 2.7,
+   "rentang": 11.3,
+   "nada": -0.4,
+   "turunNaik": -10.4,
+   "dB": 74.1
+  },
+  {
+   "t": "Kampungnya di pinggir laut. Tiap kemarau, sumurnya asin.",
+   "dur": 2.72,
+   "kps": 2.94,
+   "rentang": 6.4,
+   "nada": -1.9,
+   "turunNaik": -4.3,
+   "dB": 72.1
+  },
+  {
+   "t": "Air jeriken mahal. Jadi, es warung pakai air sumur. Ikut asin.",
+   "dur": 3.56,
+   "kps": 3.09,
+   "rentang": 8.4,
+   "nada": -0.1,
+   "turunNaik": 3.7,
+   "dB": 69.7
+  },
+  {
+   "t": "Jadi, dia mau bikin es dari air hujan.",
+   "dur": 2.06,
+   "kps": 3.88,
+   "rentang": 7.7,
+   "nada": -1.8,
+   "turunNaik": -1.2,
+   "dB": 75.6
+  },
+  {
+   "t": "Uang semesternya 4 juta. Dipakai beli drum, parangon, sama freezer bekas.",
+   "dur": 4.24,
+   "kps": 2.59,
+   "rentang": 10.3,
+   "nada": -2.2,
+   "turunNaik": -2.5,
+   "dB": 71.6
+  },
+  {
+   "t": "Kenapa yang pertama dibuang?",
+   "dur": 1.08,
+   "kps": 3.7,
+   "rentang": 11.0,
+   "nada": -1.4,
+   "turunNaik": 7.5,
+   "dB": 77.5
+  },
+  {
+   "t": "Air hujan pertama nyapuk kotoran burung di atap.",
+   "dur": 2.2,
+   "kps": 3.64,
+   "rentang": 6.7,
+   "nada": 0.2,
+   "turunNaik": -8.1,
+   "dB": 74.9
+  },
+  {
+   "t": "Air kotor ini masuk parangon buntu. Isinya bola pingpong.",
+   "dur": 3.12,
+   "kps": 2.88,
+   "rentang": 9.0,
+   "nada": -0.9,
+   "turunNaik": 2.8,
+   "dB": 71.4
+  },
+  {
+   "t": "Begitu penuh, bolanya naik. Nutup lubang atasnya.",
+   "dur": 2.56,
+   "kps": 2.73,
+   "rentang": 9.2,
+   "nada": 0.3,
+   "turunNaik": -4.9,
+   "dB": 69.7
+  },
+  {
+   "t": "Air bersihnya baru ngalir ke drum. Yang kotor dibuang, yang bersih disimpan.",
+   "dur": 3.68,
+   "kps": 3.26,
+   "rentang": 13.6,
+   "nada": 1.1,
+   "turunNaik": 8.8,
+   "dB": 75.0
+  },
+  {
+   "t": "Ini namanya first flush.",
+   "dur": 1.32,
+   "kps": 3.03,
+   "rentang": 10.4,
+   "nada": -0.6,
+   "turunNaik": 10.2,
+   "dB": 74.4
+  },
+  {
+   "t": "Tapi baru 10 hari, airnya hijau.",
+   "dur": 2.28,
+   "kps": 2.63,
+   "rentang": 8.2,
+   "nada": 0.8,
+   "turunNaik": -3.1,
+   "dB": 72.4
+  },
+  {
+   "t": "Red flag!",
+   "dur": 0.6,
+   "kps": 3.33,
+   "rentang": 5.1,
+   "nada": 6.9,
+   "turunNaik": -4.0,
+   "dB": 78.9
+  },
+  {
+   "t": "Drum birunya tembus cahaya. Lumut tumbuh di dalam.",
+   "dur": 2.48,
+   "kps": 3.23,
+   "rentang": 9.1,
+   "nada": -0.2,
+   "turunNaik": -4.1,
+   "dB": 73.9
+  },
+  {
+   "t": "Nala masuk drum satu-satu. Nyikat lumut. Sampai bajunya hijau semua.",
+   "dur": 3.44,
+   "kps": 2.91,
+   "rentang": 8.4,
+   "nada": -1.1,
+   "turunNaik": -4.7,
+   "dB": 71.8
+  },
+  {
+   "t": "Drumnya dibungkus karung. Dicat hitam. Tanpa cahaya, lumut mati.",
+   "dur": 3.66,
+   "kps": 2.46,
+   "rentang": 8.5,
+   "nada": -2.5,
+   "turunNaik": 0.5,
+   "dB": 69.8
+  },
+  {
+   "t": "Diisi hujan berikutnya, airnya tetap bening.",
+   "dur": 2.16,
+   "kps": 2.78,
+   "rentang": 10.4,
+   "nada": 5.2,
+   "turunNaik": 6.5,
+   "dB": 74.7
+  },
+  {
+   "t": "Teman seangkatannya lanjut kuliah. Nala tiap pagi bantu jualan ikan.",
+   "dur": 3.64,
+   "kps": 2.75,
+   "rentang": 6.8,
+   "nada": -3.1,
+   "turunNaik": -4.6,
+   "dB": 72.2
+  },
+  {
+   "t": "Uangnya buat beli kantong es.",
+   "dur": 1.16,
+   "kps": 4.31,
+   "rentang": 5.2,
+   "nada": -2.6,
+   "turunNaik": 2.8,
+   "dB": 74.7
+  },
+  {
+   "t": "Tiga bulan kemudian, kemarau datang.",
+   "dur": 1.92,
+   "kps": 2.6,
+   "rentang": 10.7,
+   "nada": 0.7,
+   "turunNaik": -6.9,
+   "dB": 74.2
+  },
+  {
+   "t": "Air hujannya direbus. Terus dibekukan.",
+   "dur": 1.86,
+   "kps": 2.69,
+   "rentang": 5.8,
+   "nada": -1.8,
+   "turunNaik": -0.8,
+   "dB": 72.6
+  },
+  {
+   "t": "Jadi es batu yang nggak asin. Dia jual ke penjual ST.",
+   "dur": 2.76,
+   "kps": 3.99,
+   "rentang": 13.7,
+   "nada": 0.3,
+   "turunNaik": -6.3,
+   "dB": 75.4
+  },
+  {
+   "t": "Yang bening cepat laku. Tapi yang keruh ditolak. Dikira air mentah.",
+   "dur": 3.32,
+   "kps": 3.31,
+   "rentang": 8.4,
+   "nada": 2.8,
+   "turunNaik": 6.7,
+   "dB": 71.1
+  },
+  {
+   "t": "Akhir bulan, dia hitung. Laku seribu kantong.",
+   "dur": 2.54,
+   "kps": 2.76,
+   "rentang": 11.3,
+   "nada": -0.7,
+   "turunNaik": -5.1,
+   "dB": 71.7
+  },
+  {
+   "t": "Sekantong dua ribu. Dapat dua juta.",
+   "dur": 1.94,
+   "kps": 3.09,
+   "rentang": 7.3,
+   "nada": -0.9,
+   "turunNaik": 8.0,
+   "dB": 71.3
+  },
+  {
+   "t": "Padahal modalnya empat juta. Masih rugi dua juta.",
+   "dur": 2.66,
+   "kps": 3.01,
+   "rentang": 12.5,
+   "nada": 3.8,
+   "turunNaik": 12.8,
+   "dB": 72.5
+  },
+  {
+   "t": "Sayang kalau dibuang. Es keruh itu dia pecahin.",
+   "dur": 2.34,
+   "kps": 3.42,
+   "rentang": 7.3,
+   "nada": 0.9,
+   "turunNaik": -8.2,
+   "dB": 74.1
+  },
+  {
+   "t": "Plot twist!",
+   "dur": 0.58,
+   "kps": 3.45,
+   "rentang": 4.0,
+   "nada": 8.5,
+   "turunNaik": -3.6,
+   "dB": 71.6
+  },
+  {
+   "t": "Isinya cuma gelembung udara. Kejebak pas bekunya kecepetan.",
+   "dur": 2.9,
+   "kps": 2.76,
+   "rentang": 8.2,
+   "nada": 1.6,
+   "turunNaik": -7.5,
+   "dB": 74.4
+  },
+  {
+   "t": "Kalau diserut, semua es juga putih.",
+   "dur": 2.22,
+   "kps": 2.7,
+   "rentang": 12.4,
+   "nada": 4.9,
+   "turunNaik": 10.5,
+   "dB": 68.7
+  },
+  {
+   "t": "Jadi dia serut. Dikepal, disiram susu coklat.",
+   "dur": 2.56,
+   "kps": 2.73,
+   "rentang": 12.1,
+   "nada": 1.6,
+   "turunNaik": -0.9,
+   "dB": 70.9
+  },
+  {
+   "t": "Jadi es kepal. Dibawa ke SD, eh auto ludes.",
+   "dur": 3.26,
+   "kps": 2.76,
+   "rentang": 13.2,
+   "nada": 2.3,
+   "turunNaik": -0.8,
+   "dB": 71.8
+  },
+  {
+   "t": "Sisa kemarau itu, gaskan.",
+   "dur": 1.58,
+   "kps": 2.53,
+   "rentang": 11.5,
+   "nada": 2.4,
+   "turunNaik": -6.8,
+   "dB": 75.8
+  },
+  {
+   "t": "Freezer-nya ditambah dua. Pembelinya datang dari kampung sebelah.",
+   "dur": 2.78,
+   "kps": 2.88,
+   "rentang": 5.6,
+   "nada": -1.5,
+   "turunNaik": 0.7,
+   "dB": 74.6
+  },
+  {
+   "t": "Kemarau selesai, Nala buka buku catatan.",
+   "dur": 2.2,
+   "kps": 2.73,
+   "rentang": 13.3,
+   "nada": -0.4,
+   "turunNaik": -8.9,
+   "dB": 74.3
+  },
+  {
+   "t": "Es batu laku tiga ribu kantong lagi. Dapat enam juta.",
+   "dur": 2.68,
+   "kps": 3.73,
+   "rentang": 8.9,
+   "nada": 2.8,
+   "turunNaik": 7.5,
+   "dB": 75.2
+  },
+  {
+   "t": "Terus es keruh yang dulu ditolak.",
+   "dur": 1.56,
+   "kps": 3.85,
+   "rentang": 10.8,
+   "nada": 3.7,
+   "turunNaik": -2.3,
+   "dB": 71.2
+  },
+  {
+   "t": "Jadi seribu es kepal, lima ribu satu.",
+   "dur": 1.88,
+   "kps": 3.72,
+   "rentang": 9.6,
+   "nada": -0.6,
+   "turunNaik": 6.4,
+   "dB": 74.1
+  },
+  {
+   "t": "Nambah lima juta. Worth it!",
+   "dur": 1.62,
+   "kps": 3.09,
+   "rentang": 10.4,
+   "nada": 6.0,
+   "turunNaik": 4.5,
+   "dB": 72.6
+  },
+  {
+   "t": "Dikurangi biaya sama rugi kemarin, tinggal empat juta.",
+   "dur": 2.48,
+   "kps": 3.23,
+   "rentang": 9.6,
+   "nada": -1.1,
+   "turunNaik": 0.8,
+   "dB": 75.2
+  },
+  {
+   "t": "Bersih!",
+   "dur": 0.5,
+   "kps": 2.0,
+   "rentang": 12.8,
+   "nada": 4.3,
+   "turunNaik": 0.0,
+   "dB": 68.1
+  },
+  {
+   "t": "Besoknya, Nala balik kuliah.",
+   "dur": 1.5,
+   "kps": 2.67,
+   "rentang": 12.5,
+   "nada": -0.3,
+   "turunNaik": -5.9,
+   "dB": 73.4
+  },
+  {
+   "t": "Bayar semesternya pakai uang es.",
+   "dur": 1.54,
+   "kps": 3.25,
+   "rentang": 7.6,
+   "nada": -3.4,
+   "turunNaik": 3.5,
+   "dB": 73.3
+  },
+  {
+   "t": "Yang paling rajin pesan es kepal? Budar sih.",
+   "dur": 2.02,
+   "kps": 3.96,
+   "rentang": 9.0,
+   "nada": 1.4,
+   "turunNaik": 2.7,
+   "dB": 74.1
+  }
+ ],
+ "teks": "Tahun lalu, Nala cuti kuliah. Cuma buat ngebuang air hujan pertama. Budar sih, juragan air jeriken ketawa. Kuliah aja berhenti. Air gratis malah dibuang. Tapi Nala punya rencana. Kampungnya di pinggir laut. Tiap kemarau, sumurnya asin. Air jeriken mahal. Jadi, es warung pakai air sumur. Ikut asin. Jadi, dia mau bikin es dari air hujan. Uang semesternya 4 juta. Dipakai beli drum, parangon, sama freezer bekas. Kenapa yang pertama dibuang? Air hujan pertama nyapuk kotoran burung di atap. Air kotor ini masuk parangon buntu. Isinya bola pingpong. Begitu penuh, bolanya naik. Nutup lubang atasnya. Air bersihnya baru ngalir ke drum. Yang kotor dibuang, yang bersih disimpan. Ini namanya first flush. Tapi baru 10 hari, airnya hijau. Red flag! Drum birunya tembus cahaya. Lumut tumbuh di dalam. Nala masuk drum satu-satu. Nyikat lumut. Sampai bajunya hijau semua. Drumnya dibungkus karung. Dicat hitam. Tanpa cahaya, lumut mati. Diisi hujan berikutnya, airnya tetap bening. Teman seangkatannya lanjut kuliah. Nala tiap pagi bantu jualan ikan. Uangnya buat beli kantong es. Tiga bulan kemudian, kemarau datang. Air hujannya direbus. Terus dibekukan. Jadi es batu yang nggak asin. Dia jual ke penjual ST. Yang bening cepat laku. Tapi yang keruh ditolak. Dikira air mentah. Akhir bulan, dia hitung. Laku seribu kantong. Sekantong dua ribu. Dapat dua juta. Padahal modalnya empat juta. Masih rugi dua juta. Sayang kalau dibuang. Es keruh itu dia pecahin. Plot twist! Isinya cuma gelembung udara. Kejebak pas bekunya kecepetan. Kalau diserut, semua es juga putih. Jadi dia serut. Dikepal, disiram susu coklat. Jadi es kepal. Dibawa ke SD, eh auto ludes. Sisa kemarau itu, gaskan. Freezer-nya ditambah dua. Pembelinya datang dari kampung sebelah. Kemarau selesai, Nala buka buku catatan. Es batu laku tiga ribu kantong lagi. Dapat enam juta. Terus es keruh yang dulu ditolak. Jadi seribu es kepal, lima ribu satu. Nambah lima juta. Worth it! Dikurangi biaya sama rugi kemarin, tinggal empat juta. Bersih! Besoknya, Nala balik kuliah. Bayar semesternya pakai uang es. Yang paling rajin pesan es kepal? Budar sih."
+}

@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pustaka Karakter Ejooverse — Katalog Ekspresi, Pose & Gerak</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 28px;
+      line-height: 1.5;
+    }
+    .header {
+      max-width: 1280px;
+      margin: 0 auto 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid #334155;
+      padding: 20px 24px;
+      border-radius: 16px;
+    }
+    .header h1 { font-size: 24px; font-weight: 800; color: #f472b6; }
+    .header p { font-size: 14px; color: #94a3b8; margin-top: 4px; }
+    .layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      gap: 24px;
+    }
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+    .sandbox-card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 20px;
+      position: sticky;
+      top: 20px;
+      height: fit-content;
+    }
+    .stage-3d {
+      width: 100%;
+      height: 380px;
+      border-radius: 12px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.12) 0%, transparent 55%),
+        repeating-linear-gradient(0deg, transparent, transparent 28px, rgba(0,0,0,0.18) 28px, rgba(0,0,0,0.18) 30px),
+        repeating-linear-gradient(90deg, transparent, transparent 56px, rgba(0,0,0,0.15) 56px, rgba(0,0,0,0.15) 58px),
+        linear-gradient(180deg, #ec4899 0%, #be185d 75%, #334155 75%, #1e293b 100%);
+      border: 3px solid #0f172a;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .caption-demo {
+      position: absolute;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: Impact, 'Arial Black', sans-serif;
+      max-width: calc(100% - 24px);
+      font-size: clamp(14px, 2.2vw, 22px);
+      line-height: 1.1;
+      color: #ffffff;
+      -webkit-text-stroke: 2px #000000;
+      text-shadow: 0 4px 0 #000000;
+      letter-spacing: 1px;
+      text-align: center;
+      pointer-events: none;
+    }
+    .controls { margin-top: 16px; display: grid; gap: 12px; }
+    .scene-presets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+    .scene-presets button {
+      padding: 9px 10px;
+      border: 1px solid #475569;
+      border-radius: 8px;
+      background: #334155;
+      color: #f8fafc;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .scene-presets button:hover, .scene-presets button.active { background: #be185d; border-color: #f472b6; }
+    .control-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin-bottom: 4px;
+    }
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid #475569;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .code-box {
+      margin-top: 14px;
+      background: #090d16;
+      border: 1px solid #334155;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      color: #38bdf8;
+      overflow-x: auto;
+    }
+    .section-title {
+      font-size: 18px;
+      font-weight: 800;
+      margin: 0 0 14px;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .item-card {
+      background: #1e293b;
+      border: 2px solid #334155;
+      border-radius: 12px;
+      padding: 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+    }
+    .item-card:hover, .item-card.active {
+      border-color: #f472b6;
+      transform: translateY(-2px);
+      background: #26354d;
+    }
+    .item-preview {
+      height: 165px;
+      background: #2b4c65;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .item-card h4 { font-size: 14px; color: #f8fafc; }
+    .item-card p { font-size: 11px; color: #94a3b8; margin-top: 3px; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div>
+      <h1>🎭 Pustaka Karakter Ejooverse (Siap Pakai)</h1>
+      <p>Kumpulan Ekspresi Wajah, Pose Tangan, Kostum Peran, dan Gerakan Dasar dari Referensi Video Sel Pink.</p>
+    </div>
+  </div>
+
+  <div class="layout">
+    <!-- Panel Kiri: Panggung Uji Coba Interaktif -->
+    <div class="sandbox-card">
+      <div class="stage-3d" id="main-stage">
+        <div id="main-char" style="width: 260px; height: 310px;"></div>
+        <div class="caption-demo" id="caption-word">Ekspektasi Hitung Emas, Realita Hitung Ganti Rugi!</div>
+      </div>
+
+      <div class="scene-presets" aria-label="Preset adegan bajak laut">
+        <button type="button" data-scene="scene1_jurutulis">1. Juru Tulis</button>
+        <button type="button" data-scene="scene2_asuransi">2. Klaim Asuransi</button>
+        <button type="button" data-scene="scene3_kapten_rum">3. Kapten &amp; Rum</button>
+        <button type="button" data-scene="scene4_closing">4. Penutup</button>
+      </div>
+
+      <div class="controls">
+        <div class="control-group">
+          <label>1. Kostum / Peran Karakter</label>
+          <select id="sel-outfit">
+            <option value="ilmuwan">Ilmuwan / Ahli (Dasi)</option>
+            <option value="sipir">Sipir / Petugas (Topi)</option>
+            <option value="raksasa">Napi Raksasa (Kekuatan)</option>
+            <option value="warga">Warga / Napi Keriting</option>
+            <option value="cewek">Perempuan / Warga Biasa</option>
+            <option value="biasa">Orang Biasa (Kaus BobEjoo)</option>
+            <option value="hantu">Hantu (Kuntilanak)</option>
+            <option value="bajak_laut">Bajak Laut (Topi Tricorn &amp; Mantel)</option>
+            <option value="kru_bajak_laut">Awak Kru Bajak Laut (Rompi &amp; Bandana)</option>
+            <option value="kapten_bajak_laut">Kapten Bajak Laut (Mantel Panjang &amp; Pedang Saber)</option>
+            <option value="juru_tulis">Juru Tulis Bajak Laut (Rompi Akuntan &amp; Pena Bulu)</option>
+            <option value="penjelajah_gua">v11 Penjelajah Gua (Raka)</option>
+            <option value="gladiator">v5 Gladiator (Tunik Kuning BobEjoo)</option>
+            <option value="flamma">v5 Flamma (Gladiator Senior, Berjenggot)</option>
+            <option value="retiarius">v5 Retiarius (Jaring &amp; Trisula)</option>
+            <option value="wasit">v5 Wasit Arena</option>
+            <option value="lanista">v5 Lanista (Pemilik Sekolah Gladiator)</option>
+            <option value="romawi">v5 Warga Romawi (Toga)</option>
+            <option value="rakyat_romawi">v5 Rakyat Romawi (Tunik Cokelat)</option>
+            <option value="ninja_hitam">v9 Ninja Berbaju Hitam (BobEjoo)</option>
+            <option value="pedagang">v9 Pedagang (Caping + Kimono BobEjoo)</option>
+            <option value="baju_rumah">v9 Baju Rumah (Yukata Biru)</option>
+            <option value="penjaga">v9 Penjaga Kastil (Jingasa)</option>
+            <option value="samurai">v9 Samurai Berzirah</option>
+            <option value="adik">v9 Adik (Kimono Rumah)</option>
+            <option value="warga_jepang">v9 Warga Jepang (Cokelat)</option>
+            <option value="warga_jepang_biru">v9 Warga Jepang (Biru, Sanggul)</option>
+            <option value="warga_jepang_abu">v9 Warga Jepang (Abu, Tua)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label>2. Ekspresi Wajah (10 Preset)</label>
+          <select id="sel-expr">
+            <option value="pede">Pede / Smug (Senyum Miring)</option>
+            <option value="fokus">Fokus / Serius</option>
+            <option value="ketawa">Ketawa / Mengejek</option>
+            <option value="kalem">Kalem / Bahagia (^ ^)</option>
+            <option value="ngeden">Ngeden / Kerja Keras</option>
+            <option value="ngantuk">Ngantuk / Bosan</option>
+            <option value="kaget">Kaget / Melotot</option>
+            <option value="marah">Marah Besar / Mengamuk</option>
+            <option value="seram">Seram / Hantu</option>
+            <option value="takut">Ketakutan</option>
+            <option value="teriak">v3 Teriak / Membentak</option>
+            <option value="merem">v3 Merem Ngeden (Wajah Merah)</option>
+            <option value="syok">v3 Syok / Gugup (Mata Ganda)</option>
+            <option value="datar">v3 Datar / Malas</option>
+            <option value="curiga">v3 Curiga / Mikir</option>
+            <option value="girang">v3 Girang / Berhasil</option>
+            <option value="bingung">v3 Bingung / Ragu</option>
+            <option value="pingsan">v3 Pingsan (Mata X)</option>
+            <option value="santai">v8 Santai / Cool (Mata Titik)</option>
+            <option value="waspada">v8 Waspada / Siap Bertarung</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label>3. Pose Tangan (8 Preset)</label>
+          <select id="sel-pose">
+            <option value="pegang_stopwatch">Pegang Stopwatch</option>
+            <option value="pegang_kartu">Tunjuk Kartu P-618</option>
+            <option value="mengecat">Kerja / Mengecat Roller</option>
+            <option value="kepal_marah">Kepal Dua Tangan (Marah)</option>
+            <option value="tunjuk_jelaskan">Menunjuk / Menjelaskan</option>
+            <option value="pegang_hp">Pegang HP (Mau Foto)</option>
+            <option value="menjahit">Menjahit (Tangan ke Mesin)</option>
+            <option value="idle">Diam Santai (Idle)</option>
+            <option value="angkat_tangan">v3 Dua Tangan ke Atas</option>
+            <option value="lambai">v3 Melambai</option>
+            <option value="garuk_kepala">v3 Garuk Kepala</option>
+            <option value="tangan_pinggang">v3 Tangan di Pinggang</option>
+            <option value="tutup_mulut">v3 Tutup Mulut</option>
+            <option value="peluk">v3 Memeluk ke Samping</option>
+            <option value="dorong">v3 Mendorong</option>
+            <option value="bicara">v3 Bicara (Tangan Bergerak)</option>
+            <option value="pegang_benda">v3 Pegang Benda (pilih di no. 9)</option>
+            <option value="kuda_kuda">v5 Kuda-kuda (Perisai + Pedang)</option>
+            <option value="tusuk">v5 Menusuk</option>
+            <option value="tangkis">v5 Menangkis dengan Perisai</option>
+            <option value="ayun">v5 Mengayun Pedang</option>
+            <option value="lempar_jaring">v5 Memutar Jaring (Retiarius)</option>
+            <option value="tusuk_trisula">v5 Menusuk dengan Trisula</option>
+            <option value="angkat_jari">v5 Angkat Satu Jari (Menyerah)</option>
+            <option value="serahkan">v5 Menyerahkan / Menerima Benda</option>
+            <option value="pikul">v9 Memikul Keranjang</option>
+            <option value="siaga_pikulan">v9 Kuda-kuda Pikulan</option>
+            <option value="putar_pikulan">v9 Memutar Pikulan</option>
+            <option value="tangkis_pikulan">v9 Menangkis dengan Pikulan</option>
+            <option value="siaga_tombak">v9 Siaga Tombak</option>
+            <option value="tusuk_tombak">v9 Menusuk Tombak</option>
+            <option value="siaga_katana">v9 Kuda-kuda Katana</option>
+            <option value="tebas_katana">v9 Menebas Katana</option>
+            <option value="tangkis_tangan">v9 Tangkis Tangan Kosong</option>
+            <option value="pukul">v9 Memukul</option>
+            <option value="seimbang">v9 Tangan Menjaga Seimbang</option>
+            <option value="tangkap_pedang">v9 Tangkap Pedang Dua Telapak</option>
+            <option value="tulis_kuas">v9 Menulis dengan Kuas</option>
+            <option value="lempar">v9 Melempar</option>
+            <option value="tabur">v9 Menabur Paku Besi</option>
+            <option value="jari_bibir">v9 Jari di Bibir</option>
+            <option value="tarik_busur">v10 Menarik Busur</option>
+            <option value="lepas_panah">v10 Melepas Panah</option>
+            <option value="pegang_busur">v10 Memegang Busur</option>
+            <option value="cabut_katana">v10 Mencabut Katana</option>
+            <option value="tinju_bawah">v10 Meninju Genteng</option>
+            <option value="catat_buku">Mencatat di Buku Besar (Juru Tulis)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label>4. Gerakan Dasar</label>
+          <select id="sel-motion">
+            <option value="napas">Bernapas + Kedip Otomatis</option>
+            <option value="jalan">Berjalan (Kaki Terangkat, Tangan Berayun)</option>
+            <option value="getar_marah">Getar Marah / Ngeden</option>
+            <option value="duduk_samping">Duduk di Kursi (Pilih Gaya di Bawah)</option>
+            <option value="melayang">Melayang (Hantu)</option>
+            <option value="terbang">Terbang (Condong, Rambut Berkibar)</option>
+            <option value="lari">v3 Lari</option>
+            <option value="kaget">v3 Kaget (Melonjak, Kepala Memanjang)</option>
+            <option value="lompat">v8 Lompat (Ancang-ancang + Parabola)</option>
+            <option value="pingsan">v3 Pingsan (Jatuh)</option>
+            <option value="muncul">v3 Muncul (Pop)</option>
+            <option value="dorong">v3 Dorong (Condong)</option>
+            <option value="gemetar">v3 Gemetar</option>
+            <option value="bicara">v3 Bicara (Kepala Mengangguk)</option>
+            <option value="siaga">v8 Siaga (Kuda-kuda, Lutut Memantul)</option>
+            <option value="seruduk">v5 Menyeruduk (Lari Condong)</option>
+            <option value="terpental">v5 Terpental (Kena Hantam)</option>
+            <option value="menghindar">v5 Menghindar (v8: Lutut Menekuk)</option>
+            <option value="jongkok">v8 Jongkok (Lutut Menekuk)</option>
+            <option value="bangkit">v8 Bangkit (Membungkuk ke Berdiri)</option>
+            <option value="mendarat">v8 Mendarat (Lutut Meredam)</option>
+            <option value="kena">v8 Kena Pukul (Tertahan, Terdorong, Pulih)</option>
+            <option value="sapu_kaki">v9 Sapu Kaki</option>
+            <option value="meluncur">v9 Meluncur di Genteng</option>
+            <option value="salto">v9 Salto ke Belakang</option>
+            <option value="rebah">v12 Rebah (Transisi ke Lantai)</option>
+            <option value="telentang">v12 Telentang (Tahan Posisi)</option>
+            <option value="duduk_dari_rebah">v12 Duduk dari Rebah</option>
+            <option value="bangun_dari_rebah">v12 Bangun dari Rebah</option>
+            <option value="jatuh">v12 Jatuh Telentang</option>
+            <option value="jatuh_tersungkur">v12 Jatuh Tersungkur</option>
+            <option value="berguling">v12 Berguling (Dua Putaran)</option>
+            <option value="merangkak">v12 Merangkak</option>
+            <option value="merayap">v12 Merayap</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label>5. Gaya Duduk (Kursi Kantor / Kursi Tinggi)</label>
+          <select id="sel-sit"></select>
+        </div>
+
+        <div class="control-group">
+          <label>6. Arah Hadap (Jalan / Terbang / Duduk)</label>
+          <select id="sel-dir">
+            <option value="1">Ke Kanan</option>
+            <option value="-1">Ke Kiri</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label>11. Benda di Tangan Kiri (v5)</label>
+          <select id="sel-pegangkiri"><option value="">— tidak ada —</option></select>
+        </div>
+        <div class="control-group">
+          <label>12. Kepala Miring (v6)</label>
+          <select id="sel-miring">
+            <option value="">Ikut ekspresi</option>
+            <option value="balik">Ikut ekspresi, sisi sebaliknya</option>
+            <option value="-15">Miring ke kiri</option>
+            <option value="15">Miring ke kanan</option>
+            <option value="0">Tegak</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label>13. Peralihan Pose (v8)</label>
+          <select id="sel-peralihan">
+            <option value="ganti">Luwes saat pose diganti</option>
+            <option value="ulang">Demo: bolak-balik ke Diam tiap 1,2 detik</option>
+            <option value="mati">Mati (loncat langsung, cara lama)</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label>10. Gaya Gambar</label>
+          <select id="sel-gaya">
+            <option value="3d">3D Mengkilap (v4, baru)</option>
+            <option value="datar">Datar (lama)</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label>7. Atribut (v3)</label>
+          <select id="sel-atribut"><option value="">— tidak ada —</option></select>
+        </div>
+        <div class="control-group">
+          <label>8. Efek (v3)</label>
+          <select id="sel-efek"><option value="">— tidak ada —</option></select>
+        </div>
+        <div class="control-group">
+          <label>9. Benda di Tangan (pose "Pegang Benda")</label>
+          <select id="sel-pegang"><option value="">— tidak ada —</option></select>
+        </div>
+      </div>
+
+      <div class="code-box" id="code-snippet"></div>
+
+    </div>
+
+    <!-- Panel Kanan: Katalog Seluruh Ekspresi & Pose (Klik untuk Mencoba) -->
+    <div>
+      <h3 class="section-title">v9 Kostum &amp; Pose Video Ninja</h3>
+      <div id="galeri-ninja" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px"></div>
+      <h3 class="section-title">v8 Demo Benturan (hit-stop, guncangan, reaksi terdorong, efek acak)</h3>
+      <div class="stage-3d" id="stage-duel" style="height:320px;display:flex;align-items:flex-end;justify-content:center;gap:0;overflow:hidden">
+        <div id="duel-wrap" style="display:flex;align-items:flex-end;justify-content:center;width:100%">
+          <div id="duel-a" style="width:220px;height:290px;margin-right:-20px"></div>
+          <div id="duel-b" style="width:220px;height:290px;margin-left:-20px"></div>
+        </div>
+      </div>
+      <p style="font-size:13px;opacity:.8">Kiri menebas, kanan menangkis lalu kena: berhenti sesaat 3 frame, layar berguncang searah pukulan, badan terdorong dengan kepala tersentak, debu dan serpihan. Bentuk kilat berganti setiap pukulan.</p>
+      <h3 class="section-title">v8 Urutan Gerak Frame demi Frame</h3>
+      <div id="strip-v8" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+
+      <h3 class="section-title">😀 1. Katalog Ekspresi Wajah (Klik kartu untuk tes di panggung kiri)</h3>
+      <div class="grid-cards" id="grid-expressions"></div>
+
+      <h3 class="section-title">✋ 2. Katalog Pose Tangan & Alat</h3>
+      <div class="grid-cards" id="grid-poses"></div>
+
+      <h3 class="section-title">👔 3. Katalog Peran / Kostum Karakter</h3>
+      <div class="grid-cards" id="grid-outfits"></div>
+      <h3 class="section-title">🔦 v11 Aset Penjelajah Gua — Raka</h3>
+      <p style="font-size:13px;opacity:.8;margin:-6px 0 12px">Tes gabungan kostum, helm lampu, ransel, senter, dan aksi dasar sebelum adegan animasi dibuat.</p>
+      <div id="galeri-gua" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px"></div>
+    </div>
+  </div>
+
+  <script src="karakter-rig.js"></script>
+  <script>
+    Object.assign(EjooverseCharacter.ATRIBUT, {
+      penutup_mata: {
+        lapis: 'kepala',
+        render: () => `
+          <path d="M -42 -12 L 42 2" stroke="#141414" stroke-width="3" fill="none"/>
+          <ellipse cx="-15" cy="-3" rx="10" ry="9" fill="#141414" stroke="#141414" stroke-width="2"/>
+        `
+      },
+      perban_kepala: {
+        lapis: 'kepala',
+        render: () => `
+          <path d="M -45 -18 Q 0 -32 45 -18 L 43 -6 Q 0 -18 -43 -6 Z" fill="#F5F5F5" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M -25 -22 L -15 -10 M 10 -24 L 22 -12" stroke="#CFCFCF" stroke-width="2"/>
+          <circle cx="18" cy="-15" r="4.5" fill="#D32F2F" opacity="0.85"/>
+        `
+      }
+    });
+    Object.assign(EjooverseCharacter.PROPS, {
+      buku_besar: () => `
+        <g transform="rotate(-10)">
+          <rect x="-22" y="-34" width="44" height="36" rx="3" fill="#4E342E" stroke="#141414" stroke-width="3"/>
+          <rect x="-18" y="-32" width="36" height="30" fill="#FFF8E7" stroke="#141414" stroke-width="2"/>
+          <line x1="0" y1="-32" x2="0" y2="-2" stroke="#141414" stroke-width="2"/>
+          <line x1="-14" y1="-24" x2="-4" y2="-24" stroke="#5D4037" stroke-width="2"/>
+          <line x1="-14" y1="-17" x2="-4" y2="-17" stroke="#5D4037" stroke-width="2"/>
+          <line x1="4" y1="-24" x2="14" y2="-24" stroke="#B71C1C" stroke-width="2"/>
+          <line x1="4" y1="-17" x2="14" y2="-17" stroke="#5D4037" stroke-width="2"/>
+        </g>`,
+      pena_bulu: () => `
+        <g transform="rotate(-25)">
+          <path d="M 0 0 Q -12 -28 6 -52 Q 16 -30 2 -4 Z" fill="#FFF8E7" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/>
+          <line x1="0" y1="6" x2="4" y2="-46" stroke="#4E342E" stroke-width="2.5" stroke-linecap="round"/>
+        </g>`,
+      botol_rum: () => `
+        <path d="M -11 -18 Q -13 -6 -11 16 Q 0 20 11 16 Q 13 -6 11 -18 L 5 -26 L 5 -38 L -5 -38 L -5 -26 Z" fill="#2E4A21" stroke="#141414" stroke-width="2.8" stroke-linejoin="round"/>
+        <rect x="-4" y="-43" width="8" height="6" rx="1.5" fill="#A1887F" stroke="#141414" stroke-width="2"/>
+        <rect x="-9" y="-8" width="18" height="14" fill="#F5E6C8" stroke="#141414" stroke-width="2"/>
+        <text x="0" y="2" font-family="Georgia, serif" font-weight="bold" font-size="7" text-anchor="middle" fill="#141414">RUM</text>`,
+      kaki_kayu: () => `
+        <path d="M -8 -6 L 8 -6 L 5 54 L -5 54 Z" fill="#8D6E63" stroke="#141414" stroke-width="2.8" stroke-linejoin="round"/>
+        <rect x="-10" y="-10" width="20" height="6" rx="2" fill="#4E342E" stroke="#141414" stroke-width="2.2"/>
+        <rect x="-6" y="48" width="12" height="7" rx="2" fill="#37474F" stroke="#141414" stroke-width="2"/>`
+    });
+    Object.assign(EjooverseCharacter.ARM_POSES, {
+      catat_buku: {
+        label: 'Mencatat di Buku Besar (Juru Tulis)',
+        render: (w, t, swing = 0, o = {}) => {
+          const tulisX = Math.sin(t * 10) * 4;
+          const tulisY = Math.cos(t * 20) * 2;
+          const L = { x: -w / 2 + 8, y: 32 };
+          const R = { x: w / 2 - 6 + tulisX, y: 24 + tulisY };
+          const benda = (key, x, y, sudut) => {
+            const render = EjooverseCharacter.PROPS[key];
+            return render
+              ? `<g transform="translate(${x.toFixed(1)}, ${y.toFixed(1)}) rotate(${sudut})">${render(t)}</g>`
+              : '';
+          };
+          return `
+            <path d="M ${(-w / 2 + 4).toFixed(1)} 18 Q ${(-w / 2 - 12 + swing * 0.5).toFixed(1)} 36 ${L.x.toFixed(1)} ${L.y}" stroke="#141414" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+            ${benda(o.pegangKiri || 'buku_besar', L.x + 12, L.y, 10)}
+            <circle cx="${L.x.toFixed(1)}" cy="${L.y}" r="6.5" fill="#141414"/>
+            <path d="M ${(w / 2 - 4).toFixed(1)} 18 Q ${(w / 2 + 18).toFixed(1)} 30 ${R.x.toFixed(1)} ${R.y.toFixed(1)}" stroke="#141414" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+            ${benda(o.pegang || 'pena_bulu', R.x, R.y, -20)}
+            <circle cx="${R.x.toFixed(1)}" cy="${R.y.toFixed(1)}" r="6.5" fill="#141414"/>
+          `;
+        }
+      }
+    });
+
+    let ekspresiTerakhir = null, tGantiEkspresi = 0;
+    const state = {
+      outfit: 'juru_tulis',
+      expression: 'syok',
+      pose: 'catat_buku',
+      motion: 'napas',
+      sit: 'kantor',
+      dir: 1,
+      atribut: [],
+      efek: ['keringat'],
+      pegang: 'pena_bulu',
+      datar: false,
+      pegangKiri: 'buku_besar',
+      miring: '',
+      peralihan: 'ganti',
+      captionText: 'Ekspektasi Hitung Emas, Realita Hitung Ganti Rugi!'
+    };
+    let poseSebelum = null, tGantiPose = -9, poseTerakhir = 'catat_buku';
+    document.getElementById('sel-peralihan').addEventListener('change', (e) => { state.peralihan = e.target.value; });
+    document.getElementById('sel-miring').addEventListener('change', (e) => { state.miring = e.target.value; ekspresiTerakhir = null; });
+    (() => {
+      const el = document.getElementById('sel-pegangkiri');
+      Object.keys(EjooverseCharacter.PROPS).forEach((k) => { const op = document.createElement('option'); op.value = k; op.textContent = k; el.appendChild(op); });
+      el.addEventListener('change', (e) => { state.pegangKiri = e.target.value; syncControls(); });
+    })();
+    document.getElementById('sel-gaya').addEventListener('change', (e) => { state.datar = e.target.value === 'datar'; syncControls(); });
+    [['sel-atribut', 'ATRIBUT', 'atribut'], ['sel-efek', 'EFEK', 'efek'], ['sel-pegang', 'PROPS', 'pegang']].forEach(([id, lib, key]) => {
+      const el = document.getElementById(id);
+      Object.keys(EjooverseCharacter[lib]).forEach((k) => { const op = document.createElement('option'); op.value = k; op.textContent = k; el.appendChild(op); });
+      el.addEventListener('change', (e) => { state[key] = e.target.value; if (key === 'pegang' && e.target.value) state.pose = 'pegang_benda'; syncControls(); });
+    });
+
+    const selOutfit = document.getElementById('sel-outfit');
+    const selExpr = document.getElementById('sel-expr');
+    const selPose = document.getElementById('sel-pose');
+    const selMotion = document.getElementById('sel-motion');
+    const selSit = document.getElementById('sel-sit');
+    const selDir = document.getElementById('sel-dir');
+    Object.entries(EjooverseCharacter.SIT_PRESETS).forEach(([key, item]) => {
+      const op = document.createElement('option');
+      op.value = key; op.textContent = item.label;
+      selSit.appendChild(op);
+    });
+    const mainChar = document.getElementById('main-char');
+    const codeSnippet = document.getElementById('code-snippet');
+    const captionWord = document.getElementById('caption-word');
+    const sceneButtons = Array.from(document.querySelectorAll('.scene-presets [data-scene]'));
+
+    function ubahGaya(tipe) {
+      if (tipe === 'scene1_jurutulis') {
+        state.outfit = 'juru_tulis';
+        state.expression = 'syok';
+        state.pose = 'catat_buku';
+        state.motion = 'napas';
+        state.atribut = [];
+        state.efek = ['keringat'];
+        state.pegang = 'pena_bulu';
+        state.pegangKiri = 'buku_besar';
+        state.captionText = 'Ekspektasi Hitung Emas, Realita Hitung Ganti Rugi!';
+      } else if (tipe === 'scene2_asuransi') {
+        state.outfit = 'kru_bajak_laut';
+        state.expression = 'pede';
+        state.pose = 'serahkan';
+        state.motion = 'napas';
+        state.atribut = ['penutup_mata', 'perban_kepala'];
+        state.efek = ['seru'];
+        state.pegang = 'kantong_koin';
+        state.pegangKiri = 'kaki_kayu';
+        state.captionText = 'Mata Kanan: 600 Perak! Kaki: 800 Perak!';
+      } else if (tipe === 'scene3_kapten_rum') {
+        state.outfit = 'kapten_bajak_laut';
+        state.expression = 'marah';
+        state.pose = 'pegang_benda';
+        state.motion = 'getar_marah';
+        state.atribut = [];
+        state.efek = ['garis_kaget'];
+        state.pegang = 'botol_rum';
+        state.pegangKiri = 'palu';
+        state.captionText = 'Jatah Rum Dipotong?! Mari Kita Voting!';
+      } else if (tipe === 'scene4_closing') {
+        state.outfit = 'juru_tulis';
+        state.expression = 'bingung';
+        state.pose = 'garuk_kepala';
+        state.motion = 'gemetar';
+        state.atribut = [];
+        state.efek = ['tanya'];
+        state.pegang = '';
+        state.pegangKiri = 'kantong_koin';
+        state.captionText = 'Gaji Gede, Tapi Ketahuan Langsung Digantung!';
+      } else {
+        return;
+      }
+
+      captionWord.textContent = state.captionText;
+      sceneButtons.forEach((button) => {
+        button.classList.toggle('active', button.dataset.scene === tipe);
+      });
+      syncControls();
+    }
+    sceneButtons.forEach((button) => {
+      button.addEventListener('click', () => ubahGaya(button.dataset.scene));
+    });
+    sceneButtons.forEach((button) => {
+      button.classList.toggle('active', button.dataset.scene === 'scene1_jurutulis');
+    });
+
+    function syncControls() {
+      selOutfit.value = state.outfit;
+      selExpr.value = state.expression;
+      selPose.value = state.pose;
+      selMotion.value = state.motion;
+      selSit.value = state.sit;
+      selDir.value = String(state.dir);
+      document.getElementById('sel-atribut').value = Array.isArray(state.atribut) ? (state.atribut[0] || '') : state.atribut;
+      document.getElementById('sel-efek').value = Array.isArray(state.efek) ? (state.efek[0] || '') : state.efek;
+      document.getElementById('sel-pegang').value = state.pegang || '';
+      document.getElementById('sel-pegangkiri').value = state.pegangKiri || '';
+      const extras = [
+        `atribut: ${JSON.stringify(Array.isArray(state.atribut) ? state.atribut : state.atribut ? [state.atribut] : [])}`,
+        `efek: ${JSON.stringify(Array.isArray(state.efek) ? state.efek : state.efek ? [state.efek] : [])}`
+      ];
+      if (state.motion === 'duduk_samping') extras.push(`sit: '${state.sit}'`);
+      if (state.pegang) extras.push(`pegang: '${state.pegang}'`);
+      if (state.pegangKiri) extras.push(`pegangKiri: '${state.pegangKiri}'`);
+      codeSnippet.textContent =
+        `renderCharacterSVG({ outfit: '${state.outfit}', expression: '${state.expression}', pose: '${state.pose}', motion: '${state.motion}', ${extras.join(', ')}, dir: ${state.dir} })`;
+    }
+
+    selOutfit.addEventListener('change', e => { state.outfit = e.target.value; syncControls(); });
+    selExpr.addEventListener('change', e => { state.expression = e.target.value; syncControls(); });
+    selPose.addEventListener('change', e => { state.pose = e.target.value; syncControls(); });
+    selMotion.addEventListener('change', e => { state.motion = e.target.value; syncControls(); });
+    selSit.addEventListener('change', e => { state.sit = e.target.value; state.motion = 'duduk_samping'; syncControls(); });
+    selDir.addEventListener('change', e => { state.dir = Number(e.target.value); syncControls(); });
+
+    // Bangun Grid Ekspresi
+    const gridExpr = document.getElementById('grid-expressions');
+    Object.entries(EjooverseCharacter.EXPRESSIONS).forEach(([key, item]) => {
+      const card = document.createElement('div');
+      card.className = 'item-card';
+      card.innerHTML = `
+        <div class="item-preview">${EjooverseCharacter.renderCharacterSVG({ outfit: 'ilmuwan', expression: key, pose: 'idle', time: 0.5 })}</div>
+        <h4>${item.label}</h4>
+        <p>${item.desc}</p>
+      `;
+      card.onclick = () => { state.expression = key; syncControls(); };
+      gridExpr.appendChild(card);
+    });
+
+    // Bangun Grid Pose Tangan
+    const gridPoses = document.getElementById('grid-poses');
+    Object.entries(EjooverseCharacter.ARM_POSES).forEach(([key, item]) => {
+      const card = document.createElement('div');
+      card.className = 'item-card';
+      card.innerHTML = `
+        <div class="item-preview">${EjooverseCharacter.renderCharacterSVG({ outfit: 'sipir', expression: 'fokus', pose: key, time: 0.4 })}</div>
+        <h4>${item.label}</h4>
+        <p>Kode: <code>${key}</code></p>
+      `;
+      card.onclick = () => { state.pose = key; syncControls(); };
+      gridPoses.appendChild(card);
+    });
+
+    // Bangun Grid Kostum
+    const gridOutfits = document.getElementById('grid-outfits');
+    Object.entries(EjooverseCharacter.OUTFITS).forEach(([key, item]) => {
+      const card = document.createElement('div');
+      card.className = 'item-card';
+      card.innerHTML = `
+        <div class="item-preview">${EjooverseCharacter.renderCharacterSVG({ outfit: key, expression: 'pede', pose: 'idle', time: 0.4 })}</div>
+        <h4>${item.label}</h4>
+        <p>Kode: <code>${key}</code></p>
+      `;
+      card.onclick = () => { state.outfit = key; syncControls(); };
+      gridOutfits.appendChild(card);
+    });
+
+    syncControls();
+
+    // ===== v11: aset karakter penjelajah gua =====
+    (() => {
+      const el = document.getElementById('galeri-gua');
+      const C = (judul, opts) => {
+        const d = document.createElement('div');
+        d.style.cssText = 'width:170px;text-align:center;font-size:12px;background:#25304a;border:1px solid #475569;border-radius:10px;padding:8px';
+        const preview = document.createElement('div');
+        preview.style.cssText = 'height:205px;background:linear-gradient(180deg,#26394a,#111827);border-radius:8px;margin-bottom:6px;overflow:hidden';
+        preview.innerHTML = EjooverseCharacter.renderCharacterSVG(opts);
+        d.appendChild(preview);
+        const label = document.createElement('div');
+        label.textContent = judul;
+        d.appendChild(label);
+        el.appendChild(d);
+      };
+      const base = {
+        outfit: 'penjelajah_gua',
+        pose: 'pegang_benda',
+        pegang: 'senter',
+        atribut: ['helm_penjelajah', 'ransel_penjelajah'],
+        time: 0.4,
+      };
+      C('Raka — waspada', { ...base, expression: 'fokus' });
+      C('Raka — takut', { ...base, expression: 'takut', tEkspresi: 0.2, mataBesar: true });
+      C('Raka — berlari', { ...base, expression: 'takut', pose: 'idle', motion: 'lari', dir: 1, tAksi: 0.28 });
+      C('Raka — mendengar', { ...base, expression: 'curiga', pose: 'tutup_mulut', dir: -1 });
+    })();
+
+    // ===== v8: demo benturan =====
+    const duelA = document.getElementById('duel-a'), duelB = document.getElementById('duel-b'), duelWrap = document.getElementById('duel-wrap');
+    function gambarDuel(t) {
+      const P = 1.6, siklus = Math.floor(t / P), d = t % P, HIT = 0.55, TAHAN = 0.1;
+      // hit-stop: waktu animasi berhenti 0,1 detik tepat saat kena
+      const da = d < HIT ? d : d < HIT + TAHAN ? HIT : d - TAHAN;
+      const sejak = d - HIT;
+      const g = sejak > 0 ? Math.exp(-sejak * 12) : 0;
+      duelWrap.style.transform = `translate(${(g * 22 * Math.cos(sejak * 70)).toFixed(1)}px, ${(g * 6 * Math.sin(sejak * 55)).toFixed(1)}px) rotate(${(g * 1.5 * Math.sin(sejak * 60)).toFixed(2)}deg)`;
+      const ayun = da < HIT ? 'kuda_kuda' : 'ayun';
+      duelA.innerHTML = EjooverseCharacter.renderCharacterSVG({ outfit: 'gladiator', expression: da < 0.3 ? 'waspada' : 'teriak', tEkspresi: da, pose: da < 0.32 ? 'kuda_kuda' : 'ayun', poseDari: da < 0.32 ? 'tangkis_pedang' : 'kuda_kuda', tPose: da < 0.32 ? da + 0.3 : da - 0.32, motion: da < 0.35 ? 'siaga' : 'seruduk', time: 0.12 + Math.max(0, da - 0.32) * 0.5, dir: 1, efek: sejak > 0 && sejak < 0.3 ? ['jejak_tebasan'] : [] });
+      duelB.innerHTML = EjooverseCharacter.renderCharacterSVG({ outfit: 'retiarius', expression: sejak > 0 ? 'merem' : 'waspada', tEkspresi: sejak > 0 ? sejak : da, pose: 'tangkis_trisula', motion: sejak > 0 ? 'kena' : 'siaga', tAksi: Math.max(0, sejak), time: t, dir: -1, efek: sejak > 0 ? ['hantam', 'serpihan', 'debu_hantam'] : [], seedEfek: siklus + 1 });
+    }
+
+    // Galeri video ninja (v9)
+    (() => {
+      const el = document.getElementById('galeri-ninja');
+      const C = (judul, o) => { const d = document.createElement('div'); d.style.cssText = 'width:150px;text-align:center;font-size:11px;background:#25304a;border-radius:8px;padding:4px'; d.innerHTML = `<div style="height:190px">${EjooverseCharacter.renderCharacterSVG(Object.assign({ expression: 'santai', pose: 'idle', time: 0.3 }, o))}</div>${judul}`; el.appendChild(d); };
+      C('ninja_hitam', { outfit: 'ninja_hitam', expression: 'pede' });
+      C('ninja + siaga pikulan', { outfit: 'ninja_hitam', pose: 'siaga_pikulan', motion: 'siaga', expression: 'waspada' });
+      C('pedagang + pikul', { outfit: 'pedagang', pose: 'pikul' });
+      C('pedagang + putar pikulan', { outfit: 'pedagang', pose: 'putar_pikulan', motion: 'siaga', expression: 'waspada', time: 0.05 });
+      C('tangkis pikulan_2', { outfit: 'pedagang', pose: 'tangkis_pikulan', pegang: 'pikulan_2', expression: 'ngeden', motion: 'jongkok', tAksi: 0.5 });
+      C('pikulan_1 (sejengkal)', { outfit: 'pedagang', pose: 'pegang_benda', pegang: 'pikulan_1', expression: 'bingung' });
+      C('tabur paku besi', { outfit: 'pedagang', pose: 'tabur', efek: ['makibishi'], seedEfek: 4 });
+      C('tangkis tangan', { outfit: 'pedagang', pose: 'tangkis_tangan', motion: 'siaga', expression: 'waspada' });
+      C('baju_rumah + tulis kuas', { outfit: 'baju_rumah', pose: 'tulis_kuas', expression: 'fokus' });
+      C('baju_rumah + jari bibir', { outfit: 'baju_rumah', atribut: ['caping'], pose: 'jari_bibir', expression: 'pede' });
+      C('tangkap pedang', { outfit: 'baju_rumah', pose: 'tangkap_pedang', pegang: 'pedang_kayu', expression: 'kaget', tEkspresi: 0.2, motion: 'jongkok', tAksi: 0.5 });
+      C('penjaga + tombak', { outfit: 'penjaga', pose: 'siaga_tombak', expression: 'curiga' });
+      C('penjaga menusuk', { outfit: 'penjaga', pose: 'tusuk_tombak', expression: 'teriak', motion: 'seruduk', time: 0.25 });
+      C('penjaga sapu kaki', { outfit: 'penjaga', pose: 'seimbang', motion: 'meluncur', expression: 'syok', tEkspresi: 0.2 });
+      C('samurai + katana', { outfit: 'samurai', pose: 'siaga_katana', motion: 'siaga', expression: 'waspada' });
+      C('samurai menebas', { outfit: 'samurai', pose: 'tebas_katana', expression: 'teriak', time: 0.2 });
+      C('adik + pedang kayu', { outfit: 'adik', pose: 'pegang_benda', pegang: 'pedang_kayu', expression: 'curiga' });
+      C('warga_jepang', { outfit: 'warga_jepang', expression: 'kaget', tEkspresi: 0.2 });
+      C('warga_jepang_biru', { outfit: 'warga_jepang_biru', expression: 'curiga' });
+      C('warga_jepang_abu', { outfit: 'warga_jepang_abu', expression: 'datar' });
+      C('ninja sapu kaki', { outfit: 'ninja_hitam', pose: 'seimbang', motion: 'sapu_kaki', tAksi: 0.4, expression: 'waspada' });
+      C('salto (di udara)', { outfit: 'ninja_hitam', pose: 'idle', motion: 'salto', tAksi: 0.33, expression: 'santai' });
+      C('pedagang menawari lobak', { outfit: 'pedagang', pose: 'serahkan', pegang: 'lobak' });
+      C('pegang gulungan peta', { outfit: 'pedagang', pose: 'pegang_benda', pegang: 'gulungan_peta', expression: 'pede' });
+      C('samurai tarik busur', { outfit: 'samurai', pose: 'tarik_busur', expression: 'waspada', time: 0.6 });
+      C('samurai lepas panah', { outfit: 'samurai', pose: 'lepas_panah', expression: 'teriak' });
+      C('samurai pegang busur', { outfit: 'samurai', pose: 'pegang_busur', expression: 'pede' });
+      C('cabut katana (awal)', { outfit: 'samurai', pose: 'cabut_katana', expression: 'waspada', time: 0.2 });
+      C('cabut katana (akhir)', { outfit: 'samurai', pose: 'cabut_katana', expression: 'teriak', time: 0.75 });
+      C('tinju genteng', { outfit: 'samurai', pose: 'tinju_bawah', motion: 'jongkok', tAksi: 0.5, expression: 'teriak', efek: ['retak', 'debu_hantam'], seedEfek: 2 });
+      C('panah menancap', { outfit: 'ninja_hitam', pose: 'seimbang', motion: 'lari', expression: 'syok', tEkspresi: 0.2, efek: ['panah_menancap'], tAksi: 0.6, seedEfek: 3 });
+      C('samurai menghadap kiri', { outfit: 'samurai', pose: 'tarik_busur', dir: -1, expression: 'waspada', time: 0.6 });
+    })();
+
+    // Strip frame statis: lompat, bangkit, kena, peralihan pose, mata kaget yang mereda.
+    (() => {
+      const el = document.getElementById('strip-v8');
+      const C = (judul, o) => { const d = document.createElement('div'); d.style.cssText = 'width:120px;text-align:center;font-size:11px;background:#25304a;border-radius:8px;padding:4px'; d.innerHTML = `<div style="height:150px">${EjooverseCharacter.renderCharacterSVG(Object.assign({ outfit: 'biasa', expression: 'santai', pose: 'idle', time: 0.3 }, o))}</div>${judul}`; el.appendChild(d); };
+      [0.06, 0.13, 0.3, 0.45, 0.62, 0.68].forEach((a) => C(`lompat ${a}s`, { motion: 'lompat', tAksi: a }));
+      [0.05, 0.25, 0.4, 0.7].forEach((a) => C(`bangkit ${a}s`, { motion: 'bangkit', tAksi: a }));
+      [0.03, 0.15, 0.3, 0.6].forEach((a) => C(`kena ${a}s`, { motion: 'kena', tAksi: a, expression: 'merem', dir: -1 }));
+      [0, 0.06, 0.12, 0.18, 0.3].forEach((a) => C(`idle→ayun ${a}s`, { outfit: 'gladiator', pose: 'kuda_kuda', poseDari: 'idle', tPose: a, pegang: 'gladius' }));
+      [0.1, 0.4, 0.6].forEach((a) => C(`kaget ${a}s`, { expression: 'kaget', tEkspresi: a }));
+      C('siaga', { motion: 'siaga', time: 0.26, expression: 'waspada', outfit: 'gladiator', pose: 'kuda_kuda' });
+    })();
+
+    // Loop animasi panggung utama
+    const startTime = performance.now();
+    function tick(now) {
+      const t = (now - startTime) / 1000;
+      // Kepala ekspresif: catat kapan ekspresi berganti supaya kepalanya memantul.
+      if (state.expression !== ekspresiTerakhir) { ekspresiTerakhir = state.expression; tGantiEkspresi = t; }
+      if (state.pose !== poseTerakhir) { poseSebelum = poseTerakhir; poseTerakhir = state.pose; tGantiPose = t; }
+      let poseNow = state.pose, poseDari = state.peralihan === 'mati' ? undefined : poseSebelum, tPose = t - tGantiPose;
+      if (state.peralihan === 'ulang') { const siklus = Math.floor(t / 1.2), keIdle = siklus % 2 === 1; poseNow = keIdle ? 'idle' : state.pose; poseDari = keIdle ? state.pose : 'idle'; tPose = t - siklus * 1.2; }
+      mainChar.innerHTML = EjooverseCharacter.renderCharacterSVG({
+        outfit: state.outfit,
+        expression: state.expression,
+        pose: poseNow,
+        poseDari,
+        tPose,
+        motion: state.motion,
+        sit: state.sit,
+        dir: state.dir,
+        time: t,
+        // Aksi sekali jalan diulang; gerak merangkak/merayap memakai waktu kontinu agar tidak tersentak mundur.
+        tAksi: state.motion === 'merangkak' || state.motion === 'merayap' ? t : t % 2.2,
+        seedEfek: Math.floor(t / 2.2) + 1,
+        atribut: Array.isArray(state.atribut) ? state.atribut : state.atribut ? [state.atribut] : [],
+        efek: Array.isArray(state.efek) ? state.efek : state.efek ? [state.efek] : [],
+        pegang: state.pegang,
+        pegangKiri: state.pegangKiri,
+        tEkspresi: t - tGantiEkspresi,
+        miring: state.miring === '' || state.miring === 'balik' ? undefined : Number(state.miring),
+        miringBalik: state.miring === 'balik',
+        datar: state.datar
+      });
+      captionWord.textContent = state.captionText;
+      gambarDuel(t);
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandal Masjid — Lab Aset</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#000}#c{position:fixed;inset:0;width:100%;height:100%}#ui{display:none}</style>
+</head><body>
+<canvas id="c"></canvas><div id="ui"></div>
+<script src="../three.min.js"></script>
+<script src="../sinematik.js"></script>
+<script src="../rig3d.js"></script>
+<script src="../joni3d.js"></script>
+<script src="../tokoh-seri3d.js"></script>
+<script src="../gerak3d.js"></script>
+<script src="../properti3d.js"></script>
+<script src="../hewan3d.js"></script>
+<script src="../set-kampung3d.js"></script>
+<script src="../suasana3d.js"></script>
+<script>
+/* LAB ASET Sandal Masjid — kartu still (detik = nomor kartu):
+   0 properti studio · 1 masjid lebar pagi · 2 rak depan + sandal putus · 3 tempat wudu + rak belakang · 4 toko sepatu · 5 pos ronda senja · 6 close Joni (peci) · 7 tiga tokoh · 8 papan hitung (sepasang+koin | sebelah+koin pecah | stopwatch) · 9 gudang sepatu · 10 drone teras nyeker */
+(() => {
+  const T3 = THREE, V = T3.Vector3, P = Math.PI;
+  const cv = document.getElementById("c"), R = new T3.WebGLRenderer({ canvas: cv, antialias: false });
+  R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.shadowMap.enabled = true; R.shadowMap.type = T3.PCFSoftShadowMap; R.outputEncoding = T3.sRGBEncoding;
+  const scene = new T3.Scene(), camera = new T3.PerspectiveCamera(40, 9 / 16, 0.03, 700);
+  const ukur = () => { R.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }; addEventListener("resize", ukur); ukur();
+  const W = Suasana.buat(scene);
+  const S = Sinematik(R, scene, camera, { bloom: 0.3, ambang: 1.3, ghost: 0, dof: 0, ao: 1, aoRadius: 0.08, aoKuat: 0.8, mblur: 0, vignette: 0.22, grain: 0.02, aberasi: 0, kontras: 1.05, saturasi: 1.12 });
+  const add = (o, x, y, z, ry) => { o.position.set(x, y, z); if (ry) o.rotation.y = ry; scene.add(o); return o; };
+
+  // --- 0: studio properti (x=100) ---
+  const lantai = new T3.Mesh(new T3.PlaneGeometry(6, 6), new T3.MeshStandardMaterial({ color: new T3.Color("#d8cbb8").convertSRGBToLinear(), roughness: 0.9 })); lantai.rotation.x = -P / 2; lantai.receiveShadow = true; add(lantai, 100, 0, 0);
+  const dind = new T3.Mesh(new T3.PlaneGeometry(6, 3), new T3.MeshStandardMaterial({ color: new T3.Color("#e8d8c0").convertSRGBToLinear(), roughness: 0.9 })); dind.receiveShadow = true; add(dind, 100, 1.5, -0.9);
+  add(Properti.sandal({ warna: "#2a8ad8", kilap: true, sisi: "kiri" }), 99.62, 0, 0.35, 0.1);
+  add(Properti.sandal({ warna: "#2a8ad8", kilap: true, sisi: "kanan" }), 99.75, 0, 0.35, -0.1);
+  add(Properti.sandal({ warna: "#e8403a", sisi: "kiri", putus: true, debu: 0.6 }), 100.0, 0, 0.42, 0.3);
+  const sl = add(Properti.sarangLaba({ ukuran: 0.25 }), 99.95, 0.0, 0.3); sl.rotation.y = 0.2;
+  add(Properti.sandal({ warna: "#3a3a3a", alas: "#6a5a4a", sisi: "kiri", debu: 0.5 }), 100.25, 0, 0.4, 0.2); add(Properti.sandal({ warna: "#3a3a3a", alas: "#6a5a4a", sisi: "kanan", debu: 0.5 }), 100.36, 0, 0.4, -0.1);
+  const rk = add(Properti.rakSandal({ lebar: 0.96, tingkat: 3 }), 99.85, 0, -0.55);
+  Properti.isiRak(rk, [{ i: 0, tk: 0, warna: "#2a8a4a" }, { i: 1, tk: 0, warna: "#f2c230" }, { i: 2, tk: 1, warna: "#8a4ad8" }, { i: 0, tk: 2, warna: "#2a8ad8", kilap: true, sepasang: false, sisi: "kiri" }, { i: 3, tk: 2, warna: "#e86aa0" }]);
+  add(Properti.sepatu({ warna: "#e8403a", aksen: "#ffffff" }), 100.75, 0, 0.1, -0.5);
+  add(Properti.sepatu({ warna: "#2a5aa8", aksen: "#f2c230", sisi: "kiri" }), 100.95, 0, -0.35, -0.9);
+
+  // --- 1-3, 5, 6: masjid di x=0 ---
+  const M = SetKampung.masjid(scene, new V(0, 0, 0));
+  // sandal Joni (biru baru mengkilap): kiri di rak depan (tk1,i2), kanan di rak belakang (tk1,i2); sandal putus berdebu + sarang di rak depan (tk0,i0)
+  const jk = Properti.isiRak(M.rakDepan, [{ i: 2, tk: 1, warna: "#2a8ad8", kilap: true, sepasang: false, sisi: "kiri", nama: "joniKiri" }, { i: 0, tk: 0, warna: "#e8403a", putus: true, debu: 0.65, sepasang: false, sisi: "kanan", nama: "putus" }]);
+  const sr = Properti.sarangLaba({ ukuran: 0.2 }); sr.position.copy(M.rakDepan.userData.slot(0, 0)).add(new V(-0.12, -0.008, -0.14)); sr.rotation.y = 0.0; M.rakDepan.add(sr);
+  Properti.isiRak(M.rakBelakang, [{ i: 2, tk: 1, warna: "#2a8ad8", kilap: true, sepasang: false, sisi: "kanan", nama: "joniKanan" }]);
+  // toko sepatu x=200
+  const TS = SetKampung.tokoSepatu(scene, new V(200, 0, 0));
+  // papan hitung x=300, gudang x=400
+  const PH = SetKampung.papanHitung(scene, new V(300, 0, 0));
+  const taruh = (o, p, ry, sk) => { o.position.copy(p); o.rotation.y = ry || 0; if (sk) o.scale.setScalar(sk); scene.add(o); return o; };
+  const SK = 2.2; // sandal diperbesar di dunia penjelasan
+  taruh(Properti.sandal({ warna: "#2a8ad8", kilap: true, sisi: "kiri" }), PH.titik.kiri.clone().add(new V(-0.1, 0, 0.05)), 0.15, SK);
+  taruh(Properti.sandal({ warna: "#2a8ad8", kilap: true, sisi: "kanan" }), PH.titik.kiri.clone().add(new V(0.1, 0, 0.05)), -0.15, SK);
+  taruh(Properti.koinBesar(), PH.titik.kiri.clone().add(new V(0, 0, -0.15)), 0, 1.1);
+  taruh(Properti.sandal({ warna: "#2a8ad8", kilap: true, sisi: "kiri" }), PH.titik.kanan.clone().add(new V(0, 0, 0.05)), 0.1, SK);
+  taruh(Properti.koinBesar({ pecah: true }), PH.titik.kanan.clone().add(new V(0, 0, -0.15)), 0, 1.1);
+  const SW = taruh(Properti.stopwatch(), PH.titik.tengah.clone(), 0, 1.3);
+  const GD = SetKampung.gudangSepatu(scene, new V(400, 0, 0));
+
+  // tokoh
+  const joni = Rig3D.buat("joni_masjid"); scene.add(joni.root); Properti.pasangPeci(joni); Properti.alasKaki(joni, "nyeker");
+  const darto = Rig3D.buat("pak_darto"); scene.add(darto.root); Properti.pasangPeci(darto);
+  const maling = Rig3D.buat("maling"); scene.add(maling.root);
+  const sembunyi = (k) => k.root.position.set(0, -50, 0);
+
+  const KARTU = [
+    { n: "Properti", w: "pagi", pusat: new V(100, 0, 0), cam: [100.15, 1.0, 1.75], lk: [100.05, 0.2, 0], lensa: 32 },
+    { n: "Masjid lebar pagi", w: "pagi", pusat: new V(0, 0, 0), cam: [1.6, 1.6, 10.6], lk: [0.8, 2.6, 0], lensa: 20 },
+    { n: "Rak depan + sandal putus", w: "pagi", pusat: new V(0, 0, 0), cam: [-3.0, 0.5, 5.0], lk: [-3.0, 0.22, 4.0], lensa: 30 },
+    { n: "Tempat wudu + rak belakang", w: "pagi", pusat: new V(0, 0, 0), cam: [4.2, 1.5, 7.2], lk: [6.6, 0.9, 1.3], lensa: 24 },
+    { n: "Toko sepatu", w: "pagi", pusat: new V(200, 0, 0), cam: [200, 1.4, 1.0], lk: [200, 1.2, -2.4], lensa: 30 },
+    { n: "Pos ronda senja", w: "senja", pusat: new V(0, 0, 0), cam: [-3.6, 1.4, 6.2], lk: [-6.5, 1.2, 11.4], lensa: 26 },
+    { n: "Close Joni", w: "pagi", pusat: new V(0, 0, 0), cam: [-0.5, 1.35, 6.4], lk: [-0.75, 1.22, 5.0], lensa: 40 },
+    { n: "Tiga tokoh", w: "pagi", pusat: new V(0, 0, 0), cam: [0.4, 1.1, 10.4], lk: [0.4, 0.85, 5.0], lensa: 28 },
+    { n: "Papan hitung", w: "pagi", pusat: new V(300, 0, 0), cam: [300, 1.15, 3.3], lk: [300, 0.95, 0.1], lensa: 30 },
+    { n: "Gudang sepatu", w: "pagi", pusat: new V(400, 0, 0), cam: [400.5, 1.4, 1.7], lk: [399.9, 1.0, -1.4], lensa: 24 },
+    { n: "Drone teras nyeker", w: "pagi", pusat: new V(0, 0, 0), cam: [-1.2, 7.5, 9.0], lk: [-1.0, 0.3, 4.0], lensa: 24 }
+  ];
+  let cur = -1;
+  function update(t) {
+    const i = Math.max(0, Math.min(KARTU.length - 1, Math.floor(t))), K = KARTU[i];
+    if (i !== cur) { cur = i; W.set(K.w, K.pusat); S.envDariLangit(W.sky); R.toneMappingExposure = i === 4 || i === 9 ? 1.15 : 1.0; }
+    [joni, darto, maling].forEach(sembunyi);
+    if (i === 1) { Gerak.diam(joni, t, { asal: [-1.9, 4.8], arah: 0.4 }); Gerak.diam(darto, t, { asal: [-0.6, 5.1], arah: -0.3 }); joni.setEkspresiLangsung("senang"); darto.setEkspresiLangsung("senang"); }
+    if (i === 3) { Gerak.diam(maling, t, { asal: [4.6, 1.6], arah: 0.9 }); maling.setEkspresiLangsung("senang"); }
+    if (i === 5) { Gerak.diam(darto, t, { asal: [-5.9, 10.4], arah: P - 0.5 }); darto.setEkspresiLangsung("senang"); }
+    if (i === 6) { Gerak.diam(joni, t, { asal: [-0.75, 5.0], arah: 0.15 }); joni.setEkspresiLangsung("senang"); }
+    if (i === 7) { Gerak.diam(joni, t, { asal: [-0.75, 5.0], arah: 0.15 }); Gerak.diam(darto, t, { asal: [0.45, 4.9], arah: 0 }); Gerak.diam(maling, t, { asal: [1.6, 5.0], arah: -0.25 });
+      joni.setEkspresiLangsung("senang"); darto.setEkspresiLangsung("marah"); maling.setEkspresiLangsung("senang"); }
+    if (i === 10) { Gerak.diam(joni, t, { asal: [-1.4, 5.3], arah: 0.3 }); Gerak.diam(darto, t, { asal: [-0.3, 5.6], arah: -0.2 }); joni.setEkspresiLangsung("senang"); darto.setEkspresiLangsung("marah"); }
+    SW.userData.setDetik(t * 6); GD.update(t);
+    [joni, darto, maling].forEach((k) => k.update(t, 1 / 30)); M.update(t);
+    camera.position.fromArray(K.cam); camera.lookAt(new V().fromArray(K.lk)); camera.fov = Sinematik.lensa(K.lensa); camera.updateProjectionMatrix();
+    W.ikutiKamera(camera); S.set({ fokus: 2, bukaan: 0, dof: 0, mblur: 0 }); S.render(t);
+  }
+  window.LabAset = { update, render: update };
+  update(0);
+})();
+</script>
+</body></html>

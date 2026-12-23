@@ -1,0 +1,342 @@
+{
+ "ringkas": {
+  "nama": "lebah_melon_cepat",
+  "durasi": 130.2,
+  "kata": 353,
+  "kps": 2.71,
+  "nada_sd_semiton": 4.44,
+  "nada_rentang_p5_p95": 14.1,
+  "rentang_kalimat_rata": 10.3,
+  "tempo_kalimat_sd": 0.42,
+  "tempo_kalimat_min_max": [
+   2.1,
+   3.9
+  ],
+  "keras_kalimat_sd_dB": 2.03,
+  "jeda_n": 88,
+  "jeda_median": 0.22,
+  "jeda_p90": 0.44,
+  "jeda_gt_0_5": 5,
+  "akhir_turun_pct": 59.0,
+  "akhir_naik_pct": 12.0,
+  "kata_ditekan_pct": 15.9,
+  "contoh_tekan": [
+   "Keluar",
+   "pabrik",
+   "buat",
+   "Melon",
+   "disemprot",
+   "obat,",
+   "dijagain",
+   "Buah",
+   "comblang",
+   "sebelum",
+   "20",
+   "nyerbu",
+   "Ulan",
+   "ngusir",
+   "keluar",
+   "makin",
+   "gacor.",
+   "ludes.",
+   "Sebulan",
+   "kemudian,",
+   "gede",
+   "-gede.",
+   "Tengkulak",
+   "mulus",
+   "diborong."
+  ]
+ },
+ "kalimat": [
+  {
+   "t": "Tahun lalu, ulan keluar pabrik. Tabungan 9 juta dihabisin buat lebah sama kebun melon.",
+   "dur": 4.74,
+   "kps": 2.95,
+   "rentang": 10.8,
+   "nada": -1.0,
+   "turunNaik": -9.8,
+   "dB": 66.5
+  },
+  {
+   "t": "Pak Harjo, juragan melon sebelah kebun, ketawa.",
+   "dur": 2.34,
+   "kps": 2.99,
+   "rentang": 8.4,
+   "nada": -2.2,
+   "turunNaik": -10.0,
+   "dB": 65.1
+  },
+  {
+   "t": "Keluar pabrik buat ngurus tawon. Melon itu disemprot obat, Lan. Bukan dijagain tawon.",
+   "dur": 4.4,
+   "kps": 2.95,
+   "rentang": 11.0,
+   "nada": 6.3,
+   "turunNaik": -0.8,
+   "dB": 69.4
+  },
+  {
+   "t": "Tapi ulan punya cara biar seribu pohon melonnya berbuah semua.",
+   "dur": 3.16,
+   "kps": 3.16,
+   "rentang": 7.1,
+   "nada": 0.2,
+   "turunNaik": -5.1,
+   "dB": 67.8
+  },
+  {
+   "t": "Buah melon cuma jadi kalau serbuk bunga jantan nempel ke bunga betina.",
+   "dur": 3.08,
+   "kps": 3.9,
+   "rentang": 11.3,
+   "nada": 1.2,
+   "turunNaik": -11.0,
+   "dB": 68.2
+  },
+  {
+   "t": "Yang antarin serbuk itu, lebah klanceng, kecil dan gak nyengat.",
+   "dur": 3.42,
+   "kps": 2.92,
+   "rentang": 11.0,
+   "nada": -1.9,
+   "turunNaik": -1.4,
+   "dB": 60.7
+  },
+  {
+   "t": "Lebahnya jadi mak comblang melon. Ini namanya penyerbukan.",
+   "dur": 3.38,
+   "kps": 2.37,
+   "rentang": 11.0,
+   "nada": -0.3,
+   "turunNaik": 0.5,
+   "dB": 64.8
+  },
+  {
+   "t": "Masalahnya, sebelum melon berbunga, lebah bisa kabur kelaparan.",
+   "dur": 3.34,
+   "kps": 2.4,
+   "rentang": 12.8,
+   "nada": 1.4,
+   "turunNaik": -13.1,
+   "dB": 62.8
+  },
+  {
+   "t": "Jadi, di pinggir kebun, ditanam bunga kenikir, buat warung lebah.",
+   "dur": 3.02,
+   "kps": 3.31,
+   "rentang": 7.5,
+   "nada": -0.9,
+   "turunNaik": -3.6,
+   "dB": 63.0
+  },
+  {
+   "t": "20 kotak lebah ditaruh disitu. Pas melon mekar, dipindah ke tengah.",
+   "dur": 3.64,
+   "kps": 3.02,
+   "rentang": 12.3,
+   "nada": 0.1,
+   "turunNaik": -12.0,
+   "dB": 60.8
+  },
+  {
+   "t": "Tapi pas musim hujan, semut merah nyerbu kotak, nyari madu.",
+   "dur": 3.26,
+   "kps": 3.07,
+   "rentang": 8.7,
+   "nada": 1.3,
+   "turunNaik": -0.4,
+   "dB": 64.2
+  },
+  {
+   "t": "Lebahnya ngumpet, bunga melon nganggur. Ulan ngusir semut sampe tangannya bentol-bentol.",
+   "dur": 4.44,
+   "kps": 2.48,
+   "rentang": 10.5,
+   "nada": 0.4,
+   "turunNaik": -0.9,
+   "dB": 64.9
+  },
+  {
+   "t": "Akhirnya, kaki kotaknya ditaruh di kaleng air. Semut gak bisa nyebrang air.",
+   "dur": 3.52,
+   "kps": 3.41,
+   "rentang": 7.7,
+   "nada": -1.3,
+   "turunNaik": -2.7,
+   "dB": 63.4
+  },
+  {
+   "t": "Besoknya, lebahnya keluar lagi, makin gacor. Tabungannya ludes.",
+   "dur": 3.8,
+   "kps": 2.11,
+   "rentang": 14.0,
+   "nada": 1.9,
+   "turunNaik": 4.2,
+   "dB": 63.9
+  },
+  {
+   "t": "Jadi, tiap subuh, ulan jualan kue buat makan. Sebulan kemudian, melonnya gede-gede.",
+   "dur": 4.84,
+   "kps": 2.48,
+   "rentang": 13.7,
+   "nada": 1.5,
+   "turunNaik": 2.4,
+   "dB": 63.2
+  },
+  {
+   "t": "Tengkulak dateng. Melon mulus diborong. 300 yang bengkok dicuekin.",
+   "dur": 3.76,
+   "kps": 2.39,
+   "rentang": 11.0,
+   "nada": -0.7,
+   "turunNaik": 0.3,
+   "dB": 65.1
+  },
+  {
+   "t": "Laku 700 buah. 1 buah 10 ribu. Dapat 7 juta. Modalnya 9 juta, jadi tekor 2 juta.",
+   "dur": 6.04,
+   "kps": 2.81,
+   "rentang": 10.5,
+   "nada": -0.7,
+   "turunNaik": -10.8,
+   "dB": 61.9
+  },
+  {
+   "t": "Anehnya, yang bengkok semua dari sisi yang mepet kebun Pak Harjo.",
+   "dur": 2.96,
+   "kps": 3.72,
+   "rentang": 14.9,
+   "nada": 4.5,
+   "turunNaik": -14.6,
+   "dB": 68.0
+  },
+  {
+   "t": "Seminggu numpuk, melon bengkok itu kebanyakan busuk. Ulan belah yang masih bagus.",
+   "dur": 3.92,
+   "kps": 3.06,
+   "rentang": 5.4,
+   "nada": -1.8,
+   "turunNaik": -3.0,
+   "dB": 64.2
+  },
+  {
+   "t": "Plot twist, manisnya sama aja. Dihancurin, dicampur madu lebahnya, jadi puding melon.",
+   "dur": 4.84,
+   "kps": 2.48,
+   "rentang": 12.7,
+   "nada": 3.0,
+   "turunNaik": -17.7,
+   "dB": 66.4
+  },
+  {
+   "t": "Dijual di gerbang pabrik. Eh, auto diantre temen-temen lamanya.",
+   "dur": 3.48,
+   "kps": 2.59,
+   "rentang": 13.5,
+   "nada": -0.2,
+   "turunNaik": -5.0,
+   "dB": 62.7
+  },
+  {
+   "t": "Ulan cek sisi yang bengkok. Ternyata, obat semprot Pak Harjo kebawa angin.",
+   "dur": 3.58,
+   "kps": 3.35,
+   "rentang": 7.4,
+   "nada": -1.4,
+   "turunNaik": -1.7,
+   "dB": 63.8
+  },
+  {
+   "t": "Lebah disitu mati. Bunganya kurang serbuk. Buahnya jadi bengkok.",
+   "dur": 3.16,
+   "kps": 2.85,
+   "rentang": 7.4,
+   "nada": -0.7,
+   "turunNaik": -2.9,
+   "dB": 63.0
+  },
+  {
+   "t": "Di kebun Pak Harjo, lebah liar juga mati. Melonnya jarang jadi. Skill issue.",
+   "dur": 4.14,
+   "kps": 3.14,
+   "rentang": 6.4,
+   "nada": -1.2,
+   "turunNaik": -3.0,
+   "dB": 63.0
+  },
+  {
+   "t": "Musim berikutnya, ulan nanam 1600 pohon. Pak Harjo masih nyemprot, tapi ulan santai.",
+   "dur": 4.7,
+   "kps": 2.77,
+   "rentang": 11.3,
+   "nada": 1.1,
+   "turunNaik": -13.3,
+   "dB": 64.0
+  },
+  {
+   "t": "Yang bengkok langsung jadi puding. Nggak ada yang kebuang.",
+   "dur": 2.54,
+   "kps": 3.54,
+   "rentang": 9.3,
+   "nada": -1.2,
+   "turunNaik": 0.3,
+   "dB": 65.0
+  },
+  {
+   "t": "Ulan sampai beli motor buat ngantar puding. Panen kedua, ulan buka buku catatannya.",
+   "dur": 4.0,
+   "kps": 3.25,
+   "rentang": 10.7,
+   "nada": 0.2,
+   "turunNaik": -5.2,
+   "dB": 65.0
+  },
+  {
+   "t": "Melon mulus, laku 1300 buah. Dapat 13 juta.",
+   "dur": 3.62,
+   "kps": 2.21,
+   "rentang": 10.5,
+   "nada": 0.7,
+   "turunNaik": 2.4,
+   "dB": 63.4
+  },
+  {
+   "t": "Terus, melon bengkok yang dulu dicuekin, jadi 2000 cup puding, 1 cup 5000, nambah 10 juta.",
+   "dur": 5.3,
+   "kps": 3.02,
+   "rentang": 12.5,
+   "nada": 2.9,
+   "turunNaik": -11.8,
+   "dB": 63.9
+  },
+  {
+   "t": "Dipotong biaya sama rugi musim lalu, ulan masih megang 10 juta. Cuan, no debate.",
+   "dur": 4.22,
+   "kps": 3.32,
+   "rentang": 10.7,
+   "nada": -0.9,
+   "turunNaik": 4.3,
+   "dB": 66.4
+  },
+  {
+   "t": "Besoknya, ulan balik ke pabrik. Tapi sebagai pemasok puding kantin.",
+   "dur": 3.3,
+   "kps": 3.03,
+   "rentang": 7.9,
+   "nada": -1.7,
+   "turunNaik": -4.8,
+   "dB": 62.8
+  },
+  {
+   "t": "Di tiap tutupnya, ada stiker. Dijagain tahun.",
+   "dur": 2.4,
+   "kps": 2.92,
+   "rentang": 8.2,
+   "nada": -1.4,
+   "turunNaik": 0.7,
+   "dB": 62.8
+  }
+ ],
+ "teks": "Tahun lalu, ulan keluar pabrik. Tabungan 9 juta dihabisin buat lebah sama kebun melon. Pak Harjo, juragan melon sebelah kebun, ketawa. Keluar pabrik buat ngurus tawon. Melon itu disemprot obat, Lan. Bukan dijagain tawon. Tapi ulan punya cara biar seribu pohon melonnya berbuah semua. Buah melon cuma jadi kalau serbuk bunga jantan nempel ke bunga betina. Yang antarin serbuk itu, lebah klanceng, kecil dan gak nyengat. Lebahnya jadi mak comblang melon. Ini namanya penyerbukan. Masalahnya, sebelum melon berbunga, lebah bisa kabur kelaparan. Jadi, di pinggir kebun, ditanam bunga kenikir, buat warung lebah. 20 kotak lebah ditaruh disitu. Pas melon mekar, dipindah ke tengah. Tapi pas musim hujan, semut merah nyerbu kotak, nyari madu. Lebahnya ngumpet, bunga melon nganggur. Ulan ngusir semut sampe tangannya bentol-bentol. Akhirnya, kaki kotaknya ditaruh di kaleng air. Semut gak bisa nyebrang air. Besoknya, lebahnya keluar lagi, makin gacor. Tabungannya ludes. Jadi, tiap subuh, ulan jualan kue buat makan. Sebulan kemudian, melonnya gede-gede. Tengkulak dateng. Melon mulus diborong. 300 yang bengkok dicuekin. Laku 700 buah. 1 buah 10 ribu. Dapat 7 juta. Modalnya 9 juta, jadi tekor 2 juta. Anehnya, yang bengkok semua dari sisi yang mepet kebun Pak Harjo. Seminggu numpuk, melon bengkok itu kebanyakan busuk. Ulan belah yang masih bagus. Plot twist, manisnya sama aja. Dihancurin, dicampur madu lebahnya, jadi puding melon. Dijual di gerbang pabrik. Eh, auto diantre temen-temen lamanya. Ulan cek sisi yang bengkok. Ternyata, obat semprot Pak Harjo kebawa angin. Lebah disitu mati. Bunganya kurang serbuk. Buahnya jadi bengkok. Di kebun Pak Harjo, lebah liar juga mati. Melonnya jarang jadi. Skill issue. Musim berikutnya, ulan nanam 1600 pohon. Pak Harjo masih nyemprot, tapi ulan santai. Yang bengkok langsung jadi puding. Nggak ada yang kebuang. Ulan sampai beli motor buat ngantar puding. Panen kedua, ulan buka buku catatannya. Melon mulus, laku 1300 buah. Dapat 13 juta. Terus, melon bengkok yang dulu dicuekin, jadi 2000 cup puding, 1 cup 5000, nambah 10 juta. Dipotong biaya sama rugi musim lalu, ulan masih megang 10 juta. Cuan, no debate. Besoknya, ulan balik ke pabrik. Tapi sebagai pemasok puding kantin. Di tiap tutupnya, ada stiker. Dijagain tahun."
+}
