@@ -12,13 +12,13 @@ Tapi sabutnya dua ribu, dipukul pakai tangan lama banget. Wulan maksa terus samp
 
 Siangnya dia cuci piring di warung, buat ongkos sehari-hari. Malamnya, dia anyam serat itu pakai tali. Tiga minggu kemudian, akhirnya keset pertamanya jadi!
 
-Dia jualan di depan pasar. Yang rapi laku, tapi yang miring numpuk, skill issue. Laku empat puluh, satunya lima belas ribu, dapat enam ratus ribu. Padahal modal sabut, tali, sama pakunya sejuta dua ratus. Masih rugi enam ratus ribu.
+Dia buka lapak dekat pasar. Yang rapi laku, tapi yang miring numpuk, skill issue. Laku empat puluh, satunya lima belas ribu, dapat enam ratus ribu. Padahal modal sabut, tali, sama pakunya sejuta dua ratus. Masih rugi enam ratus ribu.
 
 Dua minggu kemudian, habis hujan, dia mau buang tumpukan serbuk itu. Plot twist, biji cabai yang nyasar di situ tumbuh subur! Padahal bibit Pak Gimin pada layu kekeringan. Ternyata serbuk itu nyimpan air kayak spons. Jadi serbuknya dicuci sampai airnya bening, lalu dijemur. Terus dikantongin buat media tanam. Besoknya dia jual. Eh, malah itu yang auto diantre!
 
-Bulan berikutnya, keset miringnya dianyam ulang, dan nggak ada lagi yang kebuang. Pak Gimin sampai ikut antre.
+Bulan berikutnya, keset miringnya dianyam ulang, semuanya jadi duit. Pak Gimin sampai ikut antre.
 
-Pas sebulan selesai, Wulan buka buku catatannya lagi. Keset laku dua ratus, dapat tiga juta! Terus serbuknya, yang dulu mau dibuang? Jadi seribu dua ratus kantong, sekantong lima ribu. Nambah enam juta, no debat! Dipotong tali sama kantong sejuta, terus nutup rugi enam ratus ribu. Wulan masih megang tujuh juta empat ratus. Cuan bersih!
+Pas sebulan selesai, Wulan buka buku catatannya lagi. Keset terjual dua ratus, dapat tiga juta! Terus serbuknya, yang dulu mau dibuang? Jadi seribu dua ratus kantong, sekantong lima ribu. Nambah enam juta, no debat! Dipotong tali sama kantong sejuta, terus nutup rugi enam ratus ribu. Wulan masih megang tujuh juta empat ratus. Cuan bersih!
 
 Besoknya, sepeda itu dia beli lagi, buat nganter pesanan. Alamat pertama, rumah Pak Gimin. Yang dulu bilang sampah, sekarang paling rajin pesan.
 
