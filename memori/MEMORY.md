@@ -33,6 +33,7 @@
 - [Hasil Truk Amblas](hasil-truk-amblas.md) — 19 Des: 130,5 rb YT (terlaris) + 1,6 jt IG + 1,6 jt TikTok; 93,4% masih nonton di dtk 30; gelombang kedua hari ke-5–7; hook kempesin ban sendiri
 - [Ikuti referensi jutaan](ikuti-referensi-jutaan.md) — jangan karang CTA/seri/pancingan komentar; tiru pola video jutaan views
 - [Ikuti Jadi Gini total](ikuti-jadi-gini-total.md) — gaya dasar: kamera meluncur, subtitle 2 kata, ikon kecil, tanpa pil, musik ±9 dB; boleh disesuaikan bila cerita butuh
+- [Subtitle tanpa kotak](subtitle-tanpa-kotak.md) — 23 Des: subtitle kotak hitam jelek; pakai subtitle.js Sabut Kelapa (Baloo 2, per frasa, kata kunci kuning)
 - [Jangan ulang angle sama](jangan-ulang-angle-sama.md) — benda sama maks 1 shot per kalimat; visualkan isi kalimat; kamera referensi boleh dilonggarkan
 - [Aset unduhan CC0](aset-unduhan-cc0.md) — SFX & VFX boleh diunduh (CC0); cek tekstur-vfx.js & bank-sfx.js sebelum bikin efek dari nol
 - [Logika fisik adegan](logika-fisik-adegan.md) — pukulan wajib kena sasaran, kaca ditembus wajib pecah, kepala tak tertutup set/VFX; cek tiap shot aksi

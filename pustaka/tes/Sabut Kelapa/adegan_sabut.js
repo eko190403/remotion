@@ -176,5 +176,5 @@
   K.mulai({ nama: "SabutKelapa", DUR, SHOT, KATA, EFEK: [], LUNCUR: 0, BENDA, pusatZ: true, SUB: { kata: 2, kapital: false }, kabut: [45, 220], KUNING: new Set(["RUGI", "BERSIH", "JUTA", "RIBU", "CUAN", "DIANTRE", "GRATIS"]),
     GRADE: { cerah: E, redup: Object.assign({}, E, { sat: 0.85, exp: 0.66 }), malam: Object.assign({}, E, { exp: 1.15, vig: 0.2 }) },
     reset() { anyam.visible = false; asal.forEach(([o, p, r, s]) => { o.position.copy(p); o.rotation.copy(r); o.scale.copy(s); }); layu(0); } });
-  Object.assign(window.SabutKelapa, { N, R: K.R, K });
+  Object.assign(window.SabutKelapa, { N, R: K.R, K }); SubtitleSabut.pasang(window.SabutKelapa, KATA);
 })();
