@@ -46,3 +46,4 @@ pustaka/tes/_build/
 
 # hasil yang mau ditunjukkan ke user (still, MP4 final, thumbnail) & VO kiriman user
 !kirim/**
+!pustaka/tes/Sabut Kelapa/vo/*.mp3
